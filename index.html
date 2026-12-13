@@ -49,7 +49,7 @@
       display: grid;
       grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
       grid-template-rows: minmax(0, 1fr) minmax(0, 1fr);
-      grid-template-areas: "weather weather" "categories categories";
+      grid-template-areas: "weather ." "categories categories";
       gap: clamp(.65rem, 1.2vh, 1rem);
       min-height: 0;
       height: 100%;
@@ -76,7 +76,7 @@
     .day-range { font-weight: 600; color: var(--ink); }
     .grid { grid-area: categories; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(.65rem, 1.2vh, 1rem); min-height: 0; }
     .category-tile, .weather { background: var(--panel); border: 1px solid var(--line); border-radius: clamp(14px, 1.5vw, 22px); padding: clamp(.75rem, 1.5vh, 1.15rem) clamp(.95rem, 1.5vw, 1.35rem); box-shadow: 0 12px 36px rgba(0, 0, 0, .35), inset 0 1px 0 rgba(255, 255, 255, .16); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); min-height: 0; }
-    .category-tile { color: inherit; cursor: pointer; display: flex; flex-direction: column; justify-content: space-between; text-align: left; transition: background .2s ease, border-color .2s ease, transform .2s ease; }
+    .category-tile { height: 50%; color: inherit; cursor: pointer; display: flex; flex-direction: column; justify-content: space-between; text-align: left; transition: background .2s ease, border-color .2s ease, transform .2s ease; }
     .category-tile:hover, .category-tile:focus-visible { background: var(--panel-hover); border-color: var(--accent); transform: translateY(-2px); outline: none; }
     h2 { margin: 0; font: 600 clamp(1.05rem, 1.9vh, 1.35rem) Geist, system-ui, sans-serif; letter-spacing: -.03em; color: var(--accent); text-shadow: 0 1px 10px rgba(0, 0, 0, .85); }
     .category-count { color: var(--muted); font-size: clamp(.72rem, .9vw, .82rem); }
@@ -102,6 +102,7 @@
       .date { text-align: left; }
       .layout { height: auto; grid-template-columns: 1fr; grid-template-rows: auto; grid-template-areas: "weather" "categories"; gap: 1rem; }
       .grid { grid-template-columns: 1fr 1fr; }
+      .category-tile { height: auto; }
       .weather { min-height: 220px; }
       .weather-top-grid { grid-template-columns: 1fr; }
       footer { margin-top: 1rem; }
