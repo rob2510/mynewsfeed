@@ -54,9 +54,20 @@
       min-height: 0;
       height: 100%;
     }
-    .weather { grid-area: weather; min-height: 0; display: flex; flex-wrap: wrap; align-content: center; gap: .5rem 1.5rem; }
-    .weather strong { display: block; width: 100%; font-size: clamp(2.5rem, 6vh, 4.75rem); font-weight: 300; line-height: .95; letter-spacing: -.07em; text-shadow: 0 2px 16px rgba(0, 0, 0, .85); }
-    .weather span:last-child { color: var(--muted); font-size: clamp(.7rem, .9vw, .82rem); line-height: 1.45; text-shadow: 0 1px 8px rgba(0, 0, 0, .9); }
+    .weather { grid-area: weather; min-height: 0; display: flex; flex-direction: column; justify-content: space-between; gap: clamp(.45rem, .9vh, .75rem); }
+    .weather-top { display: flex; justify-content: space-between; align-items: baseline; gap: .75rem; font-size: clamp(.75rem, .95vw, .88rem); color: var(--muted); text-shadow: 0 1px 8px rgba(0, 0, 0, .9); }
+    .weather-loc { font-weight: 600; color: var(--ink); }
+    .weather-hero { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 0; }
+    .weather-main { display: flex; align-items: baseline; gap: .85rem; flex-wrap: wrap; }
+    .weather-temp { font-size: clamp(2.4rem, 5.4vh, 4.25rem); font-weight: 300; line-height: .95; letter-spacing: -.06em; text-shadow: 0 2px 16px rgba(0, 0, 0, .85); }
+    .weather-cond { font-size: clamp(.95rem, 1.55vh, 1.2rem); font-weight: 500; color: var(--accent); text-shadow: 0 1px 10px rgba(0, 0, 0, .9); }
+    .weather-metrics { display: flex; flex-direction: column; gap: .25rem; font-size: clamp(.72rem, .92vw, .85rem); color: var(--muted); text-align: right; text-shadow: 0 1px 8px rgba(0, 0, 0, .9); flex-shrink: 0; }
+    .weather-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(74px, 1fr)); gap: clamp(.35rem, .7vw, .6rem); }
+    .forecast-tile { background: rgba(255, 255, 255, .08); border: 1px solid rgba(255, 255, 255, .14); border-radius: clamp(10px, 1vw, 14px); padding: clamp(.35rem, .65vh, .55rem) .45rem; text-align: center; display: flex; flex-direction: column; gap: .12rem; text-shadow: 0 1px 8px rgba(0, 0, 0, .85); }
+    .forecast-tile.is-today { background: rgba(155, 224, 255, .16); border-color: rgba(155, 224, 255, .45); }
+    .tile-label { font-size: clamp(.68rem, .85vw, .78rem); color: var(--muted); font-weight: 500; }
+    .tile-temp { font-size: clamp(.82rem, 1.2vh, .98rem); font-weight: 600; color: var(--ink); }
+    .tile-sub { font-size: clamp(.64rem, .78vw, .72rem); color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
     .grid { display: contents; }
     section, .weather { background: var(--panel); border: 1px solid var(--line); border-radius: clamp(14px, 1.5vw, 22px); padding: clamp(.75rem, 1.5vh, 1.15rem) clamp(.95rem, 1.5vw, 1.35rem); box-shadow: 0 12px 36px rgba(0, 0, 0, .35), inset 0 1px 0 rgba(255, 255, 255, .16); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); min-height: 0; }
     section { overflow: hidden; display: flex; flex-direction: column; }
@@ -99,12 +110,23 @@
     const limits = { world: 5, sport: 3, tech_science: 3, spanish_news: 3 };
     const weatherCodes = { 0: "Clear sky", 1: "Mainly clear", 2: "Partly cloudy", 3: "Overcast", 45: "Fog", 48: "Depositing rime fog", 51: "Light drizzle", 61: "Rain", 71: "Snow", 80: "Rain showers", 95: "Thunderstorm" };
     const formatDate = value => new Intl.DateTimeFormat("en-GB", { dateStyle: "long", timeZone: "Europe/Madrid" }).format(new Date(value));
+    const formatShortDay = value => new Intl.DateTimeFormat("en-GB", { weekday: "short", timeZone: "Europe/Madrid" }).format(new Date(value));
     const escapeHtml = value => String(value).replace(/[&<>"']/g, char => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#039;" }[char]));
+    function renderWeather(weather) {
+      const current = weather.current || {};
+      const forecast = Array.isArray(weather.forecast) ? weather.forecast : [];
+      const conditionText = weatherCodes[current.weather_code] || current.condition || "Current conditions";
+      const tilesHtml = forecast.slice(0, 4).map((day, index) => {
+        const label = index === 0 ? "Today" : formatShortDay(day.date);
+        const dayCondition = day.condition || (day.weather_code !== undefined ? weatherCodes[day.weather_code] : "") || "";
+        return `<div class="forecast-tile${index === 0 ? " is-today" : ""}"><span class="tile-label">${escapeHtml(label)}</span><span class="tile-temp">${day.temperature_min_c}–${day.temperature_max_c}°</span><span class="tile-sub">${escapeHtml(dayCondition)}</span></div>`;
+      }).join("");
+      document.querySelector("#weather").innerHTML = `<div class="weather-top"><span class="weather-loc">${escapeHtml(weather.location || "Inca, Mallorca")}</span><span>${escapeHtml(conditionText)}</span></div><div class="weather-hero"><div class="weather-main"><div class="weather-temp">${current.temperature_c}°</div><div class="weather-cond">${escapeHtml(conditionText)}</div></div><div class="weather-metrics"><span>Wind: ${current.wind_speed_kmh} km/h</span><span>Humidity: ${current.humidity_percent}%</span></div></div><div class="weather-strip">${tilesHtml}</div>`;
+    }
     fetch("edition.json", { cache: "no-store" }).then(response => { if (!response.ok) throw new Error("edition unavailable"); return response.json(); }).then(edition => {
       document.querySelector("#date").textContent = formatDate(edition.edition_date);
       document.querySelector("#updated").textContent = formatDate(edition.generated_at);
-      const current = edition.weather.current;
-      document.querySelector("#weather").innerHTML = `<strong>${current.temperature_c}°C</strong><span><b>${escapeHtml(edition.weather.location)}</b><br>${escapeHtml(weatherCodes[current.weather_code] || "Current conditions")} · ${current.wind_speed_kmh} km/h wind · ${current.humidity_percent}% humidity</span><span>${edition.weather.forecast.map(day => `${formatDate(day.date)}: ${day.temperature_min_c}–${day.temperature_max_c}°C`).join("<br>")}</span>`;
+      renderWeather(edition.weather);
       document.querySelector("#sections").innerHTML = Object.entries(edition.sections).map(([key, stories]) => `<section id="section-${key}"><h2>${labels[key]}</h2>${stories.slice(0, limits[key] || 3).map(story => `<article><h3><a href="${escapeHtml(story.url)}" target="_blank" rel="noopener">${escapeHtml(story.title)}</a></h3><div class="meta">${escapeHtml(story.source)}${story.published ? ` · ${formatDate(story.published)}` : ""}</div></article>`).join("")}</section>`).join("");
     }).catch(error => { document.querySelector("#sections").innerHTML = `<p class="error">Today's edition could not be loaded. Please try again later.</p>`; console.error(error); });
   </script>
