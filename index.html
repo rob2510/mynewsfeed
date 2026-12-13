@@ -63,15 +63,16 @@
     .weather-cond { font-size: clamp(.82rem, 1.3vh, 1rem); font-weight: 500; color: var(--accent); }
     .weather-submeta { font-size: clamp(.68rem, .82vw, .78rem); color: var(--muted); }
     .hourly-strip { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: clamp(.3rem, .55vw, .45rem); }
-    .hour-tile { background: rgba(255, 255, 255, .08); border: 1px solid rgba(255, 255, 255, .15); border-radius: 10px; padding: clamp(.3rem, .55vh, .45rem) .25rem; text-align: center; display: flex; flex-direction: column; gap: .1rem; text-shadow: 0 1px 8px rgba(0, 0, 0, .85); }
-    .hour-tile.is-next { background: rgba(155, 224, 255, .16); border-color: rgba(155, 224, 255, .45); }
+    .hour-tile { padding: clamp(.3rem, .55vh, .45rem) .25rem; text-align: center; display: flex; flex-direction: column; gap: .1rem; text-shadow: 0 1px 8px rgba(0, 0, 0, .85); }
+    .hour-tile.is-next { color: var(--accent); }
     .hour-time { font-size: clamp(.64rem, .78vw, .74rem); color: var(--muted); }
-    .hour-icon { font-size: clamp(.9rem, 1.4vh, 1.15rem); line-height: 1.1; }
+    .hour-icon { font-size: clamp(1.25rem, 2.6vh, 1.8rem); line-height: 1.1; }
     .hour-temp { font-size: clamp(.76rem, 1.05vh, .88rem); font-weight: 600; }
     .hour-rain { font-size: clamp(.6rem, .72vw, .68rem); color: var(--accent); }
     .daily-strip { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(.35rem, .65vw, .55rem); border-top: 1px solid var(--line); padding-top: clamp(.4rem, .75vh, .6rem); }
-    .day-tile { background: rgba(255, 255, 255, .06); border: 1px solid rgba(255, 255, 255, .12); border-radius: 10px; padding: clamp(.28rem, .5vh, .42rem) .45rem; display: flex; align-items: center; justify-content: space-between; gap: .35rem; font-size: clamp(.68rem, .84vw, .78rem); text-shadow: 0 1px 8px rgba(0, 0, 0, .85); }
-    .day-tile.is-today { background: rgba(155, 224, 255, .15); border-color: rgba(155, 224, 255, .4); }
+    .day-tile { padding: clamp(.28rem, .5vh, .42rem) .45rem; display: flex; align-items: center; justify-content: space-between; gap: .35rem; font-size: clamp(.68rem, .84vw, .78rem); text-shadow: 0 1px 8px rgba(0, 0, 0, .85); }
+    .day-tile.is-today { color: var(--accent); }
+    .day-tile span:nth-child(2) { font-size: clamp(1.1rem, 2.2vh, 1.5rem); line-height: 1; }
     .day-name { color: var(--muted); font-weight: 500; }
     .day-range { font-weight: 600; color: var(--ink); }
     .grid { grid-area: categories; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(.65rem, 1.2vh, 1rem); min-height: 0; }
