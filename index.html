@@ -92,6 +92,7 @@
   </main>
   <script>
     const labels = { world: "World", sport: "Sport", tech_science: "Tech & Science", spanish_news: "Spanish News" };
+    const limits = { world: 5, sport: 3, tech_science: 3, spanish_news: 3 };
     const weatherCodes = { 0: "Clear sky", 1: "Mainly clear", 2: "Partly cloudy", 3: "Overcast", 45: "Fog", 48: "Depositing rime fog", 51: "Light drizzle", 61: "Rain", 71: "Snow", 80: "Rain showers", 95: "Thunderstorm" };
     const formatDate = value => new Intl.DateTimeFormat("en-GB", { dateStyle: "long", timeZone: "Europe/Madrid" }).format(new Date(value));
     const escapeHtml = value => String(value).replace(/[&<>"']/g, char => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#039;" }[char]));
@@ -100,7 +101,7 @@
       document.querySelector("#updated").textContent = formatDate(edition.generated_at);
       const current = edition.weather.current;
       document.querySelector("#weather").innerHTML = `<strong>${current.temperature_c}°C</strong><span><b>${escapeHtml(edition.weather.location)}</b><br>${escapeHtml(weatherCodes[current.weather_code] || "Current conditions")} · ${current.wind_speed_kmh} km/h wind · ${current.humidity_percent}% humidity</span><span>${edition.weather.forecast.map(day => `${formatDate(day.date)}: ${day.temperature_min_c}–${day.temperature_max_c}°C`).join("<br>")}</span>`;
-      document.querySelector("#sections").innerHTML = Object.entries(edition.sections).map(([key, stories]) => `<section id="section-${key}"><h2>${labels[key]}</h2>${stories.map(story => `<article><h3><a href="${escapeHtml(story.url)}" target="_blank" rel="noopener">${escapeHtml(story.title)}</a></h3><div class="meta">${escapeHtml(story.source)}${story.published ? ` · ${formatDate(story.published)}` : ""}</div></article>`).join("")}</section>`).join("");
+      document.querySelector("#sections").innerHTML = Object.entries(edition.sections).map(([key, stories]) => `<section id="section-${key}"><h2>${labels[key]}</h2>${stories.slice(0, limits[key] || 3).map(story => `<article><h3><a href="${escapeHtml(story.url)}" target="_blank" rel="noopener">${escapeHtml(story.title)}</a></h3><div class="meta">${escapeHtml(story.source)}${story.published ? ` · ${formatDate(story.published)}` : ""}</div></article>`).join("")}</section>`).join("");
     }).catch(error => { document.querySelector("#sections").innerHTML = `<p class="error">Today's edition could not be loaded. Please try again later.</p>`; console.error(error); });
   </script>
 </body>
