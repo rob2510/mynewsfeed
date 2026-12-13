@@ -1,0 +1,195 @@
+{
+  "edition_date": "2026-12-13",
+  "generated_at": "2026-12-13T10:27:59.576784+00:00",
+  "timezone": "Europe/Madrid",
+  "weather": {
+    "location": "Inca, Mallorca",
+    "provider": "Open-Meteo",
+    "current": {
+      "temperature_c": 14.4,
+      "humidity_percent": 67,
+      "weather_code": 0,
+      "wind_speed_kmh": 5.4
+    },
+    "forecast": [
+      {
+        "date": "2026-12-13",
+        "weather_code": 45,
+        "temperature_max_c": 17.2,
+        "temperature_min_c": 2.5,
+        "precipitation_probability": 0
+      },
+      {
+        "date": "2026-12-14",
+        "weather_code": 45,
+        "temperature_max_c": 18.8,
+        "temperature_min_c": 2.6,
+        "precipitation_probability": 0
+      },
+      {
+        "date": "2026-12-15",
+        "weather_code": 45,
+        "temperature_max_c": 18.2,
+        "temperature_min_c": 1.0,
+        "precipitation_probability": 0
+      },
+      {
+        "date": "2026-12-16",
+        "weather_code": 45,
+        "temperature_max_c": 17.8,
+        "temperature_min_c": 5.7,
+        "precipitation_probability": 0
+      }
+    ]
+  },
+  "sections": {
+    "world": [
+      {
+        "title": "Volunteers give mattresses and food to those displaced by Serbian blast",
+        "source": "BBC News",
+        "published": "2026-12-13T00:02:27+00:00",
+        "url": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss",
+        "summary": "Thousands of people evacuated from the area around Barič were asked late on Saturday to stay away from their homes due to a potential risk of further explosions."
+      },
+      {
+        "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+        "source": "BBC News",
+        "published": "2026-12-12T19:36:43+00:00",
+        "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+        "summary": "Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade."
+      },
+      {
+        "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+        "source": "BBC News",
+        "published": "2026-12-13T00:13:23+00:00",
+        "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+        "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety."
+      },
+      {
+        "title": "500 applications and no luck: A top student's battle to find a job in China",
+        "source": "BBC News",
+        "published": "2026-12-12T22:59:55+00:00",
+        "url": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
+        "summary": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy."
+      },
+      {
+        "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
+        "source": "BBC News",
+        "published": "2026-12-13T04:13:21+00:00",
+        "url": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss",
+        "summary": "The BBC's Tom Bateman looks at the impact of the Trump administration's so-called third country deportations programme, which deports migrants to countries they have no ties to."
+      }
+    ],
+    "sport": [
+      {
+        "title": "How fans versus owners battle gives Pochettino opportunity at Man Utd",
+        "source": "BBC Sport",
+        "published": "2026-12-13T07:39:01+00:00",
+        "url": "https://www.bbc.co.uk/sport/football/articles/crgqxpdp77pgo?at_medium=RSS&at_campaign=rss",
+        "summary": "Tony Pulis explains why Mauricio Pochettino's situation at Manchester United shows managers are not just tacticians and psychologists - they have to be politicians and peacemakers too."
+      },
+      {
+        "title": "Australia grind out draw in first Test with New Zealand",
+        "source": "BBC Sport",
+        "published": "2026-12-13T09:01:28+00:00",
+        "url": "https://www.bbc.co.uk/sport/cricket/articles/cqdr1vr5eyk3o?at_medium=RSS&at_campaign=rss",
+        "summary": "Australia captain Pat Cummins and wicketkeeper Alex Carey dig in against New Zealand, ensuring the home side come out of the first Test in Perth with a draw."
+      },
+      {
+        "title": "More glory for Greaves with dominant win over Wade",
+        "source": "BBC Sport",
+        "published": "2026-12-12T23:25:19+00:00",
+        "url": "https://www.bbc.co.uk/sport/darts/articles/crq5v600x54zo?at_medium=RSS&at_campaign=rss",
+        "summary": "Beau Greaves dominates James Wade 3-0 for her first World Darts Championship victory, while scratch golfer Jack Drayton makes a dream debut."
+      },
+      {
+        "title": "Have Hayes' once-intimidating USA lost their aura?",
+        "source": "BBC Sport",
+        "published": "2026-12-13T08:42:42+00:00",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cq4gn396924zo?at_medium=RSS&at_campaign=rss",
+        "summary": "The United States are powerhouses of women's football and head into the 2027 Women's World Cup as record four-time winners - but have they lost their aura?"
+      },
+      {
+        "title": "Drama, chaos and uncertainty - a game to sum up Man City's season",
+        "source": "BBC Sport",
+        "published": "2026-12-12T21:19:01+00:00",
+        "url": "https://www.bbc.co.uk/sport/articles/cm782gl93d3yo?at_medium=RSS&at_campaign=rss",
+        "summary": "Manchester City's dramatic 3-3 draw against Chelsea sums up Enzo Maresca's side's chaotic season and 101 minutes of action encapsulates the lack of control they possess both on and off the pitch."
+      }
+    ],
+    "tech_science": [
+      {
+        "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+        "source": "BBC Technology",
+        "published": "2026-12-12T11:14:55+00:00",
+        "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+        "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted"
+      },
+      {
+        "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+        "source": "BBC Technology",
+        "published": "2026-12-11T21:49:15+00:00",
+        "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+        "summary": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues."
+      },
+      {
+        "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+        "source": "BBC Technology",
+        "published": "2026-12-11T20:56:01+00:00",
+        "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+        "summary": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas."
+      },
+      {
+        "title": "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems",
+        "source": "BBC Technology",
+        "published": "2026-12-11T16:21:44+00:00",
+        "url": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss",
+        "summary": "Eaton Zveare is a hacker who tries to find weaknesses before criminals can - but AI is changing the game."
+      },
+      {
+        "title": "Acorn Computers co-founder Chris Curry dies aged 80",
+        "source": "BBC Technology",
+        "published": "2026-12-11T16:02:35+00:00",
+        "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o?at_medium=RSS&at_campaign=rss",
+        "summary": "Curry developed the BBC Micro computers, which introduced a generation of British schoolchildren to IT."
+      }
+    ],
+    "spanish_news": [
+      {
+        "title": "Catalan separatist leader returns to Spain after nine years in exile | Carles Puigdemont - The Guardian",
+        "source": "Google News Spain",
+        "published": "2026-12-12T20:46:00+00:00",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPaFFFTW1yM2NzSnFaeEZsdlJFMk5KWXNLMnJlU3BOVXFOMms2Xzd6UUdpb09QQzl0ZU1TT3VhUG55THhZV2F3eGtMeXpjUm1PcGRiQXdSTXVPSTBaSy1RamlXNktWdWFHaEpndG1fTUlMV3hiSlEwQ2pGUzVYRTVXM3U2a1NZX0tVY191bzQ2S214Rk1zbmJaeGhPZWlqaXNPWHZ2ZXpjWHFLdGRqNTFrQlZTUkI4dlh5T2NyU3p3YzNTRVdZS0lTcGpqamI?oc=5",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxPaFFFTW1yM2NzSnFaeEZsdlJFMk5KWXNLMnJlU3BOVXFOMms2Xzd6UUdpb09QQzl0ZU1TT3VhUG55THhZV2F3eGtMeXpjUm1PcGRiQXdSTXVPSTBaSy1RamlXNktWdWFHaEpndG1fTUlMV3hiSlEwQ2pGUzVYRTVXM3U2a1NZX0tVY191bzQ2S214Rk1zbmJaeGhPZWlqaXNPWHZ2ZXpjWHFLdGRqNTFrQlZTUkI4dlh5T2NyU3p3YzNTRVdZS0lTcGpqamI?oc=5\" target=\"_blank\">Catalan separatist leader returns to Spain after nine years in exile | Carles Puigdemont</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Guardian</font>"
+      },
+      {
+        "title": "Catalan separatist Puigdemont returns from exile, vows to revive independence drive - Reuters",
+        "source": "Google News Spain",
+        "published": "2026-12-12T21:39:46+00:00",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTUQxY0RzbW45d25JYzlyMU10NEI4ckFQeklnZnBYMExMS2phaTFsSC1CSFNDR2pMTmRld0tYTHJWeXkyeGNHazEyZEtwaVNEMXJmS0VaTkxZWEVZenpNdGEzTDhqT3c4R2duLTFYRDZfeENtZUxIdzVWTVNDTXV3dzgyWUpGNjBkQk5IU1MxeW9VeFRTeG1zZWpJR00wUFhYUGhSeVFfMTVPNEZTSkd0Smt5cm5oRlE?oc=5",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxNTUQxY0RzbW45d25JYzlyMU10NEI4ckFQeklnZnBYMExMS2phaTFsSC1CSFNDR2pMTmRld0tYTHJWeXkyeGNHazEyZEtwaVNEMXJmS0VaTkxZWEVZenpNdGEzTDhqT3c4R2duLTFYRDZfeENtZUxIdzVWTVNDTXV3dzgyWUpGNjBkQk5IU1MxeW9VeFRTeG1zZWpJR00wUFhYUGhSeVFfMTVPNEZTSkd0Smt5cm5oRlE?oc=5\" target=\"_blank\">Catalan separatist Puigdemont returns from exile, vows to revive independence drive</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>"
+      },
+      {
+        "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile - The Herald Journal",
+        "source": "Google News Spain",
+        "published": "2026-12-13T07:18:45+00:00",
+        "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOcnlEdThnNU1OQU8xZWdFSXVCcUdEazM5Zk1EYm5RS01qRFJwX21vcW5hWG4tSzJSRkRiSEtfX1BycWJaX1hNbXFidkg1QzJtY0lUTk5ZaE1JZ3kxaW9QQXNYOW5MakRHay1Ca01oallFYWNCWWoza0Noc0lYYWZ6YXBxUTNnVVN5c2JzQmtDc3B1Qm02OG11Z20wZEVOTGdCbkJPWXR2VF9kXzZOMXBZRXNzM3pXN1o0QXVEWnZqRlJkd0lYMjIwSTktZFBfbnlWZEdRLTNYWlNqbndGN014Q2VPV29lYlJCMG5BN2VGWTZXckNjd1VXdjBOSGdndw?oc=5",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi_gFBVV95cUxOcnlEdThnNU1OQU8xZWdFSXVCcUdEazM5Zk1EYm5RS01qRFJwX21vcW5hWG4tSzJSRkRiSEtfX1BycWJaX1hNbXFidkg1QzJtY0lUTk5ZaE1JZ3kxaW9QQXNYOW5MakRHay1Ca01oallFYWNCWWoza0Noc0lYYWZ6YXBxUTNnVVN5c2JzQmtDc3B1Qm02OG11Z20wZEVOTGdCbkJPWXR2VF9kXzZOMXBZRXNzM3pXN1o0QXVEWnZqRlJkd0lYMjIwSTktZFBfbnlWZEdRLTNYWlNqbndGN014Q2VPV29lYlJCMG5BN2VGWTZXckNjd1VXdjBOSGdndw?oc=5\" target=\"_blank\">Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Herald Journal</font>"
+      },
+      {
+        "title": "Ex-Catalan president renews independence call after returning to Spain from exile - BBC",
+        "source": "Google News Spain",
+        "published": "2026-12-12T13:56:31+00:00",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VVVhFM3VZWWpPUlNsbXA3WmVCbkhoVTJHZEhkU01JcDNSU1o1RzhmWldQR2I2ZDBCUVZTN2JjNmw0Sl9xQ3FpUVNreDJBSjJ0Tjg0b19qb0ItNTQ?oc=5",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VVVhFM3VZWWpPUlNsbXA3WmVCbkhoVTJHZEhkU01JcDNSU1o1RzhmWldQR2I2ZDBCUVZTN2JjNmw0Sl9xQ3FpUVNreDJBSjJ0Tjg0b19qb0ItNTQ?oc=5\" target=\"_blank\">Ex-Catalan president renews independence call after returning to Spain from exile</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BBC</font>"
+      },
+      {
+        "title": "Spain vs Italy football, FIFA U-17 World Cup 2026 final: European rivals chase historic triumph - where to watch live in India - Olympics",
+        "source": "Google News Spain",
+        "published": "2026-12-12T16:21:00+00:00",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORzlGTlV2YS10dlU2Z041cE9oX0tJMjJHQjhLWFJ5ZDhGYmMyeFE5NHZFME9EMHZLRFJZZzNyWTgwanV2TnZyYjhVbVltZjZUcEQ3SnhQNG9TYjVyVWNEeWh2UVFMUS05NlU2bXZCX0NaMldsdWdrRUJKQXkwTmZkdzBPZXdFdnpZN0Qwd0xIUEZrM0Q5UTNFZWdkMURRQlBBaVBqLUZERGhydHc?oc=5",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxORzlGTlV2YS10dlU2Z041cE9oX0tJMjJHQjhLWFJ5ZDhGYmMyeFE5NHZFME9EMHZLRFJZZzNyWTgwanV2TnZyYjhVbVltZjZUcEQ3SnhQNG9TYjVyVWNEeWh2UVFMUS05NlU2bXZCX0NaMldsdWdrRUJKQXkwTmZkdzBPZXdFdnpZN0Qwd0xIUEZrM0Q5UTNFZWdkMURRQlBBaVBqLUZERGhydHc?oc=5\" target=\"_blank\">Spain vs Italy football, FIFA U-17 World Cup 2026 final: European rivals chase historic triumph - where to watch live in India</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Olympics</font>"
+      }
+    ]
+  }
+}
