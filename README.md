@@ -10,7 +10,7 @@ python update_edition.py
 ```
 
 The updater retrieves Inca weather from [Open-Meteo](https://open-meteo.com/)
-and five stories per section from the configured RSS feeds. It writes the
+and ten stories per section from the configured RSS feeds. It writes the
 result to `edition.json`; `index.html` renders that file without a server.
 
 ## GitHub Pages

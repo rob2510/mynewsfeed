@@ -47,9 +47,9 @@
     .date { text-align: right; font-weight: 500; }
     .layout {
       display: grid;
-      grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
-      grid-template-rows: minmax(0, .95fr) minmax(0, .85fr) minmax(0, .85fr);
-      grid-template-areas: "weather sport" "world tech" "world spanish";
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      grid-template-rows: minmax(0, 1fr) minmax(0, 1fr);
+      grid-template-areas: "weather weather" "categories categories";
       gap: clamp(.65rem, 1.2vh, 1rem);
       min-height: 0;
       height: 100%;
@@ -74,19 +74,24 @@
     .day-tile.is-today { background: rgba(155, 224, 255, .15); border-color: rgba(155, 224, 255, .4); }
     .day-name { color: var(--muted); font-weight: 500; }
     .day-range { font-weight: 600; color: var(--ink); }
-    .grid { display: contents; }
-    section, .weather { background: var(--panel); border: 1px solid var(--line); border-radius: clamp(14px, 1.5vw, 22px); padding: clamp(.75rem, 1.5vh, 1.15rem) clamp(.95rem, 1.5vw, 1.35rem); box-shadow: 0 12px 36px rgba(0, 0, 0, .35), inset 0 1px 0 rgba(255, 255, 255, .16); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); min-height: 0; }
-    section { overflow: hidden; display: flex; flex-direction: column; }
-    section:nth-child(1) { grid-area: world; }
-    section:nth-child(2) { grid-area: sport; }
-    section:nth-child(3) { grid-area: tech; }
-    section:nth-child(4) { grid-area: spanish; }
-    h2 { margin: 0 0 clamp(.4rem, .8vh, .65rem); font: 600 clamp(1.05rem, 1.9vh, 1.35rem) Geist, system-ui, sans-serif; letter-spacing: -.03em; flex-shrink: 0; color: var(--accent); text-shadow: 0 1px 10px rgba(0, 0, 0, .85); }
+    .grid { grid-area: categories; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(.65rem, 1.2vh, 1rem); min-height: 0; }
+    .category-tile, .weather { background: var(--panel); border: 1px solid var(--line); border-radius: clamp(14px, 1.5vw, 22px); padding: clamp(.75rem, 1.5vh, 1.15rem) clamp(.95rem, 1.5vw, 1.35rem); box-shadow: 0 12px 36px rgba(0, 0, 0, .35), inset 0 1px 0 rgba(255, 255, 255, .16); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); min-height: 0; }
+    .category-tile { color: inherit; cursor: pointer; display: flex; flex-direction: column; justify-content: space-between; text-align: left; transition: background .2s ease, border-color .2s ease, transform .2s ease; }
+    .category-tile:hover, .category-tile:focus-visible { background: var(--panel-hover); border-color: var(--accent); transform: translateY(-2px); outline: none; }
+    h2 { margin: 0; font: 600 clamp(1.05rem, 1.9vh, 1.35rem) Geist, system-ui, sans-serif; letter-spacing: -.03em; color: var(--accent); text-shadow: 0 1px 10px rgba(0, 0, 0, .85); }
+    .category-count { color: var(--muted); font-size: clamp(.72rem, .9vw, .82rem); }
     article { border-top: 1px solid var(--line); padding: clamp(.4rem, .75vh, .65rem) 0; flex-shrink: 0; }
     article:first-of-type { border-top: 0; padding-top: 0; }
     a { color: inherit; text-decoration: none; display: block; }
     article a:hover { color: var(--accent); }
     article h3 { margin: 0 0 .2rem; font-size: clamp(.84rem, 1.4vh, .98rem); line-height: 1.28; font-weight: 500; text-shadow: 0 1px 10px rgba(0, 0, 0, .9); }
+    dialog { width: min(680px, calc(100% - 2rem)); max-height: min(80vh, 720px); padding: 0; color: var(--ink); background: rgba(9, 18, 36, .96); border: 1px solid var(--line); border-radius: 18px; box-shadow: 0 24px 80px rgba(0, 0, 0, .6); }
+    dialog::backdrop { background: rgba(0, 0, 0, .62); backdrop-filter: blur(4px); }
+    .dialog-content { padding: clamp(1rem, 2vw, 1.5rem); overflow: auto; max-height: min(80vh, 720px); }
+    .dialog-header { display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin-bottom: .65rem; }
+    .dialog-header h2 { margin: 0; }
+    .close-dialog { color: var(--muted); background: transparent; border: 1px solid var(--line); border-radius: 8px; padding: .35rem .65rem; cursor: pointer; font: inherit; }
+    .close-dialog:hover, .close-dialog:focus-visible { color: var(--ink); border-color: var(--accent); outline: none; }
     footer { margin-top: 0; color: var(--muted); font-size: clamp(.68rem, .85vw, .78rem); text-align: center; flex-shrink: 0; text-shadow: 0 1px 10px rgba(0, 0, 0, .9); }
     .error { color: #ffd2d2; background: #6d283d99; padding: 1rem; border-radius: 12px; }
     @media (max-width: 720px) {
@@ -95,8 +100,8 @@
       main { height: auto; min-height: 100vh; padding: 1.25rem; display: block; }
       header { align-items: start; flex-direction: column; margin-bottom: 1.25rem; }
       .date { text-align: left; }
-      .layout { height: auto; grid-template-columns: 1fr; grid-template-rows: auto; grid-template-areas: "weather" "world" "sport" "tech" "spanish"; gap: 1rem; }
-      section { overflow: visible; }
+      .layout { height: auto; grid-template-columns: 1fr; grid-template-rows: auto; grid-template-areas: "weather" "categories"; gap: 1rem; }
+      .grid { grid-template-columns: 1fr 1fr; }
       .weather { min-height: 220px; }
       .weather-top-grid { grid-template-columns: 1fr; }
       footer { margin-top: 1rem; }
@@ -110,11 +115,17 @@
       <div id="weather" class="weather" aria-live="polite">Loading Inca weather...</div>
       <div id="sections" class="grid"></div>
     </div>
-    <footer>Headlines link to their original publishers. Weather: Open-Meteo. Updated <span id="updated">—</span>.</footer>
+    <footer>Choose a category to read its latest headlines. Weather: Open-Meteo. Updated <span id="updated">—</span>.</footer>
   </main>
+  <dialog id="article-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-content">
+      <div class="dialog-header"><h2 id="dialog-title"></h2><button class="close-dialog" type="button" aria-label="Close headlines">Close</button></div>
+      <div id="dialog-articles"></div>
+    </div>
+  </dialog>
   <script>
     const labels = { world: "World", sport: "Sport", tech_science: "Tech & Science", spanish_news: "Spanish News" };
-    const limits = { world: 5, sport: 3, tech_science: 3, spanish_news: 3 };
+    const articleLimit = 10;
     const weatherIcons = {
       0: "☀️", 1: "🌤️", 2: "⛅", 3: "☁️",
       45: "🌫️", 48: "🌫️", 51: "🌦️", 53: "🌦️",
@@ -190,12 +201,20 @@
       const dailyHtml = weather.days.map(day => `<div class="day-tile${day.isToday ? " is-today" : ""}"><span class="day-name">${day.label}</span><span>${weatherIcons[day.code] || "🌤️"}</span><span class="day-range">${day.min}–${day.max}°</span></div>`).join("");
       document.querySelector("#weather").innerHTML = `<div class="weather-top-grid"><div class="weather-now"><div class="weather-loc">${escapeHtml(weather.location)}</div><div class="weather-temp-row"><span class="weather-temp">${weather.temp}°</span><span class="weather-cond">${escapeHtml(condition)}</span></div><div class="weather-submeta">Wind ${weather.wind} km/h · Humidity ${weather.humidity}%</div></div><div class="hourly-strip">${hourlyHtml}</div></div><div class="daily-strip">${dailyHtml}</div>`;
     }
+    function showCategory(key, stories) {
+      document.querySelector("#dialog-title").textContent = labels[key];
+      document.querySelector("#dialog-articles").innerHTML = stories.slice(0, articleLimit).map(story => `<article><h3><a href="${escapeHtml(story.url)}" target="_blank" rel="noopener">${escapeHtml(story.title)}</a></h3><div class="meta">${escapeHtml(story.source)}${story.published ? ` · ${formatDate(story.published)}` : ""}</div></article>`).join("");
+      document.querySelector("#article-dialog").showModal();
+    }
     fetch("edition.json", { cache: "no-store" }).then(response => { if (!response.ok) throw new Error("edition unavailable"); return response.json(); }).then(edition => {
       document.querySelector("#date").textContent = formatDate(edition.edition_date);
       document.querySelector("#updated").textContent = formatDate(edition.generated_at);
       loadLiveWeather(edition.weather);
-      document.querySelector("#sections").innerHTML = Object.entries(edition.sections).map(([key, stories]) => `<section id="section-${key}"><h2>${labels[key]}</h2>${stories.slice(0, limits[key] || 3).map(story => `<article><h3><a href="${escapeHtml(story.url)}" target="_blank" rel="noopener">${escapeHtml(story.title)}</a></h3><div class="meta">${escapeHtml(story.source)}${story.published ? ` · ${formatDate(story.published)}` : ""}</div></article>`).join("")}</section>`).join("");
+      document.querySelector("#sections").innerHTML = Object.entries(edition.sections).map(([key, stories]) => `<button class="category-tile" type="button" data-category="${escapeHtml(key)}"><h2>${escapeHtml(labels[key] || key)}</h2><span class="category-count">${Math.min(stories.length, articleLimit)} latest articles</span></button>`).join("");
+      document.querySelectorAll(".category-tile").forEach(tile => tile.addEventListener("click", () => showCategory(tile.dataset.category, edition.sections[tile.dataset.category])));
     }).catch(error => { document.querySelector("#sections").innerHTML = `<p class="error">Today's edition could not be loaded. Please try again later.</p>`; console.error(error); });
+    document.querySelector(".close-dialog").addEventListener("click", () => document.querySelector("#article-dialog").close());
+    document.querySelector("#article-dialog").addEventListener("click", event => { if (event.target === event.currentTarget) event.currentTarget.close(); });
   </script>
 </body>
 </html>

@@ -18,7 +18,7 @@ import feedparser
 ROOT = Path(__file__).resolve().parent
 OUTPUT = ROOT / "edition.json"
 USER_AGENT = "mallorca-newsroom/1.0 (+https://github.com/)"
-MAX_HEADLINES = 5
+MAX_HEADLINES = 10
 
 FEEDS = {
     "world": [
