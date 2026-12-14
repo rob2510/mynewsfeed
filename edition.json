@@ -1,192 +1,199 @@
 {
-  "edition_date": "2026-12-13",
-  "generated_at": "2026-12-13T18:44:04.906808+00:00",
+  "edition_date": "2026-12-14",
+  "generated_at": "2026-12-14T05:29:14.135662+00:00",
   "timezone": "Europe/Madrid",
   "weather": {
     "location": "Inca, Mallorca",
     "provider": "Open-Meteo",
     "current": {
-      "temperature_c": 8.9,
-      "humidity_percent": 95,
+      "temperature_c": 4.8,
+      "humidity_percent": 97,
       "weather_code": 45,
       "wind_speed_kmh": 4.8
     },
     "forecast": [
       {
-        "date": "2026-12-13",
-        "weather_code": 45,
-        "temperature_max_c": 17.4,
-        "temperature_min_c": 2.4,
-        "precipitation_probability": 0
-      },
-      {
         "date": "2026-12-14",
         "weather_code": 45,
-        "temperature_max_c": 18.0,
-        "temperature_min_c": 2.8,
+        "temperature_max_c": 17.9,
+        "temperature_min_c": 3.5,
         "precipitation_probability": 0
       },
       {
         "date": "2026-12-15",
         "weather_code": 45,
-        "temperature_max_c": 17.9,
-        "temperature_min_c": 1.2,
+        "temperature_max_c": 18.1,
+        "temperature_min_c": 1.5,
         "precipitation_probability": 0
       },
       {
         "date": "2026-12-16",
         "weather_code": 45,
-        "temperature_max_c": 18.0,
-        "temperature_min_c": 5.6,
-        "precipitation_probability": 0
+        "temperature_max_c": 17.8,
+        "temperature_min_c": 5.8,
+        "precipitation_probability": 3
+      },
+      {
+        "date": "2026-12-17",
+        "weather_code": 80,
+        "temperature_max_c": 16.4,
+        "temperature_min_c": 6.7,
+        "precipitation_probability": 41
       }
     ]
   },
   "sections": {
     "world": [
       {
-        "title": "Bondi anniversary latest updates: surf lifesavers gather on beach as Australia marks one year since attack",
+        "title": "Organ donation: Why Germany excludes potential donors",
+        "source": "Deutsche Welle",
+        "published": "2026-12-14T05:25:00+00:00",
+        "url": "https://www.dw.com/en/organ-donation-why-germany-excludes-potential-donors/a-80210147?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "In Germany, organ donation is only possible if the patient is confirmed to have died a brain death. In cases of circulatory death, donation is prohibited. But other countries permit it — and are able to save more lives."
+      },
+      {
+        "title": "Bondi anniversary latest updates: Minns says ‘we can’t go back to normal’; Marles vows to ‘rapidly’ deliver outcomes of antisemitism royal commission",
         "source": "The Guardian",
-        "published": "2026-12-13T18:32:12+00:00",
+        "published": "2026-12-14T05:19:10+00:00",
         "url": "https://www.theguardian.com/australia-news/live/2026/dec/14/bondi-beach-terror-attack-one-year-anniversary-ntwnfb",
-        "summary": "<p>Events will be held in Sydney to commemorate the people who were killed in last year’s massacre. Follow updates </p><p>Lifesavers are beginning to gather in their uniforms outside the Bondi Surf Bathers Life Saving club, ahead of its flag being lowered to half mast and volunteers to stand at the sand and face the water, as they did last year.</p><p>In front of them, Bondi Beach is, in some ways, business as usual. Early risers jog and walk their dogs as the sun begins to come up in the sky.</p> <a href=\"https://www.theguardian.com/australia-news/live/2026/dec/14/bondi-beach-terror-attack-one-year-anniversary-ntwnfb\">Continue reading...</a>"
+        "summary": "<p>Events are being held in Sydney to commemorate the people who were killed in last year’s massacre. Follow updates</p><p><strong>Governor general says surf lifesavers showed ‘what courage looks like’</strong></p><p>The governor general, <strong>Sam Mostyn</strong>, spoke to reporters earlier outside Bondi pavilion, while dressed in surf lifesaving gear.</p><p>They showed what courage looks like and what compassion looks like, not just as surf lifesavers but as Australians. They care so deeply about this community and everyone in it.</p><p>It doesn’t matter who they’re saving, they’re all Australians and they believe in community. And that community is healing and rebuilding here, and they feel it viscerally on this anniversary.</p> <a href=\"https://www.theguardian.com/australia-news/live/2026/dec/14/bondi-beach-terror-attack-one-year-anniversary-ntwnfb\">Continue reading...</a>"
       },
       {
-        "title": "Who is David Lisnard, the hardliner emerging as a challenger to Marine Le Pen?",
+        "title": "‘Gambling with our survival’: Greens call for urgent AI controls as Albanese meets with OpenAI and Anthropic",
         "source": "The Guardian",
-        "published": "2026-12-13T18:21:36+00:00",
-        "url": "https://www.theguardian.com/world/2026/dec/12/david-lisnard-hardline-libertarian-challenge-le-pen",
-        "summary": "<p>Rightwing mayor of Cannes, who is rising in presidential polls, wants to cut public spending and has been likened to Argentina’s Javier Milei</p><p></p><p>He styles himself as a marathon-running, punk-loving, anti-woke and free-market radical who believes he can hold back the rise of the French far-right leader Marine Le Pen.</p><p>David Lisnard, the conservative mayor of Cannes, has held his first big presidential election rally as he tries to build on a sudden rise in the polls and his belief that the “French welfare state is dead”.</p> <a href=\"https://www.theguardian.com/world/2026/dec/12/david-lisnard-hardline-libertarian-challenge-le-pen\">Continue reading...</a>"
+        "published": "2026-12-14T05:10:05+00:00",
+        "url": "https://www.theguardian.com/australia-news/2026/dec/14/artificial-intelligence-david-shoebridge-albanese-cyber-attacks-hacks",
+        "summary": "<p><strong>Exclusive:</strong> David Shoebridge rejects Labor’s mooted plans for copyright reforms, potentially dooming government’s AI plans</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>The Labor government must urgently implement strict controls on advanced artificial intelligence technology, Greens leader David Shoebridge has demanded, warning that not doing so would be “gambling with our very survival on the planet”.</p><p>As the prime minister, Anthony Albanese, <a href=\"https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks\">met the bosses of OpenAI and Anthropic</a> in Miami, Shoebridge said Australia should join with allies to <a href=\"https://www.theguardian.com/commentisfree/2026/aug/11/openai-anthropic-google-deepmind-letter\">limit “recursive self-improvement”</a> (RSI) – when AI creates better versions of itself – a major <a href=\"https://www.theguardian.com/technology/2026/sep/12/we-must-slow-the-pace-ceo-of-anthropic-calls-for-an-ai-slowdown\">concern for those frontier labs</a> and tech experts.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/14/artificial-intelligence-david-shoebridge-albanese-cyber-attacks-hacks\">Continue reading...</a>"
       },
       {
-        "title": "Aid pours in for survivors of Serbia’s deadly factory blasts",
+        "title": "Trump ‘not happy’ with Houthi targeting of Saudi Arabia",
         "source": "Al Jazeera",
-        "published": "2026-12-13T18:21:32+00:00",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/aid-pours-in-for-survivors-of-serbias-deadly-factory-blasts?traffic_source=rss",
-        "summary": "A sports hall has become the centre of a huge community relief effort after deadly factory blasts near Belgrade."
+        "published": "2026-12-14T03:52:09+00:00",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/trump-not-happy-with-houthi-targeting-of-saudi-arabia?traffic_source=rss",
+        "summary": "US President Donald Trump said he was ‘not happy’ with Houthi attacks on Saudi Arabia."
       },
       {
-        "title": "New York Archbishop named among Pope Leo's first new cardinals",
-        "source": "NPR",
-        "published": "2026-12-13T17:58:29+00:00",
-        "url": "https://www.npr.org/2026/12/13/nx-s1-6077452/new-york-archbishop-named-among-pope-leos-first-new-cardinals",
-        "summary": "Pope Leo XIV said Sunday that seven men will be made cardinals in February, including New York Archbishop Ronald Hicks."
-      },
-      {
-        "title": "Republicans win final two seats in US Congress",
+        "title": "Australia’s Albanese calls for human oversight as AI cyberattacks escalate",
         "source": "Al Jazeera",
-        "published": "2026-12-13T17:29:40+00:00",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/republicans-win-final-two-seats-in-us-congress?traffic_source=rss",
-        "summary": "Republicans have secured the final congressional runoffs."
+        "published": "2026-12-14T03:41:08+00:00",
+        "url": "https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate?traffic_source=rss",
+        "summary": "Opposition says Australia is &#039;under cyber siege&#039; as data of millions exposed in tsunami of hacks."
       },
       {
-        "title": "Nigerian opposition leader Atiku decries alleged attack on campaign",
-        "source": "Deutsche Welle",
-        "published": "2026-12-13T17:22:00+00:00",
-        "url": "https://www.dw.com/en/nigerian-opposition-leader-atiku-decries-alleged-attack-on-campaign/a-80213370?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "Atiku Abubakar's ADC party said there was a \"calculated assassination\" attempt prior to the rally in Rivers state, but local police have rejected the claims."
-      },
-      {
-        "title": "TV actor Lee Majors dies aged 87",
-        "source": "BBC World",
-        "published": "2026-12-13T16:43:12+00:00",
-        "url": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
-        "summary": "Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy and The Six Million Dollar Man."
-      },
-      {
-        "title": "Lee Majors, who starred in 'The Fall Guy' and 'The Six Million Dollar Man,' has died",
-        "source": "NPR",
-        "published": "2026-12-13T16:15:09+00:00",
-        "url": "https://www.npr.org/2026/12/13/nx-s1-105577/lee-majors-six-million-dollar-man-actor-died",
-        "summary": "In <em>The Six Million Dollar Man</em>, Majors played Steve Austin, an astronaut who receives bionic implants that give him superhuman strength. At first, he wasn't sure he wanted the role."
-      },
-      {
-        "title": "Israeli PM Eisenkot to launch independent probe into October 7 attacks",
-        "source": "Deutsche Welle",
-        "published": "2026-12-13T15:57:00+00:00",
-        "url": "https://www.dw.com/en/israeli-pm-eisenkot-to-launch-independent-probe-into-october-7-attacks/a-80213057?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "New Israeli Prime Minister Gadi Eisenkot has promised to set up an independent state inquiry into the Hamas attack. His predecessor, Benjamin Netanyahu, long opposed such demands."
-      },
-      {
-        "title": "French right-wing mayor Lisnard launches presidential campaign",
+        "title": "Dozens dead as powerful earthquake strikes north-western China",
         "source": "France 24",
-        "published": "2026-12-13T15:53:50+00:00",
-        "url": "https://www.france24.com/en/french-right-wing-mayor-lisnard-launches-presidential-campaign",
-        "summary": "David Lisnard, the mayor of Cannes shaking up the 2027 French presidential race, holds his first major campaign rally in Lyon Sunday. The right-wing candidate has emerged as a significant contender in an election race marked by bitter divisions between supporters of far-right frontrunner Marine Le Pen and the hard-left's Jean-Luc Mélenchon. France 24 journalist Antonia Kerrigan tells us more from his meeting."
+        "published": "2026-12-14T03:08:33+00:00",
+        "url": "https://www.france24.com/en/asia-pacific/20261214-39-dead-powerful-earthquake-north-western-china",
+        "summary": "An earthquake struck Huining County in northwestern China’s Gansu province early on Monday, killing at least 39 people and injuring 88 others, state media reported. State broadcaster CCTV showed footage of buildings reduced to rubble and said rescuers were searching for 41 people believed to be trapped beneath the debris."
+      },
+      {
+        "title": "Former Canadian Prime Minister Paul Martin dies at 88",
+        "source": "Deutsche Welle",
+        "published": "2026-12-14T02:54:00+00:00",
+        "url": "https://www.dw.com/en/former-canadian-prime-minister-paul-martin-dies-at-88/a-80214602?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "Paul Martin, who was one of Canada's most important finance ministers, has died at the age of 88. Martin helped establish the Group of 20 (G20) forum in 1999."
+      },
+      {
+        "title": "At least 61 dead after earthquake hits China",
+        "source": "Sky News",
+        "published": "2026-12-14T02:23:00+00:00",
+        "url": "https://news.sky.com/story/at-least-37-dead-and-over-80-injured-after-earthquake-hits-china-13623582",
+        "summary": "At least 61 people have been killed after a 5.8-magnitude earthquake struck China early on Monday, according to state media."
+      },
+      {
+        "title": "Watch: Bondi surf lifesavers reflect on first anniversary of shooting",
+        "source": "BBC World",
+        "published": "2026-12-14T01:45:17+00:00",
+        "url": "https://www.bbc.co.uk/news/videos/cmq5vx3195lyo?at_medium=RSS&at_campaign=rss",
+        "summary": "The attack on 14 December 2025, which was Australia's worst mass shooting in almost three decades, killed 15 people. A 16th person died from her injuries last month."
+      },
+      {
+        "title": "Aston Martin F1 team ends relationship with company making Israeli attack drone",
+        "source": "Sky News",
+        "published": "2026-12-14T01:33:00+00:00",
+        "url": "https://news.sky.com/story/aston-martin-f1-team-ends-relationship-with-ondas-inc-company-making-israeli-attack-drone-13623581",
+        "summary": "The Aston Martin Formula One team has ended a partnership with a company building Israel's next-generation military tactical attack drones."
       }
     ],
     "sport": [
       {
-        "title": "Vote frozen for Sports Personality of the Year 2026",
-        "source": "BBC Sport",
-        "published": "2026-12-13T18:41:18+00:00",
-        "url": "https://www.bbc.co.uk/sport/articles/cjn50l4e106xo?at_medium=RSS&at_campaign=rss",
-        "summary": "Vote from a shortlist of six for the BBC Sports Personality of the Year award."
-      },
-      {
-        "title": "BBC Sports Personality of the Year 2026 – live",
-        "source": "The Guardian Sport",
-        "published": "2026-12-13T18:38:28+00:00",
-        "url": "https://www.theguardian.com/sport/live/2026/dec/13/bbc-sports-personality-of-the-year-2026-live",
-        "summary": "<ul><li><p>All the awards as they happen from 5.45pm (GMT)</p></li><li><p><a href=\"https://www.theguardian.com/sport/2026/dec/09/the-anti-sports-personality-of-the-year-awards-2026\">Anti-Spoty awards 2026</a> | <a href=\"mailto:tanya.aldred@guardian.co.uk\">Mail Tanya</a> with your thoughts</p></li></ul><p><strong>Kane led England to their</strong> best finish in the World Cup since 1966, and won the Ballon D’Or just a few weeks ago. He’s in angora jumper and brown jacket from Germany via medialink, a rather gorgeous christmas tree in the background.</p><p>“The recovery is going well, I’m disappointed not to be there, hopefully will be back in February to rest and recover.</p> <a href=\"https://www.theguardian.com/sport/live/2026/dec/13/bbc-sports-personality-of-the-year-2026-live\">Continue reading...</a>"
-      },
-      {
-        "title": "NFL week 14: Bengals v Chiefs, Lions v Titans, and more – live",
-        "source": "The Guardian Sport",
-        "published": "2026-12-13T18:37:43+00:00",
-        "url": "https://www.theguardian.com/sport/live/2026/dec/13/nfl-week-14-bengals-v-chiefs-lions-v-titans-and-more-live",
-        "summary": "<p> NFL updates from 6pm GMT kick-offs<br /> <a href=\"https://www.theguardian.com/sport/2026/dec/09/bill-belichick-nfl-return-rumors-unc-tar-heels\">Why would any team want Belichick?</a> | <a href=\"mailto:graham.searles.casual@guardian.co.uk\">Mail Graham</a></p><p><strong>TOUCHDOWN! Saints 0-7 Panthers 10:51, 1st quarter</strong></p><p>B Young to T Tremble for 16 yards</p><p>R Sanders 33 yard rush</p><p>CJ Stroud to X Hutchinson for six yards</p> <a href=\"https://www.theguardian.com/sport/live/2026/dec/13/nfl-week-14-bengals-v-chiefs-lions-v-titans-and-more-live\">Continue reading...</a>"
-      },
-      {
-        "title": "Chawinga voted BBC Women's Footballer of the Year",
-        "source": "BBC Sport",
-        "published": "2026-12-13T18:35:22+00:00",
-        "url": "https://www.bbc.co.uk/sport/articles/cqvg20mv2l7vo?at_medium=RSS&at_campaign=rss",
-        "summary": "Kansas City Current and Malawi forward Temwa Chawinga is voted BBC World Service Women's Footballer of the Year 2026."
-      },
-      {
-        "title": "Jackson scores hat-trick as Villa hit Coventry for six",
-        "source": "Sky Sports",
-        "published": "2026-12-13T18:30:00+00:00",
-        "url": "https://www.skysports.com/football/coventry-city-vs-aston-villa/report/559586",
-        "summary": "Hat-trick hero Nicolas Jackson guided Aston Villa to a dominant 6-0 win at Coventry City to extend their unbeaten run to 11 games in the Premier League."
-      },
-      {
-        "title": "'Hat-trick on the road!' - Jackson third sinks Coventry",
-        "source": "Sky Sports",
-        "published": "2026-12-13T18:25:00+00:00",
-        "url": "https://www.skysports.com/watch/video/13623462/hat-trick-hero-nicolas-jackson-third-sinks-coventry",
-        "summary": "Hat-trick hero! Nicolas Jackson third sinks Coventry."
-      },
-      {
-        "title": "Sources: Man City appeal against landmark guilty verdict to start on Monday",
+        "title": "Big questions from NFL Week 14: What's left for the 49ers? Browns' ceiling with Shedeur Sanders?",
         "source": "ESPN",
-        "published": "2026-12-13T18:13:24+00:00",
-        "url": "https://www.espn.com/soccer/story/_/id/50769808/man-city-appeal-guilty-verdict",
-        "summary": "Manchester City's appeal against a verdict of serious financial misconduct is set to begin on Monday, sources have told ESPN."
+        "published": "2026-12-14T05:18:19+00:00",
+        "url": "https://www.espn.com/nfl/story/_/id/50770979/week-14-sunday-games-takeaways-questions-2026",
+        "summary": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each Sunday game. Here's what we learned from Week 14."
       },
       {
-        "title": "Sayin it again: Injured Ohio State QB1 agrees to return, sources say",
+        "title": "Uncapped Owen fuelled by tough month with Wales",
+        "source": "BBC Sport",
+        "published": "2026-12-14T05:17:06+00:00",
+        "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c9143dnnp00lo?at_medium=RSS&at_campaign=rss",
+        "summary": "Uncapped Dragons centre Aneurin Owen hungry for more after being a member of Wales' squad for the Nations Championship."
+      },
+      {
+        "title": "Josh Allen erupts in second half to key comeback Bills victory over Packers",
         "source": "ESPN",
-        "published": "2026-12-13T18:13:23+00:00",
-        "url": "https://www.espn.com/college-football/story/_/id/50770730/sources-qb-julian-sayin-return-ohio-state-new-deal",
-        "summary": "Ohio State quarterback Julian Sayin has agreed to a new deal to return to the Buckeyes for the 2027 season, sources told ESPN's Pete Thamel."
+        "published": "2026-12-14T05:01:24+00:00",
+        "url": "https://www.espn.com/nfl/story/_/id/50736856/bills-beat-packers-sunday-night-football-josh-allen-jordan-love",
+        "summary": "The Bills came back from the brink, using five consecutive touchdown drives to erase a three-score deficit in Green Bay."
+      },
+      {
+        "title": "December 14th - Open door FOURTEEN of the Sky Sports Advent Calendar",
+        "source": "Sky Sports",
+        "published": "2026-12-14T05:00:00+00:00",
+        "url": "https://www.skysports.com/watch/video/13622275/ssn-advent-calendar-day-14-digi",
+        "summary": "It's December 14th, what's behind the fourteenth door of the Sky Sports Advent Calendar?"
+      },
+      {
+        "title": "‘Could 2027 just please start’: Lindsey Vonn has surgery on cancerous cells under eyelid",
+        "source": "The Guardian Sport",
+        "published": "2026-12-14T01:55:50+00:00",
+        "url": "https://www.theguardian.com/sport/2026/dec/13/could-2027-just-please-start-lindsey-vonn-has-surgery-on-cancerous-cells-under-eyelid",
+        "summary": "<ul><li><p>Operation comes after year filled with injuries</p></li><li><p>Skier reminds followers to have skin checked</p></li></ul><p>Lindsey Vonn has said that she underwent surgery to have cancerous cells removed from underneath her eyelid.</p><p>The 42-year-old explained that basal cells were found after having a mole tested a few weeks ago. She said the cancer cells needed to be removed as soon as possible.</p> <a href=\"https://www.theguardian.com/sport/2026/dec/13/could-2027-just-please-start-lindsey-vonn-has-surgery-on-cancerous-cells-under-eyelid\">Continue reading...</a>"
+      },
+      {
+        "title": "‘This isn’t a T20’: Perth pitch defended after Australia-New Zealand go-slow ends in draw",
+        "source": "The Guardian Sport",
+        "published": "2026-12-14T00:26:05+00:00",
+        "url": "https://www.theguardian.com/sport/2026/dec/14/australia-vs-new-zealand-draw-perth-pitch-conditions",
+        "summary": "<ul><li><p>Draw played out on day five on flat Optus Stadium pitch</p></li><li><p>‘Five-day Test cricket should be played like this,’ says WA chief</p></li></ul><p>Australia and New Zealand’s bowlers are counting the costs of a brutal grind under the West Australian sun. But administrators who oversaw the rollout of the flattest Perth pitch in recent memory say the drawn series-opener that resulted is simply how Test cricket should be played.</p><p>“It’s been a good Test match. A proper game of Test cricket,” WA Cricket chief executive John Stephenson told SEN radio on day five at Optus Stadium. “There’s been a lot of drama in this Test match, stories within stories and that’s what it’s all about. This isn’t a T20 ... five-day Test cricket should be played like this.”</p> <a href=\"https://www.theguardian.com/sport/2026/dec/14/australia-vs-new-zealand-draw-perth-pitch-conditions\">Continue reading...</a>"
+      },
+      {
+        "title": "'Positive and brave' - have Arsenal got their confidence back?",
+        "source": "BBC Sport",
+        "published": "2026-12-13T23:44:16+00:00",
+        "url": "https://www.bbc.co.uk/sport/football/videos/cmwy8z61dwwzo?at_medium=RSS&at_campaign=rss",
+        "summary": "Speaking on Match of the Day, Danny Murphy praises Arsenal's \"outstanding\" attack as they eased to a 4-1 victory against Bournemouth, taking them six points clear at the top of the Premier League."
+      },
+      {
+        "title": "Anderson takes swipe at pundits after feeling 'underestimated'",
+        "source": "Sky Sports",
+        "published": "2026-12-13T22:57:00+00:00",
+        "url": "https://www.skysports.com/watch/video/13623569/gary-anderson-fires-back-at-doubters-including-pundits-following-emphatic-first-round-world-championship-win",
+        "summary": "Gary Anderson reacts to his 3-0 victory over Jurjen van der Velde in the first round of the 2027 World Darts Championship, with the Flying Scotsman taking a swipe at pundits who have underestimated him"
       }
     ],
     "tech_science": [
       {
-        "title": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
+        "title": "In 2027, Apple could launch smart glasses and so many iPhones",
         "source": "TechCrunch",
-        "published": "2026-12-13T17:05:00+00:00",
-        "url": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off",
-        "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it."
+        "published": "2026-12-13T21:51:05+00:00",
+        "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones",
+        "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products."
       },
       {
-        "title": "There’s more to the AI viking slop that’s circulating the internet",
+        "title": "The best apps to make new friends right now",
         "source": "TechCrunch",
-        "published": "2026-12-13T16:00:00+00:00",
-        "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet",
-        "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements."
+        "published": "2026-12-13T20:00:00+00:00",
+        "url": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help",
+        "summary": "We've compiled a list of friendship apps, from friend discovery platforms like BFF to event-focused ones like Timeleft."
+      },
+      {
+        "title": "Justice made more music for GTA VI than the rest of their albums combined",
+        "source": "The Verge",
+        "published": "2026-12-13T19:43:13+00:00",
+        "url": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview",
+        "summary": "Justice have already had a storied career, but now the French electronic duo can add scoring the biggest video game ever to their resume. Xavier de Rosnay and Gaspard Aug&#233; created the score for Grand Theft Auto VI, scored the biggest hit of their career, and recently sat down with the BBC to talk about [&#8230;]"
       },
       {
         "title": "Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays",
@@ -194,13 +201,6 @@
         "published": "2026-12-13T15:34:23+00:00",
         "url": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
         "summary": "If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now through December 19th, the Nintendo Switch 2 and Switch Sports Resort Bundle, which includes a three-month individual subscription to Nintendo Switch Online and a digital copy of Switch Sports Resort, is available for $499 ($30 off) [&#8230;]"
-      },
-      {
-        "title": "My favorite albums of 2026",
-        "source": "The Verge",
-        "published": "2026-12-13T15:30:00+00:00",
-        "url": "https://www.theverge.com/entertainment/1055235/best-albums-of-2026",
-        "summary": "Every year I sit down and put together a list of my personal favorite albums. It's a thing I've done pretty regularly since high school (I can't help that I love a list). So, please indulge me for my final weekend media recommendation as I present my favorite albums of 2026. The year was definitely [&#8230;]"
       },
       {
         "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
@@ -233,46 +233,46 @@
     ],
     "spanish_news": [
       {
-        "title": "Los supervivientes de la explosión en Serbia: “Fue como una bomba atómica, de pronto se hizo de día”",
+        "title": "Las mejores productos del año: conservas, quesos, bebidas o dulces que nos gustaron en 2026",
         "source": "El País",
-        "published": "2026-12-13T18:37:55+00:00",
-        "url": "https://elpais.com/internacional/2026-12-13/los-supervivientes-de-la-explosion-en-serbia-fue-como-una-bomba-atomica-de-pronto-se-hizo-de-dia.html",
-        "summary": "Los damnificados lamentan la destrucción de sus viviendas mientras las autoridades improvisan albergues de emergencia"
+        "published": "2026-12-14T05:08:14+00:00",
+        "url": "https://elpais.com/gastronomia/el-comidista/2026-12-14/las-mejores-productos-del-ano-conservas-quesos-bebidas-o-dulces-que-nos-gustaron-en-2026.html",
+        "summary": "Estas son las delicias que han conquistado los corazones del equipo de El Comidista. Pueden servirte como inspiración para los regalos navideños"
       },
       {
-        "title": "Martín Landaluce, el talento de la Rafa Nadal Academy que conquista las Next Gen ATP Finals",
-        "source": "Última Hora",
-        "published": "2026-12-13T18:19:15+00:00",
-        "url": "https://www.ultimahora.es/deportes/tenis/2026/12/13/2769261/martin-landaluce-talento-rafa-nadal-academy-conquista-next-gen-atp-finals.html",
-        "summary": "Martín Landaluce ha cerrado la mejor temporada de su carrera con el título de las Next Gen ATP Finals. El tenista madrileño, integrante de la Rafa Nadal Academy de Manacor, se ha proclamado campeón este domingo en Reggio Calabria (Italia) tras superar al estadounidense Darwin Blanch en la final por 4-0, 4-2, 3-4 (4-7) y 4-2. Un triunfo que confirma su progresión y le sitúa entre los nombres propios de la nueva generación del tenis."
-      },
-      {
-        "title": "John McCarthy, el científico estadounidense que hace más de 70 años acuñó el término \"inteligencia artificial\" y predijo la actual revolución de la IA",
-        "source": "BBC Mundo",
-        "published": "2026-12-13T18:11:56+00:00",
-        "url": "https://www.bbc.com/mundo/articles/cqm2dml7xv2wo?at_medium=RSS&at_campaign=rss",
-        "summary": "McCarthy imaginó máquinas capaces de razonar y aprender; hoy, en plena revolución de la IA, una de sus grandes preguntas sigue sin respuesta: ¿qué significa realmente ser inteligente?"
-      },
-      {
-        "title": "Italia se impone a España en la final y conquista su primer mundial sub-17",
+        "title": "¿Por qué miramos peor al que vota distinto?",
         "source": "El País",
-        "published": "2026-12-13T18:10:58+00:00",
-        "url": "https://elpais.com/deportes/futbol/2026-12-13/italia-se-impone-a-espana-en-la-final-y-conquista-su-primer-mundial-sub-17.html",
-        "summary": "La selección ha caído otra vez en su quinta final del torneo, que es el único título que falta en las vitrinas del fútbol español"
+        "published": "2026-12-14T04:45:01+00:00",
+        "url": "https://elpais.com/podcasts/hoy-en-el-pais/2026-12-14/por-que-miramos-peor-al-que-vota-distinto.html",
+        "summary": "El periodista Ángel Munárriz y Luis Aguado, de More in Common, analizan una encuesta que retrata una España más dividida que nunca, con la inmigración como el gran tema de discordia y focos de tolerancia a la violencia política entre los jóvenes"
       },
       {
-        "title": "Basic Logic marca el ritmo en las Puerto Portals Dragon Winter Series",
-        "source": "Última Hora",
-        "published": "2026-12-13T17:25:00+00:00",
-        "url": "https://www.ultimahora.es/deportes/otros-deportes/2026/12/13/2769207/basic-logic-marca-ritmo-puerto-portals-dragon-winter-series.html",
-        "summary": "El austríaco Basic Logic, del armador Werner Deuring, se adjudicó la segunda cita de la décima entrega de las Puerto Portals Dragon Winter Series, que contó con una flota con representantes de ocho países, completó tres pruebas entre el viernes y el sábado. Eso sí, la falta de viento obligó a cancelar la jornada final del domingo, por lo que la clasificación final dejó al frente al Basic Logic, seguido de Meteor Racing. El Goldkante ocupó la tercera plaza con 17 puntos, los mismos que Puck, cuarto."
-      },
-      {
-        "title": "Por qué viven células de otros seres humanos en nuestro cuerpo y cómo pueden estar moldeando nuestra salud",
+        "title": "\"Aún era una niña y me obligaron a tener sexo con un hombre\": la isla donde las adolescentes son obligadas a tener hijos para ser \"esclavizados\"",
         "source": "BBC Mundo",
-        "published": "2026-12-13T16:43:57+00:00",
-        "url": "https://www.bbc.com/mundo/articles/c62kl721y3eko?at_medium=RSS&at_campaign=rss",
-        "summary": "Las llamadas células quiméricas podrían dar nuevas pistas sobre nuestra herencia genética y sobre cómo funcionan nuestros cuerpos."
+        "published": "2026-12-14T04:36:41+00:00",
+        "url": "https://www.bbc.com/mundo/articles/cmze76j0518jo?at_medium=RSS&at_campaign=rss",
+        "summary": "En la isla indonesia de Sumba, muchos sufren abusos horribles debido a un antiguo sistema de creencias que hace que algunos sean tratados como poco más que posesiones de los ricos."
+      },
+      {
+        "title": "El PSIB espera cerrar esta semana el nombre de su candidato al Consell",
+        "source": "Última Hora",
+        "published": "2026-12-14T03:48:02+00:00",
+        "url": "https://www.ultimahora.es/noticias/local/2026/12/14/2769307/psib-espera-cerrar-esta-semana-nombre-candidato-consell.html",
+        "summary": "El PSIB quiere resolver esta misma semana quién ocupará el puesto que ha dejado vacante Amanda Fernández como candidata a la presidencia del Consell de Mallorca, después de que la Ejecutiva le propusiera el pasado viernes como candidata al Govern y futura rival de Marga Prohens. La renuncia de Rosario Sánchez y la elección de Fernández como nueva aspirante al Govern deja por ahora en el aire quien será el candidato al Consell, puesto que ocupaba la propia Fernández."
+      },
+      {
+        "title": "Prohens prepara un decreto ley de urgencia para rescatar rebajas fiscales a la vivienda",
+        "source": "Última Hora",
+        "published": "2026-12-14T03:48:02+00:00",
+        "url": "https://www.ultimahora.es/noticias/local/2026/12/14/2769299/prohens-prepara-decreto-ley-urgencia-para-rescatar-rebajas-fiscales-vivienda.html",
+        "summary": "La norma se aprobará en caso de que no haya acuerdo con Vox para los Presupuestos e incluirá el paquete de medidas anticrisis."
+      },
+      {
+        "title": "500 aplicaciones y cero ofertas: el drama de los jóvenes chinos que no encuentran trabajo tras acabar la universidad",
+        "source": "BBC Mundo",
+        "published": "2026-12-14T01:43:39+00:00",
+        "url": "https://www.bbc.com/mundo/articles/cjy5xzrz0kygo?at_medium=RSS&at_campaign=rss",
+        "summary": "Para los graduados chinos, la creencia de que un título universitario les brindará una vida mejor se está desmoronando en una economía en plena desaceleración."
       }
     ]
   }
