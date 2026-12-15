@@ -1,278 +1,264 @@
 {
-  "edition_date": "2026-12-14",
-  "generated_at": "2026-12-14T05:29:14.135662+00:00",
+  "edition_date": "2026-12-15",
+  "generated_at": "2026-12-15T05:27:56.444558+00:00",
   "timezone": "Europe/Madrid",
   "weather": {
     "location": "Inca, Mallorca",
     "provider": "Open-Meteo",
     "current": {
-      "temperature_c": 4.8,
-      "humidity_percent": 97,
+      "temperature_c": 1.6,
+      "humidity_percent": 99,
       "weather_code": 45,
-      "wind_speed_kmh": 4.8
+      "wind_speed_kmh": 4.6
     },
     "forecast": [
       {
-        "date": "2026-12-14",
-        "weather_code": 45,
-        "temperature_max_c": 17.9,
-        "temperature_min_c": 3.5,
-        "precipitation_probability": 0
-      },
-      {
         "date": "2026-12-15",
         "weather_code": 45,
-        "temperature_max_c": 18.1,
-        "temperature_min_c": 1.5,
+        "temperature_max_c": 18.2,
+        "temperature_min_c": 1.4,
         "precipitation_probability": 0
       },
       {
         "date": "2026-12-16",
         "weather_code": 45,
-        "temperature_max_c": 17.8,
+        "temperature_max_c": 17.7,
         "temperature_min_c": 5.8,
-        "precipitation_probability": 3
+        "precipitation_probability": 0
       },
       {
         "date": "2026-12-17",
         "weather_code": 80,
+        "temperature_max_c": 16.2,
+        "temperature_min_c": 7.1,
+        "precipitation_probability": 51
+      },
+      {
+        "date": "2026-12-18",
+        "weather_code": 61,
         "temperature_max_c": 16.4,
-        "temperature_min_c": 6.7,
-        "precipitation_probability": 41
+        "temperature_min_c": 8.3,
+        "precipitation_probability": 55
       }
     ]
   },
   "sections": {
     "world": [
       {
-        "title": "Organ donation: Why Germany excludes potential donors",
-        "source": "Deutsche Welle",
-        "published": "2026-12-14T05:25:00+00:00",
-        "url": "https://www.dw.com/en/organ-donation-why-germany-excludes-potential-donors/a-80210147?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "In Germany, organ donation is only possible if the patient is confirmed to have died a brain death. In cases of circulatory death, donation is prohibited. But other countries permit it — and are able to save more lives."
-      },
-      {
-        "title": "Bondi anniversary latest updates: Minns says ‘we can’t go back to normal’; Marles vows to ‘rapidly’ deliver outcomes of antisemitism royal commission",
-        "source": "The Guardian",
-        "published": "2026-12-14T05:19:10+00:00",
-        "url": "https://www.theguardian.com/australia-news/live/2026/dec/14/bondi-beach-terror-attack-one-year-anniversary-ntwnfb",
-        "summary": "<p>Events are being held in Sydney to commemorate the people who were killed in last year’s massacre. Follow updates</p><p><strong>Governor general says surf lifesavers showed ‘what courage looks like’</strong></p><p>The governor general, <strong>Sam Mostyn</strong>, spoke to reporters earlier outside Bondi pavilion, while dressed in surf lifesaving gear.</p><p>They showed what courage looks like and what compassion looks like, not just as surf lifesavers but as Australians. They care so deeply about this community and everyone in it.</p><p>It doesn’t matter who they’re saving, they’re all Australians and they believe in community. And that community is healing and rebuilding here, and they feel it viscerally on this anniversary.</p> <a href=\"https://www.theguardian.com/australia-news/live/2026/dec/14/bondi-beach-terror-attack-one-year-anniversary-ntwnfb\">Continue reading...</a>"
-      },
-      {
-        "title": "‘Gambling with our survival’: Greens call for urgent AI controls as Albanese meets with OpenAI and Anthropic",
-        "source": "The Guardian",
-        "published": "2026-12-14T05:10:05+00:00",
-        "url": "https://www.theguardian.com/australia-news/2026/dec/14/artificial-intelligence-david-shoebridge-albanese-cyber-attacks-hacks",
-        "summary": "<p><strong>Exclusive:</strong> David Shoebridge rejects Labor’s mooted plans for copyright reforms, potentially dooming government’s AI plans</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>The Labor government must urgently implement strict controls on advanced artificial intelligence technology, Greens leader David Shoebridge has demanded, warning that not doing so would be “gambling with our very survival on the planet”.</p><p>As the prime minister, Anthony Albanese, <a href=\"https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks\">met the bosses of OpenAI and Anthropic</a> in Miami, Shoebridge said Australia should join with allies to <a href=\"https://www.theguardian.com/commentisfree/2026/aug/11/openai-anthropic-google-deepmind-letter\">limit “recursive self-improvement”</a> (RSI) – when AI creates better versions of itself – a major <a href=\"https://www.theguardian.com/technology/2026/sep/12/we-must-slow-the-pace-ceo-of-anthropic-calls-for-an-ai-slowdown\">concern for those frontier labs</a> and tech experts.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/14/artificial-intelligence-david-shoebridge-albanese-cyber-attacks-hacks\">Continue reading...</a>"
-      },
-      {
-        "title": "Trump ‘not happy’ with Houthi targeting of Saudi Arabia",
+        "title": "Colombia plans to extradite four suspects to US over plot against president",
         "source": "Al Jazeera",
-        "published": "2026-12-14T03:52:09+00:00",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/trump-not-happy-with-houthi-targeting-of-saudi-arabia?traffic_source=rss",
-        "summary": "US President Donald Trump said he was ‘not happy’ with Houthi attacks on Saudi Arabia."
+        "published": "2026-12-15T05:14:38+00:00",
+        "url": "https://www.aljazeera.com/news/2026/12/15/colombia-plans-to-extradite-four-suspects-to-us-over-plot-against-president?traffic_source=rss",
+        "summary": "Authorities say the suspects belong to a rebel group Washington designated as a &#039;terrorist organisation&#039; in 2021."
       },
       {
-        "title": "Australia’s Albanese calls for human oversight as AI cyberattacks escalate",
+        "title": "Pakistani Kashmir protest ends, but apparent calm masks lingering tensions",
         "source": "Al Jazeera",
-        "published": "2026-12-14T03:41:08+00:00",
-        "url": "https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate?traffic_source=rss",
-        "summary": "Opposition says Australia is &#039;under cyber siege&#039; as data of millions exposed in tsunami of hacks."
+        "published": "2026-12-15T05:07:48+00:00",
+        "url": "https://www.aljazeera.com/news-analysis/2026/12/15/pakistani-kashmir-protest-ends-but-apparent-calm-masks-lingering-tensions?traffic_source=rss",
+        "summary": "Analysts say the latest understanding may have contained unrest without addressing the grievances that drive it."
       },
       {
-        "title": "Dozens dead as powerful earthquake strikes north-western China",
-        "source": "France 24",
-        "published": "2026-12-14T03:08:33+00:00",
-        "url": "https://www.france24.com/en/asia-pacific/20261214-39-dead-powerful-earthquake-north-western-china",
-        "summary": "An earthquake struck Huining County in northwestern China’s Gansu province early on Monday, killing at least 39 people and injuring 88 others, state media reported. State broadcaster CCTV showed footage of buildings reduced to rubble and said rescuers were searching for 41 people believed to be trapped beneath the debris."
+        "title": "G20 live updates: world leaders gather at Trump’s Mar-a-lago resort after Ukraine war tensions dominate summit’s opening",
+        "source": "The Guardian",
+        "published": "2026-12-15T05:03:11+00:00",
+        "url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
+        "summary": "<p>Asked about Andy Burnham’s earlier comments that only Vladimir Putin could end the war, Trump broke with the US’s allies, stating: ‘It takes two to tango’ </p><ul><li><p><a href=\"https://www.theguardian.com/world/2026/dec/14/european-leaders-at-g20-summit-confront-vladimir-putin-over-ukraine\">European leaders at G20 summit confront Vladimir Putin over Ukraine</a></p></li></ul><p><strong>The G20 summit is being hosted at the Trump National Doral resort, one of the president’s golf courses, in Florida.</strong></p><p>Perhaps one of the more striking aspects of the choice of location is the fact that it is home to a garish 22-foot gold statue of Trump.</p> <a href=\"https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates\">Continue reading...</a>"
       },
       {
-        "title": "Former Canadian Prime Minister Paul Martin dies at 88",
+        "title": "Equality watchdog to take no action against Greens over ‘Zionism is racism’ motion",
+        "source": "The Guardian",
+        "published": "2026-12-15T05:00:13+00:00",
+        "url": "https://www.theguardian.com/politics/2026/dec/15/equality-watchdog-ehrc-to-take-no-action-against-greens-over-zionism-is-racism-policy",
+        "summary": "<p>EHRC says party in England and Wales has given sufficient assurances about implications of policy</p><p>The Equality and Human Rights Commission will not take any action against the Greens in connection with their policy equating Zionism with racism, saying the party had given sufficient assurances about its implications.</p><p>The rights watchdog <a href=\"https://www.theguardian.com/politics/2026/oct/15/labour-councils-greens-zionism-racism\">wrote to the Greens</a> in October after complaints that the policy, which <a href=\"https://www.theguardian.com/politics/2026/oct/04/green-party-votes-adopt-policy-zionism-racism\">passed at the party’s conference</a> earlier that month, risked breaching equality laws.</p> <a href=\"https://www.theguardian.com/politics/2026/dec/15/equality-watchdog-ehrc-to-take-no-action-against-greens-over-zionism-is-racism-policy\">Continue reading...</a>"
+      },
+      {
+        "title": "Venezuela grants amnesty to more than 1,000 detainees",
         "source": "Deutsche Welle",
-        "published": "2026-12-14T02:54:00+00:00",
-        "url": "https://www.dw.com/en/former-canadian-prime-minister-paul-martin-dies-at-88/a-80214602?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "Paul Martin, who was one of Canada's most important finance ministers, has died at the age of 88. Martin helped establish the Group of 20 (G20) forum in 1999."
+        "published": "2026-12-15T04:16:00+00:00",
+        "url": "https://www.dw.com/en/venezuela-grants-amnesty-to-more-than-1-000-detainees/a-80225744?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "Venezuela's interim President Delcy Rodriguez pardoned more than 1,000 people prosecuted for or convicted of acts of political unrest."
       },
       {
-        "title": "At least 61 dead after earthquake hits China",
-        "source": "Sky News",
-        "published": "2026-12-14T02:23:00+00:00",
-        "url": "https://news.sky.com/story/at-least-37-dead-and-over-80-injured-after-earthquake-hits-china-13623582",
-        "summary": "At least 61 people have been killed after a 5.8-magnitude earthquake struck China early on Monday, according to state media."
-      },
-      {
-        "title": "Watch: Bondi surf lifesavers reflect on first anniversary of shooting",
+        "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
         "source": "BBC World",
-        "published": "2026-12-14T01:45:17+00:00",
-        "url": "https://www.bbc.co.uk/news/videos/cmq5vx3195lyo?at_medium=RSS&at_campaign=rss",
-        "summary": "The attack on 14 December 2025, which was Australia's worst mass shooting in almost three decades, killed 15 people. A 16th person died from her injuries last month."
+        "published": "2026-12-15T04:15:13+00:00",
+        "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+        "summary": "Tuesday is the final day of talks in Miami before the G20 presidency is handed to the UK for next year's event."
       },
       {
-        "title": "Aston Martin F1 team ends relationship with company making Israeli attack drone",
-        "source": "Sky News",
-        "published": "2026-12-14T01:33:00+00:00",
-        "url": "https://news.sky.com/story/aston-martin-f1-team-ends-relationship-with-ondas-inc-company-making-israeli-attack-drone-13623581",
-        "summary": "The Aston Martin Formula One team has ended a partnership with a company building Israel's next-generation military tactical attack drones."
+        "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
+        "source": "BBC World",
+        "published": "2026-12-15T04:14:31+00:00",
+        "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
+        "summary": "The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s."
+      },
+      {
+        "title": "Venezuela’s Rodriguez pardons 1,200 people in major amnesty push",
+        "source": "France 24",
+        "published": "2026-12-15T03:05:34+00:00",
+        "url": "https://www.france24.com/en/americas/20261215-venezuela-rodriguez-pardons-1200-people-in-major-amnesty-push",
+        "summary": "Venezuela’s interim President Delcy Rodriguez pardoned about 1,200 people on Monday, including hundreds held in custody, in what she called the largest amnesty in the country’s history. The move comes as Washington presses Caracas to release political prisoners following the ousting of Nicolas Maduro."
+      },
+      {
+        "title": "European leaders confront Putin over Ukraine war at G20 summit",
+        "source": "France 24",
+        "published": "2026-12-15T00:55:58+00:00",
+        "url": "https://www.france24.com/en/americas/20261215-european-leaders-confront-putin-over-ukraine-war-at-g20-summit",
+        "summary": "European leaders confronted Russian President Vladimir Putin on Monday at the G20 summit in Miami, urging him to end the war in Ukraine after he defended Moscow’s invasion during a rare video address. US President Donald Trump pushed back against the criticism, saying Kyiv must also agree to a deal."
+      },
+      {
+        "title": "Supreme Court leaves in place laws requiring Ten Commandments in public schools",
+        "source": "NPR",
+        "published": "2026-12-14T22:01:23+00:00",
+        "url": "https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments",
+        "summary": "The court defied expectations by leaving these laws in Texas and Louisiana alone. In Texas, the law mandates the Commandments in classrooms must be the King James version."
       }
     ],
     "sport": [
       {
-        "title": "Big questions from NFL Week 14: What's left for the 49ers? Browns' ceiling with Shedeur Sanders?",
-        "source": "ESPN",
-        "published": "2026-12-14T05:18:19+00:00",
-        "url": "https://www.espn.com/nfl/story/_/id/50770979/week-14-sunday-games-takeaways-questions-2026",
-        "summary": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each Sunday game. Here's what we learned from Week 14."
-      },
-      {
-        "title": "Uncapped Owen fuelled by tough month with Wales",
-        "source": "BBC Sport",
-        "published": "2026-12-14T05:17:06+00:00",
-        "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c9143dnnp00lo?at_medium=RSS&at_campaign=rss",
-        "summary": "Uncapped Dragons centre Aneurin Owen hungry for more after being a member of Wales' squad for the Nations Championship."
-      },
-      {
-        "title": "Josh Allen erupts in second half to key comeback Bills victory over Packers",
-        "source": "ESPN",
-        "published": "2026-12-14T05:01:24+00:00",
-        "url": "https://www.espn.com/nfl/story/_/id/50736856/bills-beat-packers-sunday-night-football-josh-allen-jordan-love",
-        "summary": "The Bills came back from the brink, using five consecutive touchdown drives to erase a three-score deficit in Green Bay."
-      },
-      {
-        "title": "December 14th - Open door FOURTEEN of the Sky Sports Advent Calendar",
+        "title": "December 15th - Open door fifteen of the Sky Sports Advent Calendar",
         "source": "Sky Sports",
-        "published": "2026-12-14T05:00:00+00:00",
-        "url": "https://www.skysports.com/watch/video/13622275/ssn-advent-calendar-day-14-digi",
-        "summary": "It's December 14th, what's behind the fourteenth door of the Sky Sports Advent Calendar?"
+        "published": "2026-12-15T05:00:00+00:00",
+        "url": "https://www.skysports.com/watch/video/13622274/ssn-advent-calendar-day-15-digi",
+        "summary": "It's December 15th, what's behind the fifteenth door of the Sky Sports Advent Calendar?"
       },
       {
-        "title": "‘Could 2027 just please start’: Lindsey Vonn has surgery on cancerous cells under eyelid",
+        "title": "David Warner reveals mental toll of sandpapergate as he accuses Cricket Australia of creating ‘narrative’",
         "source": "The Guardian Sport",
-        "published": "2026-12-14T01:55:50+00:00",
-        "url": "https://www.theguardian.com/sport/2026/dec/13/could-2027-just-please-start-lindsey-vonn-has-surgery-on-cancerous-cells-under-eyelid",
-        "summary": "<ul><li><p>Operation comes after year filled with injuries</p></li><li><p>Skier reminds followers to have skin checked</p></li></ul><p>Lindsey Vonn has said that she underwent surgery to have cancerous cells removed from underneath her eyelid.</p><p>The 42-year-old explained that basal cells were found after having a mole tested a few weeks ago. She said the cancer cells needed to be removed as soon as possible.</p> <a href=\"https://www.theguardian.com/sport/2026/dec/13/could-2027-just-please-start-lindsey-vonn-has-surgery-on-cancerous-cells-under-eyelid\">Continue reading...</a>"
+        "published": "2026-12-15T03:23:16+00:00",
+        "url": "https://www.theguardian.com/sport/2026/dec/15/david-warner-reveals-mental-toll-of-sandpapergate",
+        "summary": "<ul><li><p>Batter says he has sought professional help in recent weeks</p></li><li><p>‘I’ve really enjoyed my sessions with my psychologist,’ he says</p></li></ul><p>David Warner has opened up on the mental toll sandpapergate has had on him in recent weeks while getting on the front foot to accuse Cricket Australia and Pat Cummins of creating their own “narrative” around the ball-tampering scandal.</p><p>The former Test opener said he has sought professional help since a war of words opened up over the use of sandpaper on the ball in South Africa in 2018, in the wake of Usman Khawaja releasing his autobiography with the claim that the entire team was aware of the plot.</p> <a href=\"https://www.theguardian.com/sport/2026/dec/15/david-warner-reveals-mental-toll-of-sandpapergate\">Continue reading...</a>"
       },
       {
-        "title": "‘This isn’t a T20’: Perth pitch defended after Australia-New Zealand go-slow ends in draw",
-        "source": "The Guardian Sport",
-        "published": "2026-12-14T00:26:05+00:00",
-        "url": "https://www.theguardian.com/sport/2026/dec/14/australia-vs-new-zealand-draw-perth-pitch-conditions",
-        "summary": "<ul><li><p>Draw played out on day five on flat Optus Stadium pitch</p></li><li><p>‘Five-day Test cricket should be played like this,’ says WA chief</p></li></ul><p>Australia and New Zealand’s bowlers are counting the costs of a brutal grind under the West Australian sun. But administrators who oversaw the rollout of the flattest Perth pitch in recent memory say the drawn series-opener that resulted is simply how Test cricket should be played.</p><p>“It’s been a good Test match. A proper game of Test cricket,” WA Cricket chief executive John Stephenson told SEN radio on day five at Optus Stadium. “There’s been a lot of drama in this Test match, stories within stories and that’s what it’s all about. This isn’t a T20 ... five-day Test cricket should be played like this.”</p> <a href=\"https://www.theguardian.com/sport/2026/dec/14/australia-vs-new-zealand-draw-perth-pitch-conditions\">Continue reading...</a>"
-      },
-      {
-        "title": "'Positive and brave' - have Arsenal got their confidence back?",
+        "title": "De Zerbi's January dilemma as Tottenham striker problems laid bare",
         "source": "BBC Sport",
-        "published": "2026-12-13T23:44:16+00:00",
-        "url": "https://www.bbc.co.uk/sport/football/videos/cmwy8z61dwwzo?at_medium=RSS&at_campaign=rss",
-        "summary": "Speaking on Match of the Day, Danny Murphy praises Arsenal's \"outstanding\" attack as they eased to a 4-1 victory against Bournemouth, taking them six points clear at the top of the Premier League."
+        "published": "2026-12-14T23:43:46+00:00",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cmlyjld7l890o?at_medium=RSS&at_campaign=rss",
+        "summary": "Tottenham have been linked with signing a striker and calls from fans to bolster the forward line are increasing."
       },
       {
-        "title": "Anderson takes swipe at pundits after feeling 'underestimated'",
+        "title": "PSG rival Arsenal for Nusa - Tuesday's gossip",
+        "source": "BBC Sport",
+        "published": "2026-12-14T23:25:21+00:00",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cw5y1merldkvo?at_medium=RSS&at_campaign=rss",
+        "summary": "Arsenal will face competition from Paris St-Germain for RB Leipzig's Antonio Nusa, while Victor Osimhen is keen to join Manchester United."
+      },
+      {
+        "title": "Michael Smith delivers vintage darts display to set up PDC worlds clash with Anderson",
+        "source": "The Guardian Sport",
+        "published": "2026-12-14T23:14:03+00:00",
+        "url": "https://www.theguardian.com/sport/2026/dec/14/pdc-world-darts-michael-smith-rob-cross-muramatsu",
+        "summary": "<ul><li><p>Former champion beats Klinge 3-0 with 105.98 average</p></li><li><p>Ross Smith, Rob Cross and Japan’s Muramatsu all win</p></li></ul><p>Michael Smith rolled back the years at Alexandra Palace on Monday night, producing a superb display to beat Brody Klinge 3-0 and set up a second-round match against Gary Anderson next week. Smith <a href=\"https://www.theguardian.com/sport/2023/jan/03/michael-smith-hits-nine-darter-on-way-past-van-gerwen-to-pdc-world-title\">won the 2023 PDC world championship</a> with a 7-4 triumph over Michael van Gerwen, but has struggled in recent seasons.</p><p>He revealed in January 2025 that he was suffering from arthritis in his throwing hand and has dropped to No 37 on the PDC’s Order of Merit.</p> <a href=\"https://www.theguardian.com/sport/2026/dec/14/pdc-world-darts-michael-smith-rob-cross-muramatsu\">Continue reading...</a>"
+      },
+      {
+        "title": "De Zerbi: We gave Hull a 'big gift for Christmas'",
         "source": "Sky Sports",
-        "published": "2026-12-13T22:57:00+00:00",
-        "url": "https://www.skysports.com/watch/video/13623569/gary-anderson-fires-back-at-doubters-including-pundits-following-emphatic-first-round-world-championship-win",
-        "summary": "Gary Anderson reacts to his 3-0 victory over Jurjen van der Velde in the first round of the 2027 World Darts Championship, with the Flying Scotsman taking a swipe at pundits who have underestimated him"
+        "published": "2026-12-14T22:31:00+00:00",
+        "url": "https://www.skysports.com/football/news/12040/13623943/roberto-de-zerbi-says-tottenham-gave-hull-a-big-gift-for-christmas-after-errors-from-antonin-kinsky-and-mohammed-kudus",
+        "summary": "Roberto De Zerbi says Tottenham gave Hull City a \"big gift for Christmas\" after errors from Antonin Kinsky and Mohammed Kudus led to both goals in the 2-0 win for the Tigers."
       }
     ],
     "tech_science": [
       {
-        "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+        "title": "Oracle said it immediately sold Microsoft’s abandoned GPUs",
         "source": "TechCrunch",
-        "published": "2026-12-13T21:51:05+00:00",
-        "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones",
-        "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products."
+        "published": "2026-12-15T01:06:42+00:00",
+        "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus",
+        "summary": "Oracle confirmed on Monday that Microsoft wound down a large contract to use Oracle's cloud. But the database giant says it had the last, profitable laugh."
       },
       {
-        "title": "The best apps to make new friends right now",
+        "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
         "source": "TechCrunch",
-        "published": "2026-12-13T20:00:00+00:00",
-        "url": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help",
-        "summary": "We've compiled a list of friendship apps, from friend discovery platforms like BFF to event-focused ones like Timeleft."
+        "published": "2026-12-15T00:46:47+00:00",
+        "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out",
+        "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue."
       },
       {
-        "title": "Justice made more music for GTA VI than the rest of their albums combined",
-        "source": "The Verge",
-        "published": "2026-12-13T19:43:13+00:00",
-        "url": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview",
-        "summary": "Justice have already had a storied career, but now the French electronic duo can add scoring the biggest video game ever to their resume. Xavier de Rosnay and Gaspard Aug&#233; created the score for Grand Theft Auto VI, scored the biggest hit of their career, and recently sat down with the BBC to talk about [&#8230;]"
-      },
-      {
-        "title": "Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays",
-        "source": "The Verge",
-        "published": "2026-12-13T15:34:23+00:00",
-        "url": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
-        "summary": "If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now through December 19th, the Nintendo Switch 2 and Switch Sports Resort Bundle, which includes a three-month individual subscription to Nintendo Switch Online and a digital copy of Switch Sports Resort, is available for $499 ($30 off) [&#8230;]"
-      },
-      {
-        "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
-        "source": "Ars Technica",
-        "published": "2026-12-13T12:05:14+00:00",
-        "url": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it",
-        "summary": "As \"Super El Niño” breaks records, an early-warning model can help detect disease."
-      },
-      {
-        "title": "Rocco Essential Fridge Review: Is the New Model Worth It?",
+        "title": "The Internet Turned on Chipotle’s New ‘Teflon’ Grill. Lots of Fast-Food Chains Use It",
         "source": "WIRED",
-        "published": "2026-12-13T12:04:00+00:00",
-        "url": "https://www.wired.com/review/rocco-essential-fridge",
-        "summary": "The brand’s new, less expensive beverage fridge looks great and improves on some basics. I just wish its smart tech could accurately keep track of my drinks."
+        "published": "2026-12-14T23:36:08+00:00",
+        "url": "https://www.wired.com/story/the-internet-turned-on-chipotles-new-teflon-grill-lots-of-fast-food-chains-use-it",
+        "summary": "After weeks of outrage, Chipotle has ditched a new clamshell grill design that has been an uncontroversial staple of McDonald’s, Chili’s, and other fast-food restaurants for years."
       },
       {
-        "title": "They Started a Threads Community for Black ‘Gilded Age’ Fans. They Want to Keep It That Way",
-        "source": "WIRED",
-        "published": "2026-12-13T12:00:00+00:00",
-        "url": "https://www.wired.com/story/threads-community-da-gild-for-black-gilded-age-fans",
-        "summary": "Da Gild is one of the most influential social media spaces for The Gilded Age commentary. It was started by Black users—but white people want in."
+        "title": "State AGs sue to block federal rule governing sports betting on prediction markets",
+        "source": "The Verge",
+        "published": "2026-12-14T23:29:12+00:00",
+        "url": "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule",
+        "summary": "A group of 24 state attorneys general is suing to block a federal rule that would allow prediction markets, like Kalshi and Polymarket, to offer sports gambling, as reported earlier by Reuters. In a lawsuit filed on Monday, attorneys general from New York, Ohio, Arizona, Pennsylvania, and others claim the Commodity Futures Trading Commission (CFTC) [&#8230;]"
       },
       {
-        "title": "For sale: Custom space program, ready to launch",
+        "title": "Kodiak launches daily driverless freight runs in Texas",
+        "source": "The Verge",
+        "published": "2026-12-14T22:00:00+00:00",
+        "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
+        "summary": "Kodiak AI has officially pulled the human safety driver out of its long-haul semitrucks on public highways, launching daily driverless freight operations for Ikea between Dallas and Houston. The inaugural run took place December 5th, capping four years of supervised testing across 800,000 miles and nearly 1,400 loads between the two companies. With this milestone, [&#8230;]"
+      },
+      {
+        "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
         "source": "Ars Technica",
-        "published": "2026-12-12T12:11:14+00:00",
-        "url": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch",
-        "summary": "Countries no longer need a national space program. What does that mean for geopolitics?"
+        "published": "2026-12-14T21:38:06+00:00",
+        "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered",
+        "summary": "The NemesIIS fallout is still very much in play."
+      },
+      {
+        "title": "SpaceX's next Starship flight will shut main engines down 1 second earlier",
+        "source": "Ars Technica",
+        "published": "2026-12-14T21:28:02+00:00",
+        "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster",
+        "summary": "\"The booster is meant to land with tiny residuals.\""
+      },
+      {
+        "title": "Tru-Tone Christmas Lights Review: Vintage Glow, Modern LEDs",
+        "source": "WIRED",
+        "published": "2026-12-14T18:32:41+00:00",
+        "url": "https://www.wired.com/review/tru-tone-christmas-lights",
+        "summary": "I tried four sets of these retro-inspired LED bulbs on my tree, in my windows, and above my front door. All had the warm glow I remember from vintage incandescent bulbs."
       }
     ],
     "spanish_news": [
       {
-        "title": "Las mejores productos del año: conservas, quesos, bebidas o dulces que nos gustaron en 2026",
+        "title": "Freidoras de aire, purificadores y más: los pequeños electrodomésticos de Cosori y Levoit en oferta para Navidad",
         "source": "El País",
-        "published": "2026-12-14T05:08:14+00:00",
-        "url": "https://elpais.com/gastronomia/el-comidista/2026-12-14/las-mejores-productos-del-ano-conservas-quesos-bebidas-o-dulces-que-nos-gustaron-en-2026.html",
-        "summary": "Estas son las delicias que han conquistado los corazones del equipo de El Comidista. Pueden servirte como inspiración para los regalos navideños"
+        "published": "2026-12-15T05:15:00+00:00",
+        "url": "https://elpais.com/escaparate/ofertas-y-descuentos/ofertas-freidoras-de-aire-cosori-para-navidad.html",
+        "summary": "Disfruta de descuentos superiores al 20% en dispositivos de última generación y saca el máximo partido a la aplicación VeSync para controlarlos con más facilidad"
       },
       {
-        "title": "¿Por qué miramos peor al que vota distinto?",
+        "title": "Delcy Rodríguez anuncia el indulto de más de 1.000 personas en Venezuela vinculadas al \"conflicto político de las últimas dos décadas\"",
+        "source": "BBC Mundo",
+        "published": "2026-12-15T04:52:15+00:00",
+        "url": "https://www.bbc.com/mundo/articles/cmp3eke9ek73o?at_medium=RSS&at_campaign=rss",
+        "summary": "Más de 300 de los beneficiarios están en prisión, según la presidenta encargada de Venezuela, quien calificó la medida como \"el indulto más grande de la historia\" del país."
+      },
+      {
+        "title": "Cómo se traspasa el poder en España (y por qué esta vez es distinto)",
         "source": "El País",
-        "published": "2026-12-14T04:45:01+00:00",
-        "url": "https://elpais.com/podcasts/hoy-en-el-pais/2026-12-14/por-que-miramos-peor-al-que-vota-distinto.html",
-        "summary": "El periodista Ángel Munárriz y Luis Aguado, de More in Common, analizan una encuesta que retrata una España más dividida que nunca, con la inmigración como el gran tema de discordia y focos de tolerancia a la violencia política entre los jóvenes"
+        "published": "2026-12-15T04:45:01+00:00",
+        "url": "https://elpais.com/podcasts/hoy-en-el-pais/2026-12-15/como-se-traspasa-el-poder-en-espana-y-por-que-esta-vez-es-distinto.html",
+        "summary": "Los periodistas Carlos E. Cué y Elsa García de Blas analizan la reunión en La Moncloa, las exigencias del PP al Gobierno en funciones y la presencia inédita de Vox en el traspaso de poderes"
       },
       {
-        "title": "\"Aún era una niña y me obligaron a tener sexo con un hombre\": la isla donde las adolescentes son obligadas a tener hijos para ser \"esclavizados\"",
+        "title": "\"Los cubanos viven en un estado continuo de alerta y supervivencia\": la crisis silenciosa que provoca el colapso económico de la isla",
         "source": "BBC Mundo",
-        "published": "2026-12-14T04:36:41+00:00",
-        "url": "https://www.bbc.com/mundo/articles/cmze76j0518jo?at_medium=RSS&at_campaign=rss",
-        "summary": "En la isla indonesia de Sumba, muchos sufren abusos horribles debido a un antiguo sistema de creencias que hace que algunos sean tratados como poco más que posesiones de los ricos."
+        "published": "2026-12-15T04:29:32+00:00",
+        "url": "https://www.bbc.com/mundo/articles/c64gnjx5yw25o?at_medium=RSS&at_campaign=rss",
+        "summary": "La política de \"máxima presión\" del gobierno de Trump sobre Cuba ha empeorado una crisis energética que ya era grave."
       },
       {
-        "title": "El PSIB espera cerrar esta semana el nombre de su candidato al Consell",
+        "title": "Políticas de vivienda ajustadas a la realidad balear",
         "source": "Última Hora",
-        "published": "2026-12-14T03:48:02+00:00",
-        "url": "https://www.ultimahora.es/noticias/local/2026/12/14/2769307/psib-espera-cerrar-esta-semana-nombre-candidato-consell.html",
-        "summary": "El PSIB quiere resolver esta misma semana quién ocupará el puesto que ha dejado vacante Amanda Fernández como candidata a la presidencia del Consell de Mallorca, después de que la Ejecutiva le propusiera el pasado viernes como candidata al Govern y futura rival de Marga Prohens. La renuncia de Rosario Sánchez y la elección de Fernández como nueva aspirante al Govern deja por ahora en el aire quien será el candidato al Consell, puesto que ocupaba la propia Fernández."
+        "published": "2026-12-15T03:48:01+00:00",
+        "url": "https://www.ultimahora.es/opinion/editorial/2026/12/15/2770091/politicas-vivienda-ajustadas-realidad-balear.html",
+        "summary": "La publicación en el BOE del convenio entre el Ministerio de Vivienda y el Govern para ejecutar el Plan Estatal 2026-2030 desbloquea el bono joven y las ayudas al alquiler. Sin embargo, el acuerdo llega tras un año de parálisis y sin resolver las discrepancias de fondo entre ambas administraciones. Como denuncia el conseller José Luis Mateo, los recursos son insuficientes y las propuestas de Balears no han sido debidamente atendidas. El Gobierno, ahora en funciones, ha apostado por unos criterios homogéneos para todo el país que no tienen suficientemente en cuenta las particularidades del mercado inmobiliario de las Islas. Establecer límites de renta alejados de los precios reales puede comprometer la eficacia de las subvenciones antes incluso de que sean convocadas."
       },
       {
-        "title": "Prohens prepara un decreto ley de urgencia para rescatar rebajas fiscales a la vivienda",
+        "title": "Riutort refuerza su posición en el negocio portuario de Mallorca",
         "source": "Última Hora",
-        "published": "2026-12-14T03:48:02+00:00",
-        "url": "https://www.ultimahora.es/noticias/local/2026/12/14/2769299/prohens-prepara-decreto-ley-urgencia-para-rescatar-rebajas-fiscales-vivienda.html",
-        "summary": "La norma se aprobará en caso de que no haya acuerdo con Vox para los Presupuestos e incluirá el paquete de medidas anticrisis."
-      },
-      {
-        "title": "500 aplicaciones y cero ofertas: el drama de los jóvenes chinos que no encuentran trabajo tras acabar la universidad",
-        "source": "BBC Mundo",
-        "published": "2026-12-14T01:43:39+00:00",
-        "url": "https://www.bbc.com/mundo/articles/cjy5xzrz0kygo?at_medium=RSS&at_campaign=rss",
-        "summary": "Para los graduados chinos, la creencia de que un título universitario les brindará una vida mejor se está desmoronando en una economía en plena desaceleración."
+        "published": "2026-12-15T03:48:01+00:00",
+        "url": "https://www.ultimahora.es/noticias/local/2026/12/15/2770027/riutort-refuerza-posicion-negocio-portuario-mallorca.html",
+        "summary": "El grupo empresarial vinculado a Juan Antonio Riutort Servera ha protagonizado durante los últimos dieciocho meses tres importantes movimientos en el negocio de las concesiones portuarias de Mallorca. A la selección de su oferta para continuar gestionando Marina Port Mallorca y a la incorporación de buena parte de las instalaciones del Port d’Andratx se suma ahora la solicitud para prolongar hasta 2037 la explotación del varadero de Servicios Técnicos Portuarios (STP) en el puerto de Palma."
       }
     ]
   }
