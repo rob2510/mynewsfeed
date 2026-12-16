@@ -1,264 +1,264 @@
 {
-  "edition_date": "2026-12-15",
-  "generated_at": "2026-12-15T05:27:56.444558+00:00",
+  "edition_date": "2026-12-16",
+  "generated_at": "2026-12-16T05:21:33.962676+00:00",
   "timezone": "Europe/Madrid",
   "weather": {
     "location": "Inca, Mallorca",
     "provider": "Open-Meteo",
     "current": {
-      "temperature_c": 1.6,
-      "humidity_percent": 99,
+      "temperature_c": 6.8,
+      "humidity_percent": 100,
       "weather_code": 45,
-      "wind_speed_kmh": 4.6
+      "wind_speed_kmh": 3.2
     },
     "forecast": [
       {
-        "date": "2026-12-15",
-        "weather_code": 45,
-        "temperature_max_c": 18.2,
-        "temperature_min_c": 1.4,
-        "precipitation_probability": 0
-      },
-      {
         "date": "2026-12-16",
         "weather_code": 45,
-        "temperature_max_c": 17.7,
-        "temperature_min_c": 5.8,
+        "temperature_max_c": 17.9,
+        "temperature_min_c": 5.0,
         "precipitation_probability": 0
       },
       {
         "date": "2026-12-17",
         "weather_code": 80,
         "temperature_max_c": 16.2,
-        "temperature_min_c": 7.1,
-        "precipitation_probability": 51
+        "temperature_min_c": 7.0,
+        "precipitation_probability": 73
       },
       {
         "date": "2026-12-18",
+        "weather_code": 3,
+        "temperature_max_c": 16.5,
+        "temperature_min_c": 8.6,
+        "precipitation_probability": 18
+      },
+      {
+        "date": "2026-12-19",
         "weather_code": 61,
-        "temperature_max_c": 16.4,
-        "temperature_min_c": 8.3,
-        "precipitation_probability": 55
+        "temperature_max_c": 18.0,
+        "temperature_min_c": 9.7,
+        "precipitation_probability": 60
       }
     ]
   },
   "sections": {
     "world": [
       {
-        "title": "Colombia plans to extradite four suspects to US over plot against president",
+        "title": "Modi in Brussels: What’s on the agenda as EU, India set to sign trade deal?",
         "source": "Al Jazeera",
-        "published": "2026-12-15T05:14:38+00:00",
-        "url": "https://www.aljazeera.com/news/2026/12/15/colombia-plans-to-extradite-four-suspects-to-us-over-plot-against-president?traffic_source=rss",
-        "summary": "Authorities say the suspects belong to a rebel group Washington designated as a &#039;terrorist organisation&#039; in 2021."
+        "published": "2026-12-16T05:09:41+00:00",
+        "url": "https://www.aljazeera.com/economy/2026/12/16/modi-in-brussels-whats-on-the-agenda-as-eu-india-set-to-sign-trade-deal?traffic_source=rss",
+        "summary": "Talks for the agreement started in 2007, but several disagreements led to their suspension and delay."
       },
       {
-        "title": "Pakistani Kashmir protest ends, but apparent calm masks lingering tensions",
+        "title": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20",
+        "source": "The Guardian",
+        "published": "2026-12-16T05:06:20+00:00",
+        "url": "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china",
+        "summary": "<p>The US president has chafed against global AI regulation but shown openness to a light-touch approach led by Washington and Beijing</p><p>The future of AI safety will depend on Beijing’s actions, Donald Trump said, as he sat down to dinner with China’s leader Xi Jinping at the close of the G20 summit in Miami.</p><p>“If they’re going to do guardrails, we’re going to do guardrails,” the US president told reporters at a press conference shortly before the dinner. “But if they’re not going to do guardrails, we can’t.”</p> <a href=\"https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china\">Continue reading...</a>"
+      },
+      {
+        "title": "Why Europe’s protected areas are increasingly at risk of wildfire",
+        "source": "The Guardian",
+        "published": "2026-12-16T05:00:30+00:00",
+        "url": "https://www.theguardian.com/world/2026/dec/16/europe-conservation-protected-areas-wildfire-risk",
+        "summary": "<p>Guardian analysis of fire maps and satellite imagery reveals how protected ecosystems across the continent are under threat from larger, more intense wildfires</p><p>Areas protected for wildlife and biodiversity across Europe are more than twice as likely to burn as they were two decades ago, with nature-rich ecosystems disproportionately affected by wildfires in recent years.</p><p>Nearly a third of the area that burned between 2020 and 2025 was inside Europe’s conservation areas, according to a Guardian analysis of wildfire data. That compares with 13% of the area burned between 2002 and 2006 that was inside a protected area.</p> <a href=\"https://www.theguardian.com/world/2026/dec/16/europe-conservation-protected-areas-wildfire-risk\">Continue reading...</a>"
+      },
+      {
+        "title": "Doomsday for Doomsday: Critics pan Marvel's Avengers reunion",
+        "source": "BBC World",
+        "published": "2026-12-16T04:54:22+00:00",
+        "url": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&at_campaign=rss",
+        "summary": "Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise."
+      },
+      {
+        "title": "Colombian navy finds 3.4 tonnes of cocaine hidden in semi-submarine",
         "source": "Al Jazeera",
-        "published": "2026-12-15T05:07:48+00:00",
-        "url": "https://www.aljazeera.com/news-analysis/2026/12/15/pakistani-kashmir-protest-ends-but-apparent-calm-masks-lingering-tensions?traffic_source=rss",
-        "summary": "Analysts say the latest understanding may have contained unrest without addressing the grievances that drive it."
+        "published": "2026-12-16T04:54:05+00:00",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/colombian-navy-finds-3-4-tonnes-of-cocaine-hidden-in-semi-submarine?traffic_source=rss",
+        "summary": "Colombia’s navy, backed by US forces, has seized 3.4 tonnes of cocaine hidden in a semi-submarine in the Pacific Ocean."
       },
       {
-        "title": "G20 live updates: world leaders gather at Trump’s Mar-a-lago resort after Ukraine war tensions dominate summit’s opening",
-        "source": "The Guardian",
-        "published": "2026-12-15T05:03:11+00:00",
-        "url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
-        "summary": "<p>Asked about Andy Burnham’s earlier comments that only Vladimir Putin could end the war, Trump broke with the US’s allies, stating: ‘It takes two to tango’ </p><ul><li><p><a href=\"https://www.theguardian.com/world/2026/dec/14/european-leaders-at-g20-summit-confront-vladimir-putin-over-ukraine\">European leaders at G20 summit confront Vladimir Putin over Ukraine</a></p></li></ul><p><strong>The G20 summit is being hosted at the Trump National Doral resort, one of the president’s golf courses, in Florida.</strong></p><p>Perhaps one of the more striking aspects of the choice of location is the fact that it is home to a garish 22-foot gold statue of Trump.</p> <a href=\"https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates\">Continue reading...</a>"
+        "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+        "source": "BBC World",
+        "published": "2026-12-16T04:49:00+00:00",
+        "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+        "summary": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation."
       },
       {
-        "title": "Equality watchdog to take no action against Greens over ‘Zionism is racism’ motion",
-        "source": "The Guardian",
-        "published": "2026-12-15T05:00:13+00:00",
-        "url": "https://www.theguardian.com/politics/2026/dec/15/equality-watchdog-ehrc-to-take-no-action-against-greens-over-zionism-is-racism-policy",
-        "summary": "<p>EHRC says party in England and Wales has given sufficient assurances about implications of policy</p><p>The Equality and Human Rights Commission will not take any action against the Greens in connection with their policy equating Zionism with racism, saying the party had given sufficient assurances about its implications.</p><p>The rights watchdog <a href=\"https://www.theguardian.com/politics/2026/oct/15/labour-councils-greens-zionism-racism\">wrote to the Greens</a> in October after complaints that the policy, which <a href=\"https://www.theguardian.com/politics/2026/oct/04/green-party-votes-adopt-policy-zionism-racism\">passed at the party’s conference</a> earlier that month, risked breaching equality laws.</p> <a href=\"https://www.theguardian.com/politics/2026/dec/15/equality-watchdog-ehrc-to-take-no-action-against-greens-over-zionism-is-racism-policy\">Continue reading...</a>"
-      },
-      {
-        "title": "Venezuela grants amnesty to more than 1,000 detainees",
+        "title": "Cuba to grant presidential pardon to more than 700 prisoners",
         "source": "Deutsche Welle",
-        "published": "2026-12-15T04:16:00+00:00",
-        "url": "https://www.dw.com/en/venezuela-grants-amnesty-to-more-than-1-000-detainees/a-80225744?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "Venezuela's interim President Delcy Rodriguez pardoned more than 1,000 people prosecuted for or convicted of acts of political unrest."
+        "published": "2026-12-16T04:25:00+00:00",
+        "url": "https://www.dw.com/en/cuba-to-grant-presidential-pardon-to-more-than-700-prisoners/a-80235558?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "The Cuban government has not specified if political prisoners are among those who will be allowed out of prison early."
       },
       {
-        "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-        "source": "BBC World",
-        "published": "2026-12-15T04:15:13+00:00",
-        "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
-        "summary": "Tuesday is the final day of talks in Miami before the G20 presidency is handed to the UK for next year's event."
-      },
-      {
-        "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
-        "source": "BBC World",
-        "published": "2026-12-15T04:14:31+00:00",
-        "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
-        "summary": "The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s."
-      },
-      {
-        "title": "Venezuela’s Rodriguez pardons 1,200 people in major amnesty push",
+        "title": "Cuba pardons more than 700 prisoners in agreement with Vatican",
         "source": "France 24",
-        "published": "2026-12-15T03:05:34+00:00",
-        "url": "https://www.france24.com/en/americas/20261215-venezuela-rodriguez-pardons-1200-people-in-major-amnesty-push",
-        "summary": "Venezuela’s interim President Delcy Rodriguez pardoned about 1,200 people on Monday, including hundreds held in custody, in what she called the largest amnesty in the country’s history. The move comes as Washington presses Caracas to release political prisoners following the ousting of Nicolas Maduro."
+        "published": "2026-12-16T04:24:56+00:00",
+        "url": "https://www.france24.com/en/americas/20261216-cuba-pardons-more-than-700-prisoners-in-agreement-with-vatican",
+        "summary": "Cuba announced on Tuesday that it would pardon 709 prisoners under an agreement with the Vatican, marking the island's third round of releases this year. The decision comes as US President Donald Trump intensifies pressure on the communist-led government through a de facto oil embargo."
       },
       {
-        "title": "European leaders confront Putin over Ukraine war at G20 summit",
+        "title": "Three Salvadoran soldiers killed in clashes with gangs in Haiti",
         "source": "France 24",
-        "published": "2026-12-15T00:55:58+00:00",
-        "url": "https://www.france24.com/en/americas/20261215-european-leaders-confront-putin-over-ukraine-war-at-g20-summit",
-        "summary": "European leaders confronted Russian President Vladimir Putin on Monday at the G20 summit in Miami, urging him to end the war in Ukraine after he defended Moscow’s invasion during a rare video address. US President Donald Trump pushed back against the criticism, saying Kyiv must also agree to a deal."
+        "published": "2026-12-16T03:18:17+00:00",
+        "url": "https://www.france24.com/en/americas/20261216-three-salvadoran-soldiers-killed-in-clashes-with-gangs-in-haiti",
+        "summary": "Three Salvadoran soldiers deployed to Haiti by President Nayib Bukele were killed in clashes with local gangs, the military said Tuesday. More than 2,500 Salvadoran personnel were sent to the Caribbean nation in October as part of an effort to combat armed groups and locate four missing airmen."
       },
       {
-        "title": "Supreme Court leaves in place laws requiring Ten Commandments in public schools",
+        "title": "Supreme Court denies Washington teen's request to ban trans athletes in school sports",
         "source": "NPR",
-        "published": "2026-12-14T22:01:23+00:00",
-        "url": "https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments",
-        "summary": "The court defied expectations by leaving these laws in Texas and Louisiana alone. In Texas, the law mandates the Commandments in classrooms must be the King James version."
+        "published": "2026-12-16T02:03:40+00:00",
+        "url": "https://www.npr.org/2026/12/15/nx-s1-6001818/supreme-court-transgender-sports-wrestling-washington-state",
+        "summary": "For almost 20 years, Washington state law has allowed transgender athletes to compete in public school sports based on their gender identity."
       }
     ],
     "sport": [
       {
-        "title": "December 15th - Open door fifteen of the Sky Sports Advent Calendar",
+        "title": "December 16th - Open door sixteen of the Sky Sports Advent Calendar",
         "source": "Sky Sports",
-        "published": "2026-12-15T05:00:00+00:00",
-        "url": "https://www.skysports.com/watch/video/13622274/ssn-advent-calendar-day-15-digi",
-        "summary": "It's December 15th, what's behind the fifteenth door of the Sky Sports Advent Calendar?"
+        "published": "2026-12-16T05:00:00+00:00",
+        "url": "https://www.skysports.com/watch/video/13624101/december-16th-open-door-number-sixteen-of-the-sky-sports-advent-calendar",
+        "summary": "It's December 16th, what's behind the sixteenth door of the Sky Sports Advent Calendar?"
       },
       {
-        "title": "David Warner reveals mental toll of sandpapergate as he accuses Cricket Australia of creating ‘narrative’",
+        "title": "Imane Khelif wins first professional bout two years after Olympic gender eligibility row",
         "source": "The Guardian Sport",
-        "published": "2026-12-15T03:23:16+00:00",
-        "url": "https://www.theguardian.com/sport/2026/dec/15/david-warner-reveals-mental-toll-of-sandpapergate",
-        "summary": "<ul><li><p>Batter says he has sought professional help in recent weeks</p></li><li><p>‘I’ve really enjoyed my sessions with my psychologist,’ he says</p></li></ul><p>David Warner has opened up on the mental toll sandpapergate has had on him in recent weeks while getting on the front foot to accuse Cricket Australia and Pat Cummins of creating their own “narrative” around the ball-tampering scandal.</p><p>The former Test opener said he has sought professional help since a war of words opened up over the use of sandpaper on the ball in South Africa in 2018, in the wake of Usman Khawaja releasing his autobiography with the claim that the entire team was aware of the plot.</p> <a href=\"https://www.theguardian.com/sport/2026/dec/15/david-warner-reveals-mental-toll-of-sandpapergate\">Continue reading...</a>"
+        "published": "2026-12-16T01:16:08+00:00",
+        "url": "https://www.theguardian.com/sport/2026/dec/16/imane-khelif-elsa-hemat-professional-debut-paris",
+        "summary": "<ul><li><p>Algerian defeats France’s Elsa Hemat with TKO in Paris</p></li><li><p>‘Now the controversy is behind me, I’m only looking at the positive’</p></li></ul><p>Imane Khelif made a successful comeback to the ring, beating France’s Elsa Hemat in Paris in ⁠her first bout since winning the welterweight Olympic title in the French capital two years ago amid a gender eligibility dispute.</p><p>The 27-year-old Algerian secured a technical knockout ⁠victory over Hemat in ⁠the sixth and ​final two-minute round in front of a raucous crowd of around 1,200 people in her professional debut.</p> <a href=\"https://www.theguardian.com/sport/2026/dec/16/imane-khelif-elsa-hemat-professional-debut-paris\">Continue reading...</a>"
       },
       {
-        "title": "De Zerbi's January dilemma as Tottenham striker problems laid bare",
-        "source": "BBC Sport",
-        "published": "2026-12-14T23:43:46+00:00",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cmlyjld7l890o?at_medium=RSS&at_campaign=rss",
-        "summary": "Tottenham have been linked with signing a striker and calls from fans to bolster the forward line are increasing."
-      },
-      {
-        "title": "PSG rival Arsenal for Nusa - Tuesday's gossip",
-        "source": "BBC Sport",
-        "published": "2026-12-14T23:25:21+00:00",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cw5y1merldkvo?at_medium=RSS&at_campaign=rss",
-        "summary": "Arsenal will face competition from Paris St-Germain for RB Leipzig's Antonio Nusa, while Victor Osimhen is keen to join Manchester United."
-      },
-      {
-        "title": "Michael Smith delivers vintage darts display to set up PDC worlds clash with Anderson",
+        "title": "Pat Cummins to miss Adelaide Test with Steve Smith to assume Australia captaincy",
         "source": "The Guardian Sport",
-        "published": "2026-12-14T23:14:03+00:00",
-        "url": "https://www.theguardian.com/sport/2026/dec/14/pdc-world-darts-michael-smith-rob-cross-muramatsu",
-        "summary": "<ul><li><p>Former champion beats Klinge 3-0 with 105.98 average</p></li><li><p>Ross Smith, Rob Cross and Japan’s Muramatsu all win</p></li></ul><p>Michael Smith rolled back the years at Alexandra Palace on Monday night, producing a superb display to beat Brody Klinge 3-0 and set up a second-round match against Gary Anderson next week. Smith <a href=\"https://www.theguardian.com/sport/2023/jan/03/michael-smith-hits-nine-darter-on-way-past-van-gerwen-to-pdc-world-title\">won the 2023 PDC world championship</a> with a 7-4 triumph over Michael van Gerwen, but has struggled in recent seasons.</p><p>He revealed in January 2025 that he was suffering from arthritis in his throwing hand and has dropped to No 37 on the PDC’s Order of Merit.</p> <a href=\"https://www.theguardian.com/sport/2026/dec/14/pdc-world-darts-michael-smith-rob-cross-muramatsu\">Continue reading...</a>"
+        "published": "2026-12-15T23:57:42+00:00",
+        "url": "https://www.theguardian.com/sport/2026/dec/16/pat-cummins-miss-adelaide-test-steve-smith-australia-captain",
+        "summary": "<ul><li><p>Cummins carrying minor shoulder strain from series opener in Perth</p></li><li><p>Bowler confident of Boxing Day return amid busy summer schedule</p></li></ul><p>A disapointed Pat Cummins will miss the second Test against New Zealand after scans revealed Australia’s captain is carrying a minor shoulder injury picked up in last week’s series opener in Perth.</p><p>Cummins faced the media on Wednesday and revealed he would sit out the match in Adelaide, which starts on Thursday, amid Australia’s hectic schedule of Tests over the coming weeks and months.</p> <a href=\"https://www.theguardian.com/sport/2026/dec/16/pat-cummins-miss-adelaide-test-steve-smith-australia-captain\">Continue reading...</a>"
       },
       {
-        "title": "De Zerbi: We gave Hull a 'big gift for Christmas'",
+        "title": "Cummins to miss second NZ Test through injury",
+        "source": "BBC Sport",
+        "published": "2026-12-15T23:54:33+00:00",
+        "url": "https://www.bbc.co.uk/sport/cricket/articles/c6kg7lkv77mpo?at_medium=RSS&at_campaign=rss",
+        "summary": "Australia captain Pat Cummins is ruled out of the second Test against New Zealand with a shoulder injury."
+      },
+      {
+        "title": "Cherki's perfect response serves as reminder of magical talent",
+        "source": "BBC Sport",
+        "published": "2026-12-15T23:20:06+00:00",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cqdj1vzym0rpo?at_medium=RSS&at_campaign=rss",
+        "summary": "After a spell on the sidelines, Rayan Cherki showcased his talent as holders Manchester City swept Bradford City aside to reach the Carabao Cup semi-finals."
+      },
+      {
+        "title": "'He's top of their wish list' - Ornstein provides update on Arsenal's Nusa pursuit",
         "source": "Sky Sports",
-        "published": "2026-12-14T22:31:00+00:00",
-        "url": "https://www.skysports.com/football/news/12040/13623943/roberto-de-zerbi-says-tottenham-gave-hull-a-big-gift-for-christmas-after-errors-from-antonin-kinsky-and-mohammed-kudus",
-        "summary": "Roberto De Zerbi says Tottenham gave Hull City a \"big gift for Christmas\" after errors from Antonin Kinsky and Mohammed Kudus led to both goals in the 2-0 win for the Tigers."
+        "published": "2026-12-15T23:13:00+00:00",
+        "url": "https://www.skysports.com/watch/video/13624273/hes-top-of-their-arsenals-wishlist-david-ornstein-provides-update-on-mikel-artetas-sides-pursuit-for-antonio-nusa",
+        "summary": "Speaking on Paper Talk, David Ornstein revealed Antonio Nusa is on top of Arsenal's Wishlist for attacking reinforcement."
       }
     ],
     "tech_science": [
       {
-        "title": "Oracle said it immediately sold Microsoft’s abandoned GPUs",
+        "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
         "source": "TechCrunch",
-        "published": "2026-12-15T01:06:42+00:00",
-        "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus",
-        "summary": "Oracle confirmed on Monday that Microsoft wound down a large contract to use Oracle's cloud. But the database giant says it had the last, profitable laugh."
+        "published": "2026-12-16T03:42:00+00:00",
+        "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp",
+        "summary": "Muse app will be available only on iOS in India at launch"
       },
       {
-        "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
+        "title": "Sky blue is the future of LG’s RGB LED TVs",
+        "source": "The Verge",
+        "published": "2026-12-16T01:00:00+00:00",
+        "url": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027",
+        "summary": "LG will show the next evolution of its RGB LED TVs at CES 2027, and it's sky blue. The 116-inch Quad Color Micro RGB AI MRGB99 TV (that's a mouthful) will include a cyan light source as part of its backlight, expanding on the red, green, and blue LEDs used on last year's model. Paired [&#8230;]"
+      },
+      {
+        "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
         "source": "TechCrunch",
-        "published": "2026-12-15T00:46:47+00:00",
-        "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out",
-        "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue."
+        "published": "2026-12-16T00:30:00+00:00",
+        "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders",
+        "summary": "The venture firm aims to back Indian founders with initial checks ranging from $5 million to $30 million."
       },
       {
-        "title": "The Internet Turned on Chipotle’s New ‘Teflon’ Grill. Lots of Fast-Food Chains Use It",
-        "source": "WIRED",
-        "published": "2026-12-14T23:36:08+00:00",
-        "url": "https://www.wired.com/story/the-internet-turned-on-chipotles-new-teflon-grill-lots-of-fast-food-chains-use-it",
-        "summary": "After weeks of outrage, Chipotle has ditched a new clamshell grill design that has been an uncontroversial staple of McDonald’s, Chili’s, and other fast-food restaurants for years."
-      },
-      {
-        "title": "State AGs sue to block federal rule governing sports betting on prediction markets",
-        "source": "The Verge",
-        "published": "2026-12-14T23:29:12+00:00",
-        "url": "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule",
-        "summary": "A group of 24 state attorneys general is suing to block a federal rule that would allow prediction markets, like Kalshi and Polymarket, to offer sports gambling, as reported earlier by Reuters. In a lawsuit filed on Monday, attorneys general from New York, Ohio, Arizona, Pennsylvania, and others claim the Commodity Futures Trading Commission (CFTC) [&#8230;]"
-      },
-      {
-        "title": "Kodiak launches daily driverless freight runs in Texas",
-        "source": "The Verge",
-        "published": "2026-12-14T22:00:00+00:00",
-        "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
-        "summary": "Kodiak AI has officially pulled the human safety driver out of its long-haul semitrucks on public highways, launching daily driverless freight operations for Ikea between Dallas and Houston. The inaugural run took place December 5th, capping four years of supervised testing across 800,000 miles and nearly 1,400 loads between the two companies. With this milestone, [&#8230;]"
-      },
-      {
-        "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
+        "title": "FDA approves unproven blood test for multiple cancers; experts wary",
         "source": "Ars Technica",
-        "published": "2026-12-14T21:38:06+00:00",
-        "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered",
-        "summary": "The NemesIIS fallout is still very much in play."
+        "published": "2026-12-15T23:33:33+00:00",
+        "url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary",
+        "summary": "The $800 test raises concerns about scary false positives and dangerous false negatives."
       },
       {
-        "title": "SpaceX's next Starship flight will shut main engines down 1 second earlier",
-        "source": "Ars Technica",
-        "published": "2026-12-14T21:28:02+00:00",
-        "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster",
-        "summary": "\"The booster is meant to land with tiny residuals.\""
+        "title": "Gemini’s computer use is now free on Mac",
+        "source": "The Verge",
+        "published": "2026-12-15T21:45:14+00:00",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+        "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web [&#8230;]"
       },
       {
-        "title": "Tru-Tone Christmas Lights Review: Vintage Glow, Modern LEDs",
+        "title": "Border Patrol Agent Charged With Murder in Alex Pretti’s Killing",
         "source": "WIRED",
-        "published": "2026-12-14T18:32:41+00:00",
-        "url": "https://www.wired.com/review/tru-tone-christmas-lights",
-        "summary": "I tried four sets of these retro-inspired LED bulbs on my tree, in my windows, and above my front door. All had the warm glow I remember from vintage incandescent bulbs."
+        "published": "2026-12-15T20:01:22+00:00",
+        "url": "https://www.wired.com/story/border-patrol-agent-charged-with-murder-in-alex-prettis-killing",
+        "summary": "The Hennepin County Attorney’s Office in Minnesota announced charges on Tuesday against Jesus Ochoa, nearly a year after the shooting death of the 37-year-old nurse in Minneapolis."
+      },
+      {
+        "title": "Texas lawmakers beg Trump for \"Operation Warp Speed approach\" to screwworm surge",
+        "source": "Ars Technica",
+        "published": "2026-12-15T19:44:38+00:00",
+        "url": "https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge",
+        "summary": "Cases of the parasitic flies have tripled since the start of November."
+      },
+      {
+        "title": "Tesla Driver Assistance Gets the Green Light in Europe—With a More Honest Name",
+        "source": "WIRED",
+        "published": "2026-12-15T19:03:50+00:00",
+        "url": "https://www.wired.com/story/tesla-driver-assistance-gets-the-green-light-in-europe-with-a-more-honest-name",
+        "summary": "The automaker’s “Full Self-Driving (Supervised)” feature can’t drive itself. So it’s now called “Assisted Driving” in Europe."
       }
     ],
     "spanish_news": [
       {
-        "title": "Freidoras de aire, purificadores y más: los pequeños electrodomésticos de Cosori y Levoit en oferta para Navidad",
+        "title": "Hornos Bosch con hasta un 10% de descuento extra: aprovecha la oferta para cocinar esta Navidad",
         "source": "El País",
-        "published": "2026-12-15T05:15:00+00:00",
-        "url": "https://elpais.com/escaparate/ofertas-y-descuentos/ofertas-freidoras-de-aire-cosori-para-navidad.html",
-        "summary": "Disfruta de descuentos superiores al 20% en dispositivos de última generación y saca el máximo partido a la aplicación VeSync para controlarlos con más facilidad"
+        "published": "2026-12-16T05:15:00+00:00",
+        "url": "https://elpais.com/escaparate/ofertas-y-descuentos/mejor-horno-bosch-en-oferta-navidad-2026.html",
+        "summary": "Potencia tus conocimientos culinarios a un nuevo nivel durante las fiestas navideñas disfrutando de cualquiera de estos electrodomésticos de última generación"
       },
       {
-        "title": "Delcy Rodríguez anuncia el indulto de más de 1.000 personas en Venezuela vinculadas al \"conflicto político de las últimas dos décadas\"",
-        "source": "BBC Mundo",
-        "published": "2026-12-15T04:52:15+00:00",
-        "url": "https://www.bbc.com/mundo/articles/cmp3eke9ek73o?at_medium=RSS&at_campaign=rss",
-        "summary": "Más de 300 de los beneficiarios están en prisión, según la presidenta encargada de Venezuela, quien calificó la medida como \"el indulto más grande de la historia\" del país."
-      },
-      {
-        "title": "Cómo se traspasa el poder en España (y por qué esta vez es distinto)",
+        "title": "El Sahel se hunde en una guerra que ni los yihadistas ni las juntas militares pueden ganar",
         "source": "El País",
-        "published": "2026-12-15T04:45:01+00:00",
-        "url": "https://elpais.com/podcasts/hoy-en-el-pais/2026-12-15/como-se-traspasa-el-poder-en-espana-y-por-que-esta-vez-es-distinto.html",
-        "summary": "Los periodistas Carlos E. Cué y Elsa García de Blas analizan la reunión en La Moncloa, las exigencias del PP al Gobierno en funciones y la presencia inédita de Vox en el traspaso de poderes"
+        "published": "2026-12-16T05:09:25+00:00",
+        "url": "https://elpais.com/internacional/2026-12-16/el-sahel-se-hunde-en-una-guerra-que-ni-los-yihadistas-ni-las-juntas-militares-pueden-ganar.html",
+        "summary": "Cada vez más voces expertas claman por negociar con los sectores más moderados de los grupos armados, pero los regímenes de la región rechazan por ahora las conversaciones"
       },
       {
-        "title": "\"Los cubanos viven en un estado continuo de alerta y supervivencia\": la crisis silenciosa que provoca el colapso económico de la isla",
+        "title": "\"Mi mayor miedo es salir de casa y al volver no encontrar a mi familia\": Samer Alwazir González, el joven palestino-nicaragüense que busca salir de Gaza",
         "source": "BBC Mundo",
-        "published": "2026-12-15T04:29:32+00:00",
-        "url": "https://www.bbc.com/mundo/articles/c64gnjx5yw25o?at_medium=RSS&at_campaign=rss",
-        "summary": "La política de \"máxima presión\" del gobierno de Trump sobre Cuba ha empeorado una crisis energética que ya era grave."
+        "published": "2026-12-16T04:48:20+00:00",
+        "url": "https://www.bbc.com/mundo/articles/ck62pj0exyq1o?at_medium=RSS&at_campaign=rss",
+        "summary": "Este joven de 29 años viajó a la Franja cinco años atrás para asistir a una boda, y desde ese momento no ha podido regresar al lugar que considera su hogar."
       },
       {
-        "title": "Políticas de vivienda ajustadas a la realidad balear",
+        "title": "Sentencia histórica contra las cloacas del poder",
         "source": "Última Hora",
-        "published": "2026-12-15T03:48:01+00:00",
-        "url": "https://www.ultimahora.es/opinion/editorial/2026/12/15/2770091/politicas-vivienda-ajustadas-realidad-balear.html",
-        "summary": "La publicación en el BOE del convenio entre el Ministerio de Vivienda y el Govern para ejecutar el Plan Estatal 2026-2030 desbloquea el bono joven y las ayudas al alquiler. Sin embargo, el acuerdo llega tras un año de parálisis y sin resolver las discrepancias de fondo entre ambas administraciones. Como denuncia el conseller José Luis Mateo, los recursos son insuficientes y las propuestas de Balears no han sido debidamente atendidas. El Gobierno, ahora en funciones, ha apostado por unos criterios homogéneos para todo el país que no tienen suficientemente en cuenta las particularidades del mercado inmobiliario de las Islas. Establecer límites de renta alejados de los precios reales puede comprometer la eficacia de las subvenciones antes incluso de que sean convocadas."
+        "published": "2026-12-16T03:48:01+00:00",
+        "url": "https://www.ultimahora.es/opinion/editorial/2026/12/16/2770875/sentencia-historica-contra-cloacas-del-poder.html",
+        "summary": "La sentencia del ‘caso Kitchen’ debería quedar como advertencia para cualquier Gobierno: el poder no puede utilizar los recursos del Estado para protegerse de sus escándalos. La Audiencia Nacional ha condenado a 12 años y tres meses de prisión al exministro del Interior Jorge Fernández Díaz y a la misma pena a su entonces secretario de Estado, Francisco Martínez, por una operación destinada a obtener información que el extesorero del Partido Popular Luis Bárcenas podía conservar y que resultaba comprometedora para el PP durante la investigación del ‘caso Gürtel’. La gravedad no reside solo en las penas. Estriba, también, en los hechos que el tribunal considera probados: responsables políticos y mandos policiales se sirvieron de estructuras y fondos públicos para una operación clandestina al servicio de intereses partidistas. Cuando quienes deben garantizar la legalidad convierten las instituciones en herramientas para obstaculizar la Justicia, el daño alcanza a la confianza ciudadana en la democracia."
       },
       {
-        "title": "Riutort refuerza su posición en el negocio portuario de Mallorca",
+        "title": "Un detenido en Palma por la desaparición de un hombre de 37 años hace un mes",
         "source": "Última Hora",
-        "published": "2026-12-15T03:48:01+00:00",
-        "url": "https://www.ultimahora.es/noticias/local/2026/12/15/2770027/riutort-refuerza-posicion-negocio-portuario-mallorca.html",
-        "summary": "El grupo empresarial vinculado a Juan Antonio Riutort Servera ha protagonizado durante los últimos dieciocho meses tres importantes movimientos en el negocio de las concesiones portuarias de Mallorca. A la selección de su oferta para continuar gestionando Marina Port Mallorca y a la incorporación de buena parte de las instalaciones del Port d’Andratx se suma ahora la solicitud para prolongar hasta 2037 la explotación del varadero de Servicios Técnicos Portuarios (STP) en el puerto de Palma."
+        "published": "2026-12-16T03:48:01+00:00",
+        "url": "https://www.ultimahora.es/sucesos/ultimas/2026/12/16/2770833/detenido-palma-por-desaparicion-hombre-anos-hace-mes.html",
+        "summary": "Alejandro Gómez Luque se encuentra en paradero desconocido desde el pasado 15 de noviembre y está previsto que este miércoles un gran dispositivo lo busque en sa Ràpita."
+      },
+      {
+        "title": "De la Espriella rompe relaciones con Cuba y Nicaragua, y pide a sus diplomáticos abandonar Colombia",
+        "source": "BBC Mundo",
+        "published": "2026-12-16T03:38:59+00:00",
+        "url": "https://www.bbc.com/mundo/articles/cr62py335jvxo?at_medium=RSS&at_campaign=rss",
+        "summary": "De la Espriella acusó a los gobiernos de ambos países de violar los derechos humanos y refugiar a criminales."
       }
     ]
   }
