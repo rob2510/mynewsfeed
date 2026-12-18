@@ -1,264 +1,264 @@
 {
-  "edition_date": "2026-12-17",
-  "generated_at": "2026-12-17T05:21:46.971657+00:00",
+  "edition_date": "2026-12-18",
+  "generated_at": "2026-12-18T05:21:34.055491+00:00",
   "timezone": "Europe/Madrid",
   "weather": {
     "location": "Inca, Mallorca",
     "provider": "Open-Meteo",
     "current": {
-      "temperature_c": 8.3,
-      "humidity_percent": 99,
-      "weather_code": 45,
-      "wind_speed_kmh": 4.8
+      "temperature_c": 11.2,
+      "humidity_percent": 81,
+      "weather_code": 3,
+      "wind_speed_kmh": 13.9
     },
     "forecast": [
       {
-        "date": "2026-12-17",
-        "weather_code": 80,
-        "temperature_max_c": 16.1,
-        "temperature_min_c": 7.2,
-        "precipitation_probability": 90
-      },
-      {
         "date": "2026-12-18",
         "weather_code": 3,
-        "temperature_max_c": 16.3,
-        "temperature_min_c": 9.2,
-        "precipitation_probability": 15
+        "temperature_max_c": 16.5,
+        "temperature_min_c": 10.6,
+        "precipitation_probability": 43
       },
       {
         "date": "2026-12-19",
-        "weather_code": 80,
-        "temperature_max_c": 19.1,
-        "temperature_min_c": 13.8,
-        "precipitation_probability": 48
+        "weather_code": 3,
+        "temperature_max_c": 19.5,
+        "temperature_min_c": 13.4,
+        "precipitation_probability": 10
       },
       {
         "date": "2026-12-20",
-        "weather_code": 61,
-        "temperature_max_c": 16.0,
+        "weather_code": 3,
+        "temperature_max_c": 16.5,
         "temperature_min_c": 9.3,
-        "precipitation_probability": 39
+        "precipitation_probability": 13
+      },
+      {
+        "date": "2026-12-21",
+        "weather_code": 45,
+        "temperature_max_c": 16.5,
+        "temperature_min_c": 5.5,
+        "precipitation_probability": 2
       }
     ]
   },
   "sections": {
     "world": [
       {
-        "title": "Cyber-attack live updates: Australians urged to only ‘buy what you need’ and resist panic-buying amid ‘challenging’ shortages",
-        "source": "The Guardian",
-        "published": "2026-12-17T05:19:31+00:00",
-        "url": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
-        "summary": "<p>Follow the latest news about data breaches today</p><ul><li><p><a href=\"https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update\">Australia cyber-attacks: what we know so far</a></p></li><li><p><a href=\"https://www.theguardian.com/business/2026/dec/10/australian-reader-callout-woolworths-nab-australia-post-online-outage-cyber-attacks-data-breach\">Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks</a></p></li><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p><strong>Parliamentary inquiry weighing up Australia’s preparedness in face of crises</strong></p><p>Liberal senator <strong>Dave Sharma</strong>, who is the deputy chair of a parliamentary inquiry into the nation’s civil preparedness and resilience, said diversity of supply was important.</p><p>In Australia, we do have a relatively concentrated market structure, particularly in areas like supermarkets, telecommunications and banking, for instance.</p><p>But those are some of the issues we will be looking at. How do you improve whole of nation preparedness and resilience for something that’s either conflict driven or it’s crisis driven, like what we’re seeing with cyber-attacks.</p><p>The advice is actually what I call ‘enduring advice’ because New Zealand is quite different from Australia in terms of the hazards we have, which is earthquakes, volcano, tsunamis and so on. And we have always had this enduring advice to have at least three days of supplies, a plan in terms of where you are going to meet people, and writing down things like phone numbers and so on, so that a cascading effects that happen from any of these events and cyber is just a new sort of more prevalent and public threat right now, but the cascading effects of those can take out a sector or a system and all of the critical infrastructure that we take for granted everyday.</p> <a href=\"https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb\">Continue reading...</a>"
-      },
-      {
-        "title": "Trump vetoes Epstein files bill minutes before deadline",
-        "source": "BBC World",
-        "published": "2026-12-17T05:07:15+00:00",
-        "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
-        "summary": "The bill would have become a law compelling his administration to release more files connected to the late sex offender."
-      },
-      {
-        "title": "California police recover $200m in stolen Nvidia chips in freeway chase",
+        "title": "Europe’s far-right movements are gaining power. Can they work together?",
         "source": "Al Jazeera",
-        "published": "2026-12-17T05:01:19+00:00",
-        "url": "https://www.aljazeera.com/news/2026/12/17/california-police-recover-200m-in-stolen-nvidia-chips-in-freeway-chase?traffic_source=rss",
-        "summary": "Police say they are investigating if cases of Nvidia chips going missing in California are related."
+        "published": "2026-12-18T05:06:11+00:00",
+        "url": "https://www.aljazeera.com/news/2026/12/18/europes-far-right-movements-are-gaining-power-can-they-work-together?traffic_source=rss",
+        "summary": "Far-right leaders gather in Rome but there are splits over Ukraine and EU budget."
       },
       {
-        "title": "UK mosques warned to stay vigilant after emailed bomb threats",
+        "title": "Women’s shelters in AfD-run German state fear for future despite funding U-turn",
         "source": "The Guardian",
-        "published": "2026-12-17T05:00:06+00:00",
-        "url": "https://www.theguardian.com/society/2026/dec/17/uk-mosques-warned-to-stay-vigilant-after-emailed-bomb-threats",
-        "summary": "<p>Dozens of threatening messages claim links to recent attempted mass shooting in Milwaukee</p><p>Mosques around Britain have been warned to be vigilant after dozens received threats of imminent bomb attacks in emails that cited the recent attempt to carry out a <a href=\"https://www.theguardian.com/us-news/2026/dec/12/milwaukee-dawa-mosque-shooting\">mass shooting at a mosque</a> in the US city of Milwaukee.</p><p>Police are understood to have visited at least one mosque in the West Yorkshire area after emails were sent en masse to mosques and Muslim organisations.</p> <a href=\"https://www.theguardian.com/society/2026/dec/17/uk-mosques-warned-to-stay-vigilant-after-emailed-bomb-threats\">Continue reading...</a>"
+        "published": "2026-12-18T05:00:03+00:00",
+        "url": "https://www.theguardian.com/world/2026/dec/18/womens-shelters-afd-state-fear-funding",
+        "summary": "<p>Some centres in Saxony-Anhalt say they may have to turn away women fleeing violence before Christmas despite assurance from premier Ulrich Siegmund</p><p>Women’s shelters in the east German state of Saxony-Anhalt have said their futures remain in doubt despite its far-right premier appearing to reverse a plan to freeze their funding after a torrent of criticism and a warning he would be “a danger to women” if it went ahead.</p><p>Ulrich Siegmund, the new state leader for the Alternative für Deutschland (AfD), announced a budget freeze as soon as the party came to power last week. Police and schools would be exempt, but not Saxony-Anhalt’s 19 shelters for women and children fleeing violence, the party indicated.</p> <a href=\"https://www.theguardian.com/world/2026/dec/18/womens-shelters-afd-state-fear-funding\">Continue reading...</a>"
       },
       {
-        "title": "Former marine extradited to US over China pilot training allegations",
+        "title": "Kushner and Witkoff’s fanciful claim of neutrality reveals all that is wrong in approach to Russia",
+        "source": "The Guardian",
+        "published": "2026-12-18T05:00:03+00:00",
+        "url": "https://www.theguardian.com/us-news/2026/dec/18/kushner-and-witkoff-russia-ukraine",
+        "summary": "<p>International diplomacy is not akin to a property deal and Trump’s envoys can easily acknowledge Russia’s invasion</p><p>Steve Witkoff and Jared Kushner were in their element on the Belarus-Ukraine border this week as they oversaw a US-brokered exchange of <a href=\"https://www.theguardian.com/world/2026/dec/15/russia-ukraine-prisoner-exchange\">about 3,400 Ukrainian and Russian prisoners</a>. Witkoff, appointed as Donald Trump’s special envoy, had, after all, recently praised Vladimir Putin as a great humanitarian, and the Christmas prisoner exchange helped confirm Witkoff in this Pollyanna-like worldview of the Russian leader.</p><p>Earlier in the week, at the <a href=\"https://www.theguardian.com/us-news/2026/dec/15/trump-branded-g20-summit-miami-resorts\">G20 in Florida</a>, Witkoff found himself in a less comfortable position when he was asked about Putin’s claim by video to world leaders that there was no invasion of Russian troops into Ukraine.</p> <a href=\"https://www.theguardian.com/us-news/2026/dec/18/kushner-and-witkoff-russia-ukraine\">Continue reading...</a>"
+      },
+      {
+        "title": "Luigi Mangione to be sentenced for killing US health chief: What to expect",
         "source": "Al Jazeera",
-        "published": "2026-12-17T04:47:38+00:00",
-        "url": "https://www.aljazeera.com/news/2026/12/17/former-marine-extradited-to-us-over-china-pilot-training-allegations?traffic_source=rss",
-        "summary": "Daniel Duggan has been held in custody in Australia for four years while fighting his extradition."
+        "published": "2026-12-18T04:54:09+00:00",
+        "url": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-to-be-sentenced-for-killing-us-health-chief-what-to-expect?traffic_source=rss",
+        "summary": "Prosecutors seek life in prison for Mangione, who has admitted to killing UnitedHealthcare CEO Brian Thompson."
       },
       {
-        "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+        "title": "US strike kills three 'narco-terrorists' in Caribbean",
+        "source": "Deutsche Welle",
+        "published": "2026-12-18T04:39:00+00:00",
+        "url": "https://www.dw.com/en/us-strike-kills-three-narco-terrorists-in-caribbean/a-80260429?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "US Southern Command said it carried out a \"lethal strike\" on a vessel \"operating along established narco-trafficking routes.\" Critics have questioned the legality and effectiveness of such operations."
+      },
+      {
+        "title": "Australia inquiry finds no intelligence failure before Bondi attack",
+        "source": "France 24",
+        "published": "2026-12-18T04:16:03+00:00",
+        "url": "https://www.france24.com/en/australia/20261218-australia-inquiry-finds-no-intelligence-failure-before-bondi-attack",
+        "summary": "Australia’s royal commission has recommended sweeping measures to combat antisemitism, including reforms to gun licensing, hate-crime reporting and education, while finding no intelligence failure that could have prevented the December 2025 Bondi Beach massacre."
+      },
+      {
+        "title": "Bondi attack may not have been preventable, Australia inquiry says",
+        "source": "Deutsche Welle",
+        "published": "2026-12-18T04:09:00+00:00",
+        "url": "https://www.dw.com/en/bondi-attack-may-not-have-been-preventable-australia-inquiry-says/a-80260413?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "The antisemitism probe found that there were no intelligence failures before the Hanukkah massacre at Australia's Bondi Beach last year."
+      },
+      {
+        "title": "Death row inmate served three last meals walks free from prison",
+        "source": "Sky News",
+        "published": "2026-12-18T03:00:00+00:00",
+        "url": "https://news.sky.com/story/richard-glossip-death-row-inmate-who-faced-nine-execution-dates-walks-free-13625172",
+        "summary": "A former death row prisoner who faced nine execution dates and was served three last meals is walking free - and won't return to prison."
+      },
+      {
+        "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
         "source": "BBC World",
-        "published": "2026-12-17T04:43:02+00:00",
-        "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-        "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights."
+        "published": "2026-12-18T02:38:57+00:00",
+        "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
+        "summary": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher."
       },
       {
-        "title": "$200 million of Nvidia chips found in stolen trucks in California",
-        "source": "Deutsche Welle",
-        "published": "2026-12-17T04:07:00+00:00",
-        "url": "https://www.dw.com/en/200-million-of-nvidia-chips-found-in-stolen-trucks-in-california/a-80246488?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "Two men have been arrested in connection with the haul uncovered near Los Angeles earlier in December. It's not the first time an Nvidia chip shipment has gone missing in California."
-      },
-      {
-        "title": "Security Council continues to be in deadlock over next UN chief",
-        "source": "Deutsche Welle",
-        "published": "2026-12-17T03:41:00+00:00",
-        "url": "https://www.dw.com/en/security-council-continues-to-be-in-deadlock-over-next-un-chief/a-80246496?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "The UN Security Council could not agree on a candidate to lead the United Nations for an 11th time. The clock is ticking for Council members to prevent a vacuum as Secretary-General Antonio Guterres leaves in two weeks."
-      },
-      {
-        "title": "Fragile coral reefs face mass bleaching as El Nino fuels ocean warming",
-        "source": "France 24",
-        "published": "2026-12-17T02:00:14+00:00",
-        "url": "https://www.france24.com/en/environment/20261217-coral-reefs-mass-bleaching-el-nino-ocean-warming",
-        "summary": "More than 90% of tropical coral reefs off Australia and across Asia and Africa could suffer bleaching over the next six months as climate change and El Nino drive ocean temperatures higher, scientists warned on Thursday. Researchers said it was the first time a global bleaching event had been forecast."
-      },
-      {
-        "title": "Canada accuses Iran of involvement in attacks on US consulate and Jewish sites",
-        "source": "France 24",
-        "published": "2026-12-16T23:03:40+00:00",
-        "url": "https://www.france24.com/en/americas/20261216-canada-iran-attacks-us-consulate-jewish-sites",
-        "summary": "Canada's intelligence chief on Wednesday accused Iran of involvement in attacks targeting the US consulate in Toronto, Jewish businesses and synagogues. Dan Rogers, head of the Canadian Security Intelligence Service, said authorities were investigating the incidents and had thwarted suspected plans for lethal attacks by an individual working for Iranian intelligence."
+        "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+        "source": "BBC World",
+        "published": "2026-12-18T02:02:10+00:00",
+        "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
+        "summary": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas."
       }
     ],
     "sport": [
       {
-        "title": "Australia v New Zealand: second men’s Test, day one – live",
+        "title": "Australia v New Zealand: second men’s Test, day two – live",
         "source": "The Guardian Sport",
-        "published": "2026-12-17T05:03:44+00:00",
-        "url": "https://www.theguardian.com/sport/live/2026/dec/17/australia-v-new-zealand-second-test-day-one-cricket-aus-vs-nz-adelaide-oval-live-score-updates",
-        "summary": "<ul><li><p>Updates as the trans-Tasman series continues at Adelaide Oval</p></li><li><p>Sign up for <a href=\"https://www.theguardian.com/sport/2016/aug/18/sign-up-to-the-spin\">The Spin</a> newsletter | Get in touch with <a href=\"mailto:jonathan.horn.freelance@theguardian.com\">an email</a></p></li></ul><p><strong>Weather report: </strong>Australia dodged the worst of the heat when batting first in Perth and can’t really complain about the conditions as they are sent into the field on day one in Adelaide. The mercury has already reached 28C with an expected high of 30C that should hold throughout the day.</p><p>There is a tinge of green on the pitch at Adelaide Oval which should have first-over wonder Mitchell Starc licking his lips this morning. Scott Boland will surely get a rare chance to share the new ball for Australia too.</p><p>It’s exciting – my first Test in four years so I can’t wait. It’s been a bit of a journey to get back here but I’m just chomping at the bit to get out there.</p><p>Dad had to fly my baggy green down last night. He got in at midnight, I had breakfast with him this morning, he gave me my baggy green that had been sitting in the office at home.</p> <a href=\"https://www.theguardian.com/sport/live/2026/dec/17/australia-v-new-zealand-second-test-day-one-cricket-aus-vs-nz-adelaide-oval-live-score-updates\">Continue reading...</a>"
+        "published": "2026-12-18T05:07:20+00:00",
+        "url": "https://www.theguardian.com/sport/live/2026/dec/18/australia-v-new-zealand-second-test-day-two-cricket-adelaide-oval-live-updates",
+        "summary": "<ul><li><p>Updates as the trans-Tasman series continues at Adelaide Oval</p></li><li><p>Sign up for <a href=\"https://www.theguardian.com/sport/2016/aug/18/sign-up-to-the-spin\">The Spin</a> cricket newsletter | Get in touch with <a href=\"mailto:martin.pegan@theguardian.com\">an email</a></p></li></ul><p><strong>90th over: New Zealand 247-5 (Blundell 4, Phillips 5) </strong>Blundell almost makes a similar mistake to Mitchell. Not driving hard at this one, but reaching for Starc’s width outside off. Doesn’t need to do that. That comes after Starc goes the surprise bumper to Phillips, who hooks it down safely enough for a single.</p><p><strong>89th over: New Zealand 246-5 (Blundell 4, Phillips 4) </strong>Neser carries on, and Blundell is very watchful, picking up a couple of runs with a compact drive in between defending.</p> <a href=\"https://www.theguardian.com/sport/live/2026/dec/18/australia-v-new-zealand-second-test-day-two-cricket-adelaide-oval-live-updates\">Continue reading...</a>"
       },
       {
-        "title": "December 17th - Open door seventeen of the Sky Sports Advent Calendar",
+        "title": "December 18th - Open door eighteen of the Sky Sports Advent Calendar",
         "source": "Sky Sports",
-        "published": "2026-12-17T05:00:00+00:00",
-        "url": "https://www.skysports.com/watch/video/13624112/december-17th-open-door-number-seventeen-of-the-sky-sports-advent-calendar",
-        "summary": "It's December 17th, what's behind the seventeenth door of the Sky Sports Advent Calendar?"
+        "published": "2026-12-18T05:00:00+00:00",
+        "url": "https://www.skysports.com/watch/video/13624814/ssn-advent-calendar-day-18-digi",
+        "summary": "It's December 18th, what's behind the eighteenth door of the Sky Sports Advent Calendar?"
       },
       {
-        "title": "Dragons aim to secure new deal for Wales lock Carter",
-        "source": "BBC Sport",
-        "published": "2026-12-17T04:19:06+00:00",
-        "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c90k60m5165zo?at_medium=RSS&at_campaign=rss",
-        "summary": "Dragons head coach Filo Tiatia says his side are working to hard to keep Wales lock Ben Carter."
-      },
-      {
-        "title": "Beyoncé and beyond: Council grants RFU planning permission for more Twickenham concerts",
+        "title": "Premier League: 10 things to look out for this weekend",
         "source": "The Guardian Sport",
-        "published": "2026-12-17T00:23:23+00:00",
-        "url": "https://www.theguardian.com/sport/2026/dec/16/richmond-council-grants-rfu-planning-permission-more-twickenham-concerts-rugby-union",
-        "summary": "<ul><li><p>Plans will enable £660m overhaul of Allianz Stadium</p></li><li><p>Boost for RFU in efforts to futureproof sport in England</p></li></ul><p>The Rugby Football Union has been granted planning permission to host extra concerts at Twickenham by Richmond council, a move the governing body claims will futureproof the sport in England and enable its £660m overhaul of the stadium.</p><p>After a four-hour planning committee meeting on Wednesday night, the RFU was given approval to begin its phased approach towards hosting 15 non-sporting events per year by five votes to three. Ultimately the committee cited the economic benefit of the proposal and the opportunities it would provide for young people despite fierce opposition from local residents.</p> <a href=\"https://www.theguardian.com/sport/2026/dec/16/richmond-council-grants-rfu-planning-permission-more-twickenham-concerts-rugby-union\">Continue reading...</a>"
+        "published": "2026-12-18T00:01:51+00:00",
+        "url": "https://www.theguardian.com/football/2026/dec/18/premier-league-10-things-to-look-out-for-this-weekend",
+        "summary": "<p>Buoyant Hull head for City, Sunderland’s Malick Fofana needs time, and Chelsea will have a dead-ball plan for Villa</p><p>It might be instructive to hear the views of Newcastle’s away fans on the <a href=\"https://www.theguardian.com/football/2026/dec/16/newcastle-plan-new-stadium-leave-st-james-park-1bn-leazes-park\">proposal to leave St James’ Park</a>. Brentford left Griffin Park in 2020 and have rarely looked back, even if fans may hark back to the old place, with its pubs on all four corners. Although these clubs have a different outlook, Newcastle’s the haughtier legacy, the west London side are five places above their visitors from a one-club city. The gap is only three points, as, barring the now habitual flop in the <a href=\"https://www.theguardian.com/football/2026/dec/06/newcastle-sunderland-premier-league-match-report\">Tyne-Wear derby</a>, Newcastle have been on a decent run, starting with a draw at Arsenal, followed by victories against Brighton and Manchester United, and last week’s 3-0 sweep of Ipswich. At Portman Road, <a href=\"https://www.theguardian.com/football/2026/dec/12/ipswich-newcastle-premier-league-match-report\">Newcastle made a fast start</a>, scoring all their goals within the first 10 minutes. In <a href=\"https://www.theguardian.com/football/2026/dec/12/fulham-brentford-premier-league-match-report\">winning 2-0 at Fulham</a>, Brentford did similar, scoring twice in the opening 12 minutes. <strong>John Brewin</strong></p><p><em>Brentford v Newcastle, Saturday 12.30pm (all times GMT)</em>.</p><p><em>Manchester City v Hull, Saturday 3pm</em></p><p><em>Bournemouth v Coventry, Saturday 3pm</em></p> <a href=\"https://www.theguardian.com/football/2026/dec/18/premier-league-10-things-to-look-out-for-this-weekend\">Continue reading...</a>"
       },
       {
-        "title": "Why Arsenal & Man City enter play-offs without fear",
-        "source": "BBC Sport",
-        "published": "2026-12-17T00:20:59+00:00",
-        "url": "https://www.bbc.co.uk/sport/football/articles/c8p3vv946kdvo?at_medium=RSS&at_campaign=rss",
-        "summary": "Manchester City and Arsenal will have expected better campaigns in the Women's Champions League, but they will go into the knockout play-offs confident of progressing further."
-      },
-      {
-        "title": "Redknapp: Nyoni could be Liverpool's No 6 for next decade",
+        "title": "Papers: Man Utd consider ex-Inter chief Ausilio for sporting director role",
         "source": "Sky Sports",
-        "published": "2026-12-16T23:11:00+00:00",
-        "url": "https://www.skysports.com/football/news/12040/13624655/trey-nyoni-could-be-liverpools-no-6-for-next-decade-after-outstanding-performance-vs-bournemouth-says-jamie-redknapp",
-        "summary": "Jamie Redknapp believes Trey Nyoni is already making himself \"almost indispensable\" in the Liverpool midfield and has tipped the teenager to establish himself as the club's No 6 for the next decade."
+        "published": "2026-12-17T23:52:00+00:00",
+        "url": "https://www.skysports.com/football/news/12040/13625170/man-utd-transfer-news-former-inter-milan-chief-piero-ausilio-among-names-considered-for-sporting-director-role-paper-talk",
+        "summary": "The top stories and transfer rumours from Friday's newspapers..."
+      },
+      {
+        "title": "Third seed Price knocked out of World Championship",
+        "source": "BBC Sport",
+        "published": "2026-12-17T23:16:12+00:00",
+        "url": "https://www.bbc.co.uk/sport/darts/articles/ckpdwwj6jqy3o?at_medium=RSS&at_campaign=rss",
+        "summary": "Gerwyn Price suffers the biggest shock of the PDC World Championship so far - suffering an opening-round exit after an under-par performance against Australian Raymond Smith."
+      },
+      {
+        "title": "Vrancken's Hearts keep believing to secure landmark win",
+        "source": "BBC Sport",
+        "published": "2026-12-17T23:14:55+00:00",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cw1mdd3m1mj8o?at_medium=RSS&at_campaign=rss",
+        "summary": "Wouter Vrancken lavishes praise on his Hearts players for their belief as they secure a Conference League play-off tie in February."
       }
     ],
     "tech_science": [
       {
-        "title": "How Higgsfield built a fast-growing business around AI video",
-        "source": "TechCrunch",
-        "published": "2026-12-17T04:53:24+00:00",
-        "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video",
-        "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors."
-      },
-      {
-        "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
-        "source": "TechCrunch",
-        "published": "2026-12-17T01:25:21+00:00",
-        "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff",
-        "summary": "Only 3 of Apple's 269 stores still bother stocking the Vision Pro."
-      },
-      {
-        "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
-        "source": "WIRED",
-        "published": "2026-12-16T20:45:00+00:00",
-        "url": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help",
-        "summary": "AI agents are becoming scary-smart, extremely capable, and proactive. The race is on to take control of them."
-      },
-      {
-        "title": "This compact 45W power bank with two built-in cables is down to $30",
+        "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
         "source": "The Verge",
-        "published": "2026-12-16T20:30:00+00:00",
-        "url": "https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale",
-        "summary": "Whether you’re looking to travel light over the holidays or just slim down your everyday carry, a portable charger with built-in cables is a very useful accessory to have. Now through December 31st, the Baseus PicoGo AR11 is on sale in black for $29.29 ($50 off) at Amazon when you use promo code K9D6WWD at [&#8230;]"
+        "published": "2026-12-18T02:01:55+00:00",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+        "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's [&#8230;]"
       },
       {
-        "title": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
+        "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+        "source": "TechCrunch",
+        "published": "2026-12-18T01:32:25+00:00",
+        "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it",
+        "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win --  the real-time AI model it said was coming."
+      },
+      {
+        "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+        "source": "TechCrunch",
+        "published": "2026-12-18T01:02:00+00:00",
+        "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite",
+        "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026."
+      },
+      {
+        "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
         "source": "The Verge",
-        "published": "2026-12-16T20:21:56+00:00",
-        "url": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
-        "summary": "The Vision Pro is no longer available for pickup at nearly all of Apple's US stores, Bloomberg reports, signaling Apple may be \"scaling back\" and turning its attention to smart glasses instead. Apple was rumored to have a less expensive version of its $3,499 headset in the works, but that likely isn't launching any time [&#8230;]"
+        "published": "2026-12-17T23:52:44+00:00",
+        "url": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
+        "summary": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has been opposing the bill for weeks, with shipping labels, website banners, and push notifications claiming it will [&#8230;]"
       },
       {
-        "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
-        "source": "Ars Technica",
-        "published": "2026-12-16T19:46:55+00:00",
-        "url": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content",
-        "summary": "LG explains why its TV firmware mentions reviews-site \"RTINGS.\""
-      },
-      {
-        "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
-        "source": "Ars Technica",
-        "published": "2026-12-16T18:47:34+00:00",
-        "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war",
-        "summary": "US tech firms found Russian recruiters using their AI and social media tools."
-      },
-      {
-        "title": "Parents Fighting for Coverage of Mysterious Conditions Have Found an Ally in MAHA",
+        "title": "The Gear That’s Helping Me Become a Minimalist Traveler",
         "source": "WIRED",
-        "published": "2026-12-16T13:57:42+00:00",
-        "url": "https://www.wired.com/story/parents-fighting-for-coverage-of-mysterious-conditions-have-found-an-ally-in-maha",
-        "summary": "Families pushing for insurance coverage for hard-to-diagnose or obscure illnesses are gaining traction in statehouses and in the Trump administration. But the help only goes so far."
+        "published": "2026-12-17T23:18:08+00:00",
+        "url": "https://www.wired.com/story/the-gear-thats-helping-me-become-a-minimalist-traveler",
+        "summary": "I haven’t quite mastered the art of one-bag travel, but these eight accessories and a surprisingly roomy backpack are helping me get there."
+      },
+      {
+        "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+        "source": "Ars Technica",
+        "published": "2026-12-17T21:45:45+00:00",
+        "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use",
+        "summary": "OpenAI canceled plans to unveil the gadget this year."
+      },
+      {
+        "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
+        "source": "WIRED",
+        "published": "2026-12-17T21:19:42+00:00",
+        "url": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives",
+        "summary": "This week on “Uncanny Valley,” we unpack unexpected hurdles to security clearances, AI anxiety at the G20 Summit, and Howard Lutnick’s Senate hearing—and answer listeners’ questions."
+      },
+      {
+        "title": "Celebrate the holidays with this nanoscale Christmas tree",
+        "source": "Ars Technica",
+        "published": "2026-12-17T20:51:14+00:00",
+        "url": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree",
+        "summary": "The microstructure consists of 39 carbon atoms arranged in a Christmas tree shape."
       }
     ],
     "spanish_news": [
       {
-        "title": "De cafeteras a planchas de pelo: 9 regalos útiles de Moulinex, Rowenta y Tefal para esta Navidad",
+        "title": "El práctico invento para llevar varias bolsas a la vez sin destrozarte las manos",
         "source": "El País",
-        "published": "2026-12-17T05:15:00+00:00",
-        "url": "https://elpais.com/escaparate/estilo-de-vida/regalos-navidad-hogar-moulinex-rowenta-tefal.html",
-        "summary": "Pequeños electrodomésticos, ‘gadgets’ de belleza y accesorios de cocina que hacen la vida más fácil (y que agradecerá tener en casa)"
+        "published": "2026-12-18T05:15:00+00:00",
+        "url": "https://elpais.com/escaparate/estilo-de-vida/asas-ergonomicas-para-llevar-varias-bolsas-a-la-vez.html",
+        "summary": "“Una vez que las pruebes, ¡no podrás vivir sin ellas!”, dice un usuario sobre estas asas ergonómicas que te acompañarán desde el supermercado hasta tus jornadas de compras navideñas"
       },
       {
-        "title": "¿Quién va a asumir las responsabilidades políticas del ‘caso Kitchen’?",
+        "title": "Por qué hay empresas chinas que están pagando a jóvenes africanos para que jueguen a videojuegos",
+        "source": "BBC Mundo",
+        "published": "2026-12-18T04:56:48+00:00",
+        "url": "https://www.bbc.com/mundo/articles/cmn0ddr3kr22o?at_medium=RSS&at_campaign=rss",
+        "summary": "En China, los fanáticos del videojuego Delta Force pagan a jóvenes africanos para que disputen las partes aburridas del juego."
+      },
+      {
+        "title": "¿Puede el Parlamento Europeo frenar la investigación a Vox?",
         "source": "El País",
-        "published": "2026-12-17T04:45:01+00:00",
-        "url": "https://elpais.com/podcasts/hoy-en-el-pais/2026-12-17/quien-va-a-asumir-las-responsabilidades-politicas-del-caso-kitchen.html",
-        "summary": "Los periodistas Pablo Ordaz e Irene Dorta analizan la condena al exministro Jorge Fernández Díaz y las consecuencias de una sentencia que ha tardado más de una década"
+        "published": "2026-12-18T04:45:01+00:00",
+        "url": "https://elpais.com/podcasts/hoy-en-el-pais/2026-12-18/puede-el-parlamento-europeo-frenar-la-investigacion-a-vox.html",
+        "summary": "Los periodistas Miguel González y Rafa de Miguel explican el procedimiento para levantar la inmunidad de un eurodiputado y el impacto político del caso en España"
       },
       {
-        "title": "Los violentos enfrentamientos que sacuden a Líbano por el intento del gobierno de desarmar a la milicia de Hezbolá",
-        "source": "BBC Mundo",
-        "published": "2026-12-17T04:20:45+00:00",
-        "url": "https://www.bbc.com/mundo/articles/crq5vn5qlpjvo?at_medium=RSS&at_campaign=rss",
-        "summary": "En el centro del conflicto se encuentra una cuestión que ha dividido al país durante mucho tiempo: el arsenal de Hezbolá y la cuestión de quién tiene derecho a poseer armas."
-      },
-      {
-        "title": "Celebrar la Navidad no debe ser un lujo inalcanzable",
+        "title": "La sombra de la violencia planea sobre Mallorca",
         "source": "Última Hora",
-        "published": "2026-12-17T03:48:01+00:00",
-        "url": "https://www.ultimahora.es/opinion/editorial/2026/12/17/2771603/celebrar-navidad-debe-ser-lujo-inalcanzable.html",
-        "summary": "Balears afronta estas fiestas navideñas con una realidad tan preocupante como innegable: llenar la cesta de la compra nunca había resultado tan caro en las Islas. Aunque el encarecimiento interanual de los alimentos se ha moderado hasta el 3,8 %, la subida acumulada en los últimos cinco años alcanza ya el 31,5 %. En ese mismo periodo, los salarios brutos han crecido de media un 15,77 %. Esta diferencia ilustra hasta qué punto se ha reducido la capacidad de compra de las familias. Algunos productos emblemáticos, como la porcella o el gall d’indi, ofrecen este año un ligero respiro en los mercados locales. Sin embargo, el fuerte repunte de la fruta fresca, las hortalizas o la ternera, sumado al encarecimiento acumulado de la leche y el aceite desde 2022, condiciona la economía de los hogares en una de las épocas de mayor gasto."
+        "published": "2026-12-18T03:48:01+00:00",
+        "url": "https://www.ultimahora.es/opinion/editorial/2026/12/18/2772379/sombra-violencia-planea-sobre-mallorca.html",
+        "summary": "Mallorca despide el año con una inquietud que va mucho más allá de las estadísticas. Dos desapariciones rodeadas de circunstancias inquietantes, en sa Ràpita y Lloret, mantienen en vilo a la sociedad mallorquina. En el primer caso, la investigación policial apunta a un posible crimen; en el segundo, la Guardia Civil indaga si el hombre desaparecido pudo ser víctima de un secuestro. Dos historias todavía sin resolver que dibujan un final de año especialmente sombrío. La preocupación tiene, además, un respaldo objetivo. Las cifras del Ministerio del Interior sitúan el incremento de la criminalidad en Mallorca en un 4,5 % durante los nueve primeros meses del año. Los robos con fuerza en domicilios han crecido un 18,4 % y los delitos contra la libertad sexual también muestran una evolución preocupante. No se trata de alimentar el miedo ni de convertir cada suceso en una amenaza colectiva, pero tampoco de mirar hacia otro lado"
       },
       {
-        "title": "El Govern propone excluir a Càritas Mallorca de dos convocatorias de subvenciones alimentarias",
+        "title": "Una planta de metales de 15 millones estrena la ‘alfombra roja’ del Govern a la inversión",
         "source": "Última Hora",
-        "published": "2026-12-17T03:48:01+00:00",
-        "url": "https://www.ultimahora.es/noticias/local/2026/12/17/2771543/govern-propone-excluir-caritas-mallorca-dos-convocatorias-subvenciones-alimentarias.html",
-        "summary": "El Govern ha propuesto excluir a Càritas Diocesana de Mallorca de dos convocatorias de subvenciones para desarrollar programas de garantía alimentaria para personas vulnerables. Ayudas enmarcadas en el paquete impulsado por el Ejecutivo balear para paliar los efectos económicos del conflicto en Oriente Medio con acciones para 2026, así como de las que van a cargo de la asignación tributaria del 0,7 % de IRPF para 2027."
+        "published": "2026-12-18T03:48:01+00:00",
+        "url": "https://www.ultimahora.es/noticias/local/2026/12/18/2772341/planta-metales-millones-estrena-alfombra-roja-del-govern-inversion.html",
+        "summary": "Una gran planta de tratamiento de metales de 15 millones de euros estrenará la vía rápida del Govern para proyectos empresariales de valor estratégico, la famosa «alfombra roja a las inversiones» de la que hablaba la presidenta del Govern, Marga Prohens. Adalmo S.L. prevé levantar en el polígono de ses Veles, en Bunyola, una línea de reciclaje avanzado de residuos metálicos que permitirá dejar de exportar a la Península chatarra mezclada y convertirla desde Mallorca en materiales aprovechables para la industria siderúrgica."
       },
       {
-        "title": "Acusan de homicidio a un agente de inmigración de EE.UU. por la muerte a tiros del enfermero Alex Pretti en Mineápolis",
+        "title": "¿Qué dice la nueva ley Epstein aprobada por el Congreso de EE.UU. y por qué Trump intentó bloquearla?",
         "source": "BBC Mundo",
-        "published": "2026-12-17T00:25:16+00:00",
-        "url": "https://www.bbc.com/mundo/articles/cv5y1nx4801lo?at_medium=RSS&at_campaign=rss",
-        "summary": "El agente de la Patrulla Fronteriza, Jesús Ochoa, enfrenta dos cargos de asesinato en segundo grado, cuyas penas máximas son de 40 años de prisión."
+        "published": "2026-12-18T03:02:34+00:00",
+        "url": "https://www.bbc.com/mundo/articles/c6jd770yndrmo?at_medium=RSS&at_campaign=rss",
+        "summary": "Los legisladores estadounidenses buscan ordenar la publicación de más archivos relacionados con Epstein, el fallecido delincuente sexual convicto."
       }
     ]
   }
