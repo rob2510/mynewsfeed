@@ -1,264 +1,264 @@
 {
-  "edition_date": "2026-12-19",
-  "generated_at": "2026-12-19T05:21:46.063883+00:00",
+  "edition_date": "2026-12-20",
+  "generated_at": "2026-12-20T05:21:30.040558+00:00",
   "timezone": "Europe/Madrid",
   "weather": {
     "location": "Inca, Mallorca",
     "provider": "Open-Meteo",
     "current": {
-      "temperature_c": 14.9,
-      "humidity_percent": 88,
-      "weather_code": 2,
-      "wind_speed_kmh": 14.8
+      "temperature_c": 10.5,
+      "humidity_percent": 83,
+      "weather_code": 1,
+      "wind_speed_kmh": 7.2
     },
     "forecast": [
       {
-        "date": "2026-12-19",
-        "weather_code": 3,
-        "temperature_max_c": 19.7,
-        "temperature_min_c": 13.5,
-        "precipitation_probability": 28
-      },
-      {
         "date": "2026-12-20",
         "weather_code": 61,
-        "temperature_max_c": 16.8,
-        "temperature_min_c": 10.1,
-        "precipitation_probability": 38
+        "temperature_max_c": 17.1,
+        "temperature_min_c": 9.1,
+        "precipitation_probability": 58
       },
       {
         "date": "2026-12-21",
         "weather_code": 45,
-        "temperature_max_c": 15.3,
-        "temperature_min_c": 4.9,
-        "precipitation_probability": 0
+        "temperature_max_c": 14.9,
+        "temperature_min_c": 4.5,
+        "precipitation_probability": 3
       },
       {
         "date": "2026-12-22",
+        "weather_code": 80,
+        "temperature_max_c": 13.1,
+        "temperature_min_c": 7.0,
+        "precipitation_probability": 95
+      },
+      {
+        "date": "2026-12-23",
         "weather_code": 61,
-        "temperature_max_c": 14.4,
-        "temperature_min_c": 8.9,
-        "precipitation_probability": 48
+        "temperature_max_c": 13.5,
+        "temperature_min_c": 5.5,
+        "precipitation_probability": 55
       }
     ]
   },
   "sections": {
     "world": [
       {
-        "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-        "source": "BBC World",
-        "published": "2026-12-19T05:13:33+00:00",
-        "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-        "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear."
-      },
-      {
-        "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
-        "source": "The Guardian",
-        "published": "2026-12-19T05:08:46+00:00",
-        "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
-        "summary": "<p>Separate flooding also killed 11 in Ecuador and displaced more than 30,000 households in Paraguay</p><p>A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly under the grip of a historic El Niño.</p><p>The climate phenomenon, in which the eastern Pacific warms every few years, occurs naturally, but this year is at its strongest in decades and possibly <a href=\"https://www.theguardian.com/environment/2026/sep/21/super-el-nino-temperature-record\">centuries</a>, causing devastating floods in some areas and severe droughts, record heat and wildfires in others.</p> <a href=\"https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america\">Continue reading...</a>"
-      },
-      {
-        "title": "Europe-Russia relations are on a knife edge. Spy agencies disagree on what could happen next",
-        "source": "The Guardian",
-        "published": "2026-12-19T05:00:28+00:00",
-        "url": "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato",
-        "summary": "<p>As Russian rhetoric hardens, and its sabotage campaign becomes more brazen, there are fears that Putin will test Nato’s boundaries</p><p>For the first time since the cold war, the prospect of a broad European conflict with Russia has reached the top of the political agenda, with regular public messaging from western and Russian politicians and intelligence officials about the potential for conflict.</p><p>In September, the Polish prime minister, Donald Tusk, said Russia was planning to launch imminent missile attacks on Nato states, citing intelligence reports, while in October, the British defence secretary, Wes Streeting, said his country could face war by 2030.</p> <a href=\"https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato\">Continue reading...</a>"
-      },
-      {
-        "title": "Rubio clears way to deport Somali refugees without permanent residence",
+        "title": "US strike on alleged drug boat in Caribbean kills four",
         "source": "Al Jazeera",
-        "published": "2026-12-19T04:57:37+00:00",
-        "url": "https://www.aljazeera.com/news/2026/12/19/rubio-clears-way-to-deport-somali-refugees-without-permanent-residence?traffic_source=rss",
-        "summary": "US State Department deems Somali refugees who lack green cards a potential threat to national security."
+        "published": "2026-12-20T04:32:33+00:00",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss",
+        "summary": "The US military has released footage it says is a strike on an alleged drug trafficking boat in the Caribbean."
       },
       {
-        "title": "US judge bars use of Guantanamo to hold immigrants awaiting deportation",
+        "title": "Australia’s Department of Home Affairs hit by cyberattack",
         "source": "Al Jazeera",
-        "published": "2026-12-19T04:54:24+00:00",
-        "url": "https://www.aljazeera.com/news/2026/12/19/us-judge-bars-use-of-guantanamo-to-hold-immigrants-awaiting-deportation?traffic_source=rss",
-        "summary": "Federal law does not permit Homeland Security to use overseas sites as immigration detention centres, judge rules."
+        "published": "2026-12-20T03:55:02+00:00",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
+        "summary": "Australia’s most powerful government department has come under cyber attack."
       },
       {
-        "title": "Fiji extends state of disaster as El Niño fuels severe drought",
+        "title": "Israel protests turn violent as Netanyahu seeks Eisenkot ouster",
+        "source": "Deutsche Welle",
+        "published": "2026-12-20T03:30:00+00:00",
+        "url": "https://www.dw.com/en/israel-protests-turn-violent-as-netanyahu-seeks-eisenkot-ouster/a-80267265?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "Thousands of supporters of former Prime Minister Benjamin Netanyahu took to the streets of Tel Aviv, demanding the removal of Prime Minister Gadi Eisenkot."
+      },
+      {
+        "title": "Christmas flights cancelled as regional pilots battle Qantas over pay and conditions",
+        "source": "The Guardian",
+        "published": "2026-12-20T03:19:54+00:00",
+        "url": "https://www.theguardian.com/business/2026/dec/20/qantaslink-regional-domestic-flights-cancelled-pilots-qantas-industrial-dispute",
+        "summary": "<p>Long-running industrial dispute affects QantasLink’s fleet of 18 Airbus A220 aircraft, which covers about 12% of airline’s domestic flights</p><ul><li><p><strong>Get our </strong><a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\"><strong>breaking news email</strong></a><strong>, </strong><a href=\"https://app.adjust.com/w4u7jx3\"><strong>free app</strong></a><strong> or </strong><a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\"><strong>daily news podcast</strong></a></p></li></ul><p>Some <a href=\"https://www.theguardian.com/business/2026/nov/10/qantas-850-job-cuts-outsource-work-to-india-ai-overhaul\">Qantas flights</a> over the Christmas break are being cancelled due to a long-running industrial dispute between the airline and some of its pilots.</p><p>The dispute affects only QantasLink’s fleet of 18 Airbus A220 aircraft, which fly to regional destinations and operate about 12% of the airline’s total domestic flights.</p> <a href=\"https://www.theguardian.com/business/2026/dec/20/qantaslink-regional-domestic-flights-cancelled-pilots-qantas-industrial-dispute\">Continue reading...</a>"
+      },
+      {
+        "title": "Prince William set to visit Australia for first time in 13 years as Sydney named Earthshot prize host",
+        "source": "The Guardian",
+        "published": "2026-12-20T03:07:36+00:00",
+        "url": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
+        "summary": "<p>Kylie Minogue, Jacinda Ardern and Robert Irwin welcome announcement amid global push for environmental leadership</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>Prince William is expected to visit Australia next year for the first time in more than a decade after Sydney was unveiled as host city for the royal’s prestigious environmental prize.</p><p>William on Sunday revealed Sydney had been picked to host the 2027 <a href=\"https://www.theguardian.com/environment/earthshot-prize\">Earthshot prize</a>, an award founded by the prince that gives winners grants to continue their environmental work.</p> <a href=\"https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation\">Continue reading...</a>"
+      },
+      {
+        "title": "Serbia seeks international help to investigate factory explosion",
         "source": "BBC World",
-        "published": "2026-12-19T04:47:47+00:00",
-        "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
-        "summary": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels."
+        "published": "2026-12-20T02:00:53+00:00",
+        "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+        "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies."
       },
       {
-        "title": "NYC subway killing: Jacky Liang's family demands tougher juvenile laws",
-        "source": "Deutsche Welle",
-        "published": "2026-12-19T03:22:00+00:00",
-        "url": "https://www.dw.com/en/nyc-subway-killing-jacky-liang-s-family-demands-tougher-juvenile-laws/a-80265465?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "Hundreds of mourners, including New York Mayor Zohran Mamdani, attended the funeral of Chinese immigrant Jacky Liang, who died from injuries sustained during a brutal attack by teenagers on a subway platform."
-      },
-      {
-        "title": "US soldier convicted of fraud over Polymarket bets on Maduro's capture",
-        "source": "Deutsche Welle",
-        "published": "2026-12-19T01:54:00+00:00",
-        "url": "https://www.dw.com/en/us-soldier-convicted-of-fraud-over-polymarket-bets-on-maduro-s-capture/a-80265434?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "A US soldier was accused of using his knowledge of plans to capture former Venezuelan President Nicolas Maduro to make over $400,000 on Polymarket."
-      },
-      {
-        "title": "US soldier who bet over $400k on Maduro's capture found guilty of wire fraud",
+        "title": "Dozens of protesters arrested and police officers injured in violent clashes in Israel",
         "source": "Sky News",
-        "published": "2026-12-19T01:51:00+00:00",
-        "url": "https://news.sky.com/story/us-soldier-who-helped-capture-nicolas-maduro-guilty-of-wire-fraud-after-betting-over-400k-on-his-removal-13625528",
-        "summary": "A US soldier who was on the team that captured Nicolas Maduro has been found guilty of wire fraud after betting on the Venezuelan leader's removal on Polymarket."
+        "published": "2026-12-20T01:55:00+00:00",
+        "url": "https://news.sky.com/story/dozens-of-protesters-arrested-and-police-officers-injured-in-violent-clashes-in-israel-13625972",
+        "summary": "More than 20 people have been arrested after dozens of police officers were injured in anti-government protests in Israel."
       },
       {
-        "title": "House ethics panel refers Rep. Cory Mills for criminal investigation",
+        "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
+        "source": "BBC World",
+        "published": "2026-12-20T01:15:27+00:00",
+        "url": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
+        "summary": "As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising."
+      },
+      {
+        "title": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
         "source": "NPR",
-        "published": "2026-12-18T23:47:40+00:00",
-        "url": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash",
-        "summary": "The House Ethics Committee has referred Mills for a criminal investigation after a wide-ranging probe of his finances, travel and conduct with women."
+        "published": "2026-12-20T00:38:41+00:00",
+        "url": "https://www.npr.org/2026/12/19/nx-s1-6086265/fraud-maduro-raid-bets-polymarket",
+        "summary": "Gannon Van Dyke faces up to 20 years in federal prison for a single count of wire fraud after using classified information to profit from bets on a prediction market platform."
+      },
+      {
+        "title": "Melania Trump accuses lawmaker of 'lies' about Epstein files",
+        "source": "Deutsche Welle",
+        "published": "2026-12-20T00:26:00+00:00",
+        "url": "https://www.dw.com/en/melania-trump-accuses-lawmaker-of-lies-about-epstein-files/a-80267201?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "The US First Lady's rebuke comes days after Congress voted to override President Donald Trump's veto of legislation concerning the release of additional files related to the late sex offender Jeffrey Epstein."
       }
     ],
     "sport": [
       {
-        "title": "Australia v New Zealand: second men’s Test, day three – live",
+        "title": "Devin Haney v Liam Paro: WBO/IBF welterweight title unification fight – live",
         "source": "The Guardian Sport",
-        "published": "2026-12-19T05:06:29+00:00",
-        "url": "https://www.theguardian.com/sport/live/2026/dec/19/australia-v-new-zealand-second-test-day-three-cricket-adelaide-oval-live-updates",
-        "summary": "<ul><li><p>Updates as the trans-Tasman series continues at Adelaide Oval</p></li><li><p>Sign up for <a href=\"https://www.theguardian.com/sport/2016/aug/18/sign-up-to-the-spin\">The Spin</a> cricket newsletter | Get in touch with <a href=\"mailto:rob.smyth@theguardian.com\">an email</a></p></li></ul><p><strong>46th over: Australia 133-2 (Head 74, Smith 39) </strong>Travis Head is happy to take it easy for a while after that fast start. Just watchful against most of Smith’s over, a mixture of short balls and those pitched up.</p><p><strong>45th over: Australia 132-2 (Head 73, Smith 39) </strong>Fisher is bowling mostly short, with the 45-over ball. Nothing extravagant from the Australians, just picking up singles.</p> <a href=\"https://www.theguardian.com/sport/live/2026/dec/19/australia-v-new-zealand-second-test-day-three-cricket-adelaide-oval-live-updates\">Continue reading...</a>"
+        "published": "2026-12-20T05:04:42+00:00",
+        "url": "https://www.theguardian.com/sport/live/2026/dec/19/devin-haney-v-liam-paro-welterweight-title-fight-live-updates",
+        "summary": "<ul><li><p>Haney and Paro meet to unify 147lb title belts</p></li><li><p><a href=\"https://www.theguardian.com/sport/2026/dec/19/devin-haney-liam-paro-preview-unification-vada-testing-dispute\">Vada dispute overshadows buildup in San Francisco</a></p></li><li><p>Reach out to Bryan on <a href=\"https://bsky.app/profile/bryanagraham.bsky.social\">Bluesky</a> or <a href=\"http://bryan.graham/\">by email</a></p></li></ul><p><strong>Lennon has made the introductions.</strong> The final instructions have been given by the referee, the seconds are out and we’ll pick it up with round-by-round coverage from here!</p><p><strong>The fighters are making their entrances.</strong> First it’s Liam Paro, wearing a green and white robe with white tassels and making his way to the ring to the strains of <a href=\"https://www.youtube.com/watch?v=dTjvG4WJD_A\">Khe Sanh</a> by Australian rockers Cold Chisel. A little something for the folks back home.</p> <a href=\"https://www.theguardian.com/sport/live/2026/dec/19/devin-haney-v-liam-paro-welterweight-title-fight-live-updates\">Continue reading...</a>"
       },
       {
-        "title": "December 19th - Open door nineteen of the Sky Sports Advent Calendar",
-        "source": "Sky Sports",
-        "published": "2026-12-19T05:00:00+00:00",
-        "url": "https://www.skysports.com/watch/video/13624826/ssn-advent-calendar-day-19-digi",
-        "summary": "It's December 19th, what's behind the nineteenth door of the Sky Sports Advent Calendar?"
-      },
-      {
-        "title": "Whitecaps reach the mountaintop with 1-0 win over Revolution in MLS Cup",
+        "title": "Australia v New Zealand: second men’s cricket Test, day four – live",
         "source": "The Guardian Sport",
-        "published": "2026-12-19T04:21:53+00:00",
-        "url": "https://www.theguardian.com/football/2026/dec/18/mls-cup-vancovuer-whitecaps-new-england-revolution",
-        "summary": "<ul><li><p>Mathías Laborda scores winner after coming on as sub</p></li><li><p>Future of Whitecaps in Vancouver remains uncertain</p></li><li><p>Revolution lose sixth championship game, tying record</p></li></ul><p>You’d be forgiven if you witnessed the scenes in Vancouver on Friday night – 54,620 fans singing in full voice for a team playing with purpose and passion – and didn’t realize that the Vancouver Whitecaps, as a club, were in any trouble. Yet Vancouver’s triumph, a 1-0 victory over the New England Revolution that earned them their first MLS Cup, was in many ways nothing short of miraculous.</p><p>Vancouver rode a 65th-minute goal from Uruguayan defender Mathías Laborda to victory at BC Place, crushing the hopes of the Revolution and erasing their own heartbreak at having lost <a href=\"https://www.theguardian.com/football/2025/dec/06/inter-miami-vancouver-mls-cup-final-messi-de-paul\">last year’s final</a>. They did so just yards away from banners emblazoned with phrases like “hands off our Whitecaps” and “save our Caps”. The club has been the subject of constant relocation speculation over the last two years as club ownership works with local government to find a solution. The Caps will take part in MLS’ upcoming sprint season but their existence in British Columbia beyond 2027 is not guaranteed.</p> <a href=\"https://www.theguardian.com/football/2026/dec/18/mls-cup-vancovuer-whitecaps-new-england-revolution\">Continue reading...</a>"
+        "published": "2026-12-20T05:00:36+00:00",
+        "url": "https://www.theguardian.com/sport/live/2026/dec/20/australia-v-new-zealand-second-test-day-four-cricket-adelaide-oval-live-updates",
+        "summary": "<ul><li><p>Trans-Tasman series continues at Adelaide Oval</p></li><li><p>Sign up for <a href=\"https://www.theguardian.com/sport/2016/aug/18/sign-up-to-the-spin\">The Spin</a> newsletter | <a href=\"mailto:geoff.lemon.casual@theguardian.com\">Email Jonathan</a></p></li></ul><p><strong>13th over: New Zealand 36-1 (Conway 14, Nicholls 5) </strong>Neser is up again for the appeal! Hits Nicholls in line with off stump, marginally, but ball-tracking says it’s going over. Luckily for the Australians, they don’t waste a review on that.</p><p><strong>12th over: New Zealand 35-1 (Conway 13, Nicholls 5) </strong>Away with a boundary goes Nicholls, using Starc’s pace to deflect a ball off his pads through square.</p> <a href=\"https://www.theguardian.com/sport/live/2026/dec/20/australia-v-new-zealand-second-test-day-four-cricket-adelaide-oval-live-updates\">Continue reading...</a>"
       },
       {
-        "title": "Van Gerwen: Winning fourth world title is 'my destiny'",
+        "title": "December 20th - Open door twenty of the Sky Sports Advent Calendar",
         "source": "Sky Sports",
-        "published": "2026-12-18T23:40:00+00:00",
-        "url": "https://www.skysports.com/darts/news/12040/13625415/michael-van-gerwen-says-winning-fourth-world-darts-championship-is-my-destiny-after-reaching-second-round",
-        "summary": "Michael van Gerwen says it is \"my destiny\" to win a fourth World Darts Championship but is taking \"nothing for granted\"."
+        "published": "2026-12-20T05:00:00+00:00",
+        "url": "https://www.skysports.com/watch/video/13624829/ssn-advent-calendar-day-20-digi",
+        "summary": "It's December 20th, what's behind the twentieth door of the Sky Sports Advent Calendar?"
       },
       {
-        "title": "Russell leads Bath to record away win at Newcastle",
+        "title": "India's Kumar extends Asia record as Aspinall shines",
         "source": "BBC Sport",
-        "published": "2026-12-18T23:07:20+00:00",
-        "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cv36gly600e8o?at_medium=RSS&at_campaign=rss",
-        "summary": "Finn Russell scores two tries and enjoys a 100% success rate with the boot as Bath overwhelm Newcastle Red Bulls."
+        "published": "2026-12-20T00:22:01+00:00",
+        "url": "https://www.bbc.co.uk/sport/darts/articles/cm5y1yvveql2o?at_medium=RSS&at_campaign=rss",
+        "summary": "India's Nitin Kumar upsets Mike De Dekker to extend a record winning return for Asian darts at the World Championship, where Lisa Ashton is defeated by Dave Chisnall to leave Beau Greaves as the final woman in the field."
       },
       {
-        "title": "World Darts Championship schedule and results",
+        "title": "Calvert-Lewin hitting his peak and getting better - Dublin",
         "source": "BBC Sport",
-        "published": "2026-12-18T22:50:34+00:00",
-        "url": "https://www.bbc.co.uk/sport/darts/articles/cwm2jvy1zml5o?at_medium=RSS&at_campaign=rss",
-        "summary": "Full schedule and order of play, plus results, for the 2027 World Darts Championship at Alexandra Palace."
+        "published": "2026-12-20T00:15:33+00:00",
+        "url": "https://www.bbc.co.uk/sport/football/videos/c6vg2gynvjvzo?at_medium=RSS&at_campaign=rss",
+        "summary": "Match of the Day pundit Dion Dublin believes Dominic Calvert-Lewin is reaching the prime of his career, after the English striker scored twice in Leeds United's 3-0 win over Fulham in the Premier League."
+      },
+      {
+        "title": "Littler: I need to get winning feeling back",
+        "source": "Sky Sports",
+        "published": "2026-12-19T23:50:00+00:00",
+        "url": "https://www.skysports.com/darts/news/12040/13624852/luke-littler-admits-i-need-to-get-winning-feeling-back-at-world-darts-championship-ahead-of-second-round-match-against-adam-sevada",
+        "summary": "Luke Littler has admitted he needs to \"get the winning feeling back\" to defend his World Darts Championship title after a difficult three months."
       }
     ],
     "tech_science": [
       {
-        "title": "Cybersecurity leaders are not alright",
-        "source": "TechCrunch",
-        "published": "2026-12-19T02:45:00+00:00",
-        "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright",
-        "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come."
-      },
-      {
-        "title": "What Colossal didn’t say about its dire wolves",
-        "source": "TechCrunch",
-        "published": "2026-12-19T01:10:18+00:00",
-        "url": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves",
-        "summary": "The dire wolf story is coming apart."
-      },
-      {
-        "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
-        "source": "The Verge",
-        "published": "2026-12-18T23:47:42+00:00",
-        "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
-        "summary": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for extensions, but lacked other important desktop features, like the option [&#8230;]"
-      },
-      {
-        "title": "Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case",
-        "source": "WIRED",
-        "published": "2026-12-18T23:41:56+00:00",
-        "url": "https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case",
-        "summary": "The split verdict in the trial of a special forces soldier who made more than $400,000 betting on Nicolás Maduro’s capture is a setback for federal efforts to police insider trading on prediction markets"
-      },
-      {
-        "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
+        "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
         "source": "Ars Technica",
-        "published": "2026-12-18T23:23:02+00:00",
-        "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic",
-        "summary": "During recycling, the carbon dioxide gets captured into a mineral."
+        "published": "2026-12-19T21:46:30+00:00",
+        "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages",
+        "summary": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc"
       },
       {
-        "title": "ChatGPT’s Skydive voice control is now on Windows",
+        "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+        "source": "TechCrunch",
+        "published": "2026-12-19T21:26:42+00:00",
+        "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban",
+        "summary": "NYC passed a separate ban on December 12."
+      },
+      {
+        "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+        "source": "TechCrunch",
+        "published": "2026-12-19T20:43:28+00:00",
+        "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated",
+        "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”"
+      },
+      {
+        "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
         "source": "The Verge",
-        "published": "2026-12-18T23:04:08+00:00",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-        "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at [&#8230;]"
+        "published": "2026-12-19T18:00:00+00:00",
+        "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
+        "summary": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts are getting steep discounts right now, and some have returned to their lowest price to date, including the latest [&#8230;]"
       },
       {
-        "title": "PBS station learned “important lessons” after losing access to 50TB of data",
-        "source": "Ars Technica",
-        "published": "2026-12-18T22:55:08+00:00",
-        "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data",
-        "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it."
+        "title": "The Verge’s 2026 holiday gift guide for kids",
+        "source": "The Verge",
+        "published": "2026-12-19T15:00:00+00:00",
+        "url": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
+        "summary": "Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to consider, finding a holiday gift that will delight the little ones in your life can feel like trying [&#8230;]"
       },
       {
-        "title": "Verizon Is Offering Bundles on Our Favorite Android Phones",
+        "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
         "source": "WIRED",
-        "published": "2026-12-18T22:30:00+00:00",
-        "url": "https://www.wired.com/story/verizon-samsung-google-december-2026-promotion",
-        "summary": "Verizon’s limited-time deals include two of our favorite Android phones, plus a tablet and smartwatch."
+        "published": "2026-12-19T13:00:00+00:00",
+        "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout",
+        "summary": "Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven’t been notified about possible privacy risks."
+      },
+      {
+        "title": "‘Dune: Part Three’ Review: Stunning Spectacle, Shallow Story",
+        "source": "WIRED",
+        "published": "2026-12-19T12:30:00+00:00",
+        "url": "https://www.wired.com/story/dune-part-three-review-plenty-of-vibes-and-not-much-else",
+        "summary": "Denis Villeneuve’s final Dune movie is visually stunning, but both its characters and narrative lack the depth to make it truly epic."
+      },
+      {
+        "title": "Trump aims to cement lax methane rules for oil and gas",
+        "source": "Ars Technica",
+        "published": "2026-12-19T12:15:32+00:00",
+        "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas",
+        "summary": "The administration hopes to end a long battle over emissions from oilfield infrastructure."
       }
     ],
     "spanish_news": [
       {
-        "title": "15 regalos de Navidad por menos de 20 euros que parecen mucho más caros de lo que cuestan",
+        "title": "30 regalos de última hora que llegarán a tiempo para Navidad y parecen elegidos con semanas de antelación",
         "source": "El País",
-        "published": "2026-12-19T05:15:00+00:00",
-        "url": "https://elpais.com/escaparate/regalos/regalos-de-navidad-baratos.html",
-        "summary": "De cosmética y accesorios de marca a caprichos gourmet y detalles para casa: ideas resultonas para sorprender estas fiestas sin gastar demasiado."
+        "published": "2026-12-20T05:15:00+00:00",
+        "url": "https://elpais.com/escaparate/estilo-de-vida/regalos-de-ultima-hora-navidad-2026.html",
+        "summary": "¿Se te ha echado el tiempo encima? Si tienes Amazon Prime, aún estás a tiempo de sorprender con estos detalles (y quedar de diez)"
       },
       {
-        "title": "¿Me puedo retirar si me toca el Gordo de la Lotería de Navidad?",
+        "title": "Las adolescentes vulnerables captadas por Rusia para envenenar a soldados en Ucrania",
+        "source": "BBC Mundo",
+        "published": "2026-12-20T04:54:48+00:00",
+        "url": "https://www.bbc.com/mundo/articles/crjwjjzg9479o?at_medium=RSS&at_campaign=rss",
+        "summary": "Unos 60 soldados ucranianos han sido víctimas de esta táctica y varias de las sospechosas eran menores de edad, según la policía."
+      },
+      {
+        "title": "El año terrible de los cubanos, entre el cerco de Trump y la incertidumbre: “Tengo 80 años y nunca vi nada parecido”",
         "source": "El País",
-        "published": "2026-12-19T05:09:18+00:00",
-        "url": "https://elpais.com/loteria-de-navidad/2026-12-19/me-puedo-retirar-si-me-toca-el-gordo-de-la-loteria-de-navidad.html",
-        "summary": "Los participantes no sueñan con dejar de trabajar, sino con una casa propia. La vivienda se ha encarecido un 80% en la última década, mientras que el mayor premio de la lotería se ha mantenido igual desde 2011"
+        "published": "2026-12-20T04:40:00+00:00",
+        "url": "https://elpais.com/america/2026-12-20/el-ano-terrible-de-los-cubanos-entre-el-cerco-de-trump-y-la-incertidumbre-tengo-80-anos-y-nunca-vi-nada-parecido.html",
+        "summary": "Los alimentos se han encarecido, muchas familias sobreviven con la ayuda de la diáspora, el sector privado prospera y la isla es más dependiente de Estados Unidos"
       },
       {
-        "title": "Qué es la singularidad de la IA, el momento en el que las máquinas serán más inteligentes que los humanos (y cómo sabremos si hemos llegado a ella)",
-        "source": "BBC Mundo",
-        "published": "2026-12-19T05:00:42+00:00",
-        "url": "https://www.bbc.com/mundo/articles/cmd911z8ye2vo?at_medium=RSS&at_campaign=rss",
-        "summary": "La posibilidad de que las máquinas desarrollen por sí solas otras cada vez más inteligentes plantea grandes oportunidades y riesgos para el futuro de la humanidad."
-      },
-      {
-        "title": "Jimbee Cartagena - Palma Futsal",
+        "title": "Sobre la nostalgia",
         "source": "Última Hora",
-        "published": "2026-12-19T03:48:01+00:00",
-        "url": "https://www.ultimahora.es/deportes/palma-futsal/2026/12/19/2773219/jimbee-cartagena-palma-futsal.html",
-        "summary": "El Palma Futsal está ante la oportunidad que tantos años lleva buscando. A los de Antonio Vadillo les separan 40 minutos del primer título nacional de su historia, que se sumaría a los seis internacionales que tienen en sus vitrinas y para ello, antes deberán superar al Jimbee Cartagena para poder ser campeones del Torneo de Apertura a varias jornadas de que termine dicha competición."
+        "published": "2026-12-20T03:48:01+00:00",
+        "url": "https://www.ultimahora.es/opinion/tribuna/2026/12/20/2773651/sobre-nostalgia.html",
+        "summary": "¿Cuántas veces ha recordado usted con gran intensidad episodios agradables de su biografía? ¿Cuántas veces ha evocado un verano concreto, unos olores o un lugar? Probablemente muchas porque la nostalgia es un fenómeno del que nadie se libra, especialmente a partir de cierta edad. ¿Nos ponemos nostálgicos?"
       },
       {
-        "title": "Aina Calvo vincula sus decisiones al ministro",
+        "title": "Mallorca, consternada por la tragedia de Porreres",
         "source": "Última Hora",
-        "published": "2026-12-19T03:48:01+00:00",
-        "url": "https://www.ultimahora.es/opinion/editorial/2026/12/19/2773211/aina-calvo-vincula-decisiones-ministro.html",
-        "summary": "La comparecencia de Aina Calvo como investigada ante la magistrada María Tardón en la Audiencia Nacional por la entrada masiva de migrantes en Ceuta del pasado 30 de julio retrata con crudeza la distancia entre el despacho y la frontera. La secretaria de Estado de Seguridad defendió que el escenario era «gestionable» y «poco probable», negó haber recibido avisos del CNI a través de la Guardia Civil y vinculó sus decisiones al ministro Fernando Grande-Marlaska. Sin embargo, el contraste resulta difícil de eludir. Frente a la calma retrospectiva de Madrid, la instructora sitúa a la dirigente mallorquina en una posición central de la cadena decisoria y recuerda las alertas previas del exdelegado del Gobierno, Miguel Ángel Pérez Triano, sobre la vulnerabilidad creciente del perímetro. Cuando las imágenes del asalto volvieron a proyectarse en sede judicial, quedó claro el trasfondo de todo este asunto: la falta de previsión ante crisis anunciadas con antelación."
+        "published": "2026-12-20T03:48:01+00:00",
+        "url": "https://www.ultimahora.es/opinion/editorial/2026/12/20/2773649/mallorca-consternada-por-tragedia-porreres.html",
+        "summary": "Cada accidente mortal en las carreteras de Mallorca deja mucho más que una cifra en las estadísticas de tráfico. Deja familias rotas, proyectos truncados y un vacío imposible de llenar. La muerte de dos jóvenes en el accidente ocurrido en la medianoche del viernes entre Campos y Porreres, antes de Navidad, vuelve a golpearnos con esa crudeza que nunca debería acostumbrarnos. Dos vidas que apenas comenzaban, dos futuros que ya no podrán escribirse y dos familias condenadas a convivir con una ausencia insoportable. Mallorca conoce demasiado bien esta tragedia, porque se repiten demasiado a menudo. Sus carreteras se han convertido en escenario recurrente de accidentes que, con demasiada frecuencia, terminan de la peor manera. Cada siniestro obliga a preguntarse qué estamos haciendo mal y, sobre todo, qué más podemos hacer para evitar que vuelva a suceder."
       },
       {
-        "title": "Condenan a prisión a 7 bomberos y funcionarios forestales por los incendios que dejaron más de 130 muertos en Chile en 2024",
+        "title": "\"Un enjambre de horrores cotidianos\": esta pulsera con IA escuchó mis conversaciones privadas durante semanas",
         "source": "BBC Mundo",
-        "published": "2026-12-19T00:46:18+00:00",
-        "url": "https://www.bbc.com/mundo/articles/cxp808y98y8vo?at_medium=RSS&at_campaign=rss",
-        "summary": "Las penas determinadas por la justicia chilena son de entre 20 y 38 años de prisión para cada uno de los condenados."
+        "published": "2026-12-20T00:42:12+00:00",
+        "url": "https://www.bbc.com/mundo/articles/cwg7l7k9x73mo?at_medium=RSS&at_campaign=rss",
+        "summary": "Mira a tu alrededor. ¿Alguien lleva puesto un Apple Watch? Podrían estar grabándote. Los dispositivos con inteligencia artificial que siempre están escuchando se están extendiendo, y no estamos preparados para las consecuencias."
       }
     ]
   }
