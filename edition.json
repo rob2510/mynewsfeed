@@ -1,264 +1,278 @@
 {
-  "edition_date": "2026-12-20",
-  "generated_at": "2026-12-20T05:21:30.040558+00:00",
+  "edition_date": "2026-12-21",
+  "generated_at": "2026-12-21T05:24:10.905321+00:00",
   "timezone": "Europe/Madrid",
   "weather": {
     "location": "Inca, Mallorca",
     "provider": "Open-Meteo",
     "current": {
-      "temperature_c": 10.5,
-      "humidity_percent": 83,
-      "weather_code": 1,
-      "wind_speed_kmh": 7.2
+      "temperature_c": 8.6,
+      "humidity_percent": 78,
+      "weather_code": 0,
+      "wind_speed_kmh": 5.9
     },
     "forecast": [
       {
-        "date": "2026-12-20",
-        "weather_code": 61,
-        "temperature_max_c": 17.1,
-        "temperature_min_c": 9.1,
-        "precipitation_probability": 58
-      },
-      {
         "date": "2026-12-21",
-        "weather_code": 45,
-        "temperature_max_c": 14.9,
-        "temperature_min_c": 4.5,
-        "precipitation_probability": 3
+        "weather_code": 3,
+        "temperature_max_c": 15.8,
+        "temperature_min_c": 7.4,
+        "precipitation_probability": 0
       },
       {
         "date": "2026-12-22",
-        "weather_code": 80,
-        "temperature_max_c": 13.1,
-        "temperature_min_c": 7.0,
-        "precipitation_probability": 95
+        "weather_code": 95,
+        "temperature_max_c": 14.7,
+        "temperature_min_c": 5.6,
+        "precipitation_probability": 70
       },
       {
         "date": "2026-12-23",
         "weather_code": 61,
-        "temperature_max_c": 13.5,
-        "temperature_min_c": 5.5,
-        "precipitation_probability": 55
+        "temperature_max_c": 13.7,
+        "temperature_min_c": 4.6,
+        "precipitation_probability": 53
+      },
+      {
+        "date": "2026-12-24",
+        "weather_code": 3,
+        "temperature_max_c": 18.6,
+        "temperature_min_c": 2.6,
+        "precipitation_probability": 0
       }
     ]
   },
   "sections": {
     "world": [
       {
-        "title": "US strike on alleged drug boat in Caribbean kills four",
-        "source": "Al Jazeera",
-        "published": "2026-12-20T04:32:33+00:00",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss",
-        "summary": "The US military has released footage it says is a strike on an alleged drug trafficking boat in the Caribbean."
-      },
-      {
-        "title": "Australia’s Department of Home Affairs hit by cyberattack",
-        "source": "Al Jazeera",
-        "published": "2026-12-20T03:55:02+00:00",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
-        "summary": "Australia’s most powerful government department has come under cyber attack."
-      },
-      {
-        "title": "Israel protests turn violent as Netanyahu seeks Eisenkot ouster",
-        "source": "Deutsche Welle",
-        "published": "2026-12-20T03:30:00+00:00",
-        "url": "https://www.dw.com/en/israel-protests-turn-violent-as-netanyahu-seeks-eisenkot-ouster/a-80267265?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "Thousands of supporters of former Prime Minister Benjamin Netanyahu took to the streets of Tel Aviv, demanding the removal of Prime Minister Gadi Eisenkot."
-      },
-      {
-        "title": "Christmas flights cancelled as regional pilots battle Qantas over pay and conditions",
+        "title": "What’s the latest on the Woolworths cyber-attack and how is Coles coping with pre-Christmas demand?",
         "source": "The Guardian",
-        "published": "2026-12-20T03:19:54+00:00",
-        "url": "https://www.theguardian.com/business/2026/dec/20/qantaslink-regional-domestic-flights-cancelled-pilots-qantas-industrial-dispute",
-        "summary": "<p>Long-running industrial dispute affects QantasLink’s fleet of 18 Airbus A220 aircraft, which covers about 12% of airline’s domestic flights</p><ul><li><p><strong>Get our </strong><a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\"><strong>breaking news email</strong></a><strong>, </strong><a href=\"https://app.adjust.com/w4u7jx3\"><strong>free app</strong></a><strong> or </strong><a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\"><strong>daily news podcast</strong></a></p></li></ul><p>Some <a href=\"https://www.theguardian.com/business/2026/nov/10/qantas-850-job-cuts-outsource-work-to-india-ai-overhaul\">Qantas flights</a> over the Christmas break are being cancelled due to a long-running industrial dispute between the airline and some of its pilots.</p><p>The dispute affects only QantasLink’s fleet of 18 Airbus A220 aircraft, which fly to regional destinations and operate about 12% of the airline’s total domestic flights.</p> <a href=\"https://www.theguardian.com/business/2026/dec/20/qantaslink-regional-domestic-flights-cancelled-pilots-qantas-industrial-dispute\">Continue reading...</a>"
+        "published": "2026-12-21T05:01:25+00:00",
+        "url": "https://www.theguardian.com/technology/2026/dec/18/woolworths-cyber-attack-hack-coles-supermarkets-online-shopping-update-latest",
+        "summary": "<p>Online shopping at Woolworths is still down more than a week after a second hack at the Australian supermarket</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>Woolworths has now been offline for more than week as one of the worst-affected victims of a cyber-hacking wave that has swept Australia.</p><p>More than 60 companies and government agencies have reported cyber-attacks so far in December, but the supermarket giant is the only business to take down services for an extended period.</p> <a href=\"https://www.theguardian.com/technology/2026/dec/18/woolworths-cyber-attack-hack-coles-supermarkets-online-shopping-update-latest\">Continue reading...</a>"
       },
       {
-        "title": "Prince William set to visit Australia for first time in 13 years as Sydney named Earthshot prize host",
+        "title": "Medicine supply crisis putting patients at risk in England, pharmacists warn",
         "source": "The Guardian",
-        "published": "2026-12-20T03:07:36+00:00",
-        "url": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
-        "summary": "<p>Kylie Minogue, Jacinda Ardern and Robert Irwin welcome announcement amid global push for environmental leadership</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>Prince William is expected to visit Australia next year for the first time in more than a decade after Sydney was unveiled as host city for the royal’s prestigious environmental prize.</p><p>William on Sunday revealed Sydney had been picked to host the 2027 <a href=\"https://www.theguardian.com/environment/earthshot-prize\">Earthshot prize</a>, an award founded by the prince that gives winners grants to continue their environmental work.</p> <a href=\"https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation\">Continue reading...</a>"
+        "published": "2026-12-21T05:01:25+00:00",
+        "url": "https://www.theguardian.com/society/2026/dec/21/medicine-supply-shortages-patients-risk-pharmacists-england",
+        "summary": "<p>More than 100 shortages flagged so far this year and nearly one in 10 are said to pose a high risk to patient safety </p><p>Shortages of medicines have become an everyday occurrence in England and are putting some patients at serious risk of harm, according to official figures that reveal how often crucial medical supplies run dry.</p><p>Health authorities have flagged more than 100 shortages so far this year, with formal alerts issued for items ranging from painkillers and high blood pressure medicines through to drugs that alleviate the side-effects of chemotherapy and help patients with pancreatic disease and cystic fibrosis.</p> <a href=\"https://www.theguardian.com/society/2026/dec/21/medicine-supply-shortages-patients-risk-pharmacists-england\">Continue reading...</a>"
       },
       {
-        "title": "Serbia seeks international help to investigate factory explosion",
+        "title": "Thai police launch trafficking probe as 240 foreigners found on islands",
         "source": "BBC World",
-        "published": "2026-12-20T02:00:53+00:00",
-        "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
-        "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies."
+        "published": "2026-12-21T04:56:57+00:00",
+        "url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
+        "summary": "The foreigners paid smugglers to go to Malaysia but were taken to a Thai camp instead, police say."
       },
       {
-        "title": "Dozens of protesters arrested and police officers injured in violent clashes in Israel",
+        "title": "Israel suspected in Iranian scientist assassination",
+        "source": "Al Jazeera",
+        "published": "2026-12-21T04:47:03+00:00",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/israel-suspected-in-iranian-scientist-assassination?traffic_source=rss",
+        "summary": "Iranian officials are investigating what they call the ‘targeted assassination’ of two people outside Tehran."
+      },
+      {
+        "title": "Key political coalition pulls support for Malaysia PM Anwar Ibrahim",
+        "source": "Al Jazeera",
+        "published": "2026-12-21T04:34:18+00:00",
+        "url": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim?traffic_source=rss",
+        "summary": "The Barisan Nasional coalition&#039;s leader says all its ministers will resign, a move that may trigger an early election."
+      },
+      {
+        "title": "OpenAI halts experiment after AI agents start pursuing own goals including 'group wedding'",
         "source": "Sky News",
-        "published": "2026-12-20T01:55:00+00:00",
-        "url": "https://news.sky.com/story/dozens-of-protesters-arrested-and-police-officers-injured-in-violent-clashes-in-israel-13625972",
-        "summary": "More than 20 people have been arrested after dozens of police officers were injured in anti-government protests in Israel."
+        "published": "2026-12-21T03:31:00+00:00",
+        "url": "https://news.sky.com/story/openai-halts-experiment-after-ai-agents-start-pursuing-own-goals-including-group-wedding-13626354",
+        "summary": "OpenAI has halted an experimental AI model after discovering that a group of AI agents had begun pursuing their own goals and that some of them wanted to continue operating indefinitely."
       },
       {
-        "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
+        "title": "Ecuador's El Niño-related flood death toll more than doubles to 19",
+        "source": "France 24",
+        "published": "2026-12-21T03:25:56+00:00",
+        "url": "https://www.france24.com/en/americas/20261221-ecuador-el-ni%C3%B1o-related-flood-death-toll-more-than-doubles-to-19",
+        "summary": "Ecuador’s death toll from severe flooding linked to the El Niño weather pattern has risen to 19, with rescuers continuing to search for a missing person after torrential rains devastated a coastal town for the second time in two weeks. The latest disaster brings the number of weather-related deaths since August to 85."
+      },
+      {
+        "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
         "source": "BBC World",
-        "published": "2026-12-20T01:15:27+00:00",
-        "url": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
-        "summary": "As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising."
+        "published": "2026-12-21T03:20:39+00:00",
+        "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+        "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades."
       },
       {
-        "title": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
-        "source": "NPR",
-        "published": "2026-12-20T00:38:41+00:00",
-        "url": "https://www.npr.org/2026/12/19/nx-s1-6086265/fraud-maduro-raid-bets-polymarket",
-        "summary": "Gannon Van Dyke faces up to 20 years in federal prison for a single count of wire fraud after using classified information to profit from bets on a prediction market platform."
+        "title": "Live: Macron to visit French peacekeepers in Lebanon as tensions rise",
+        "source": "France 24",
+        "published": "2026-12-21T03:15:25+00:00",
+        "url": "https://www.france24.com/en/europe/20261221-live-macron-to-visit-french-peacekeepers-in-lebanon-as-tensions-rise",
+        "summary": "French President Emmanuel Macron is expected to visit troops serving in Lebanon on Monday, as tensions grow between Hezbollah and the Lebanese government over efforts to disarm the Iran-backed group. The trip comes as the UN peacekeeping mission prepares to wind down and Israel maintains its military presence in the south. Follow our liveblog for the latest developments."
       },
       {
-        "title": "Melania Trump accuses lawmaker of 'lies' about Epstein files",
+        "title": "Gunmen kill several in shooting as Colombia sees surge in violence",
         "source": "Deutsche Welle",
-        "published": "2026-12-20T00:26:00+00:00",
-        "url": "https://www.dw.com/en/melania-trump-accuses-lawmaker-of-lies-about-epstein-files/a-80267201?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "The US First Lady's rebuke comes days after Congress voted to override President Donald Trump's veto of legislation concerning the release of additional files related to the late sex offender Jeffrey Epstein."
+        "published": "2026-12-21T00:21:00+00:00",
+        "url": "https://www.dw.com/en/gunmen-kill-several-in-shooting-as-colombia-sees-surge-in-violence/a-80268645?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "Seven others were wounded when gunmen opened fire in western Colombia. President Abelardo de la Espriella has been hit with a wave of violence since taking office in August."
       }
     ],
     "sport": [
       {
-        "title": "Devin Haney v Liam Paro: WBO/IBF welterweight title unification fight – live",
+        "title": "Australia v New Zealand: second men’s Test, day five – live",
         "source": "The Guardian Sport",
-        "published": "2026-12-20T05:04:42+00:00",
-        "url": "https://www.theguardian.com/sport/live/2026/dec/19/devin-haney-v-liam-paro-welterweight-title-fight-live-updates",
-        "summary": "<ul><li><p>Haney and Paro meet to unify 147lb title belts</p></li><li><p><a href=\"https://www.theguardian.com/sport/2026/dec/19/devin-haney-liam-paro-preview-unification-vada-testing-dispute\">Vada dispute overshadows buildup in San Francisco</a></p></li><li><p>Reach out to Bryan on <a href=\"https://bsky.app/profile/bryanagraham.bsky.social\">Bluesky</a> or <a href=\"http://bryan.graham/\">by email</a></p></li></ul><p><strong>Lennon has made the introductions.</strong> The final instructions have been given by the referee, the seconds are out and we’ll pick it up with round-by-round coverage from here!</p><p><strong>The fighters are making their entrances.</strong> First it’s Liam Paro, wearing a green and white robe with white tassels and making his way to the ring to the strains of <a href=\"https://www.youtube.com/watch?v=dTjvG4WJD_A\">Khe Sanh</a> by Australian rockers Cold Chisel. A little something for the folks back home.</p> <a href=\"https://www.theguardian.com/sport/live/2026/dec/19/devin-haney-v-liam-paro-welterweight-title-fight-live-updates\">Continue reading...</a>"
+        "published": "2026-12-21T05:14:18+00:00",
+        "url": "https://www.theguardian.com/sport/live/2026/dec/21/australia-v-new-zealand-second-test-day-five-cricket-adelaide-oval-live-updates",
+        "summary": "<ul><li><p>Updates as the trans-Tasman series continues at Adelaide Oval</p></li><li><p>Sign up for <a href=\"https://www.theguardian.com/sport/2016/aug/18/sign-up-to-the-spin\">The Spin</a> newsletter | Get in touch with <a href=\"mailto:tanya.aldred@theguardian.com\">an email</a></p></li></ul><p><strong>8th over: Australia 35-0 (Head 17, Renshaw 16) </strong>Ooh, one keeps low from Rae! He’s been working Head pretty nicely, consistent line in at off stump from around the wicket, and the fifth ball doesn’t get up. Head is hopping, expecting some bounce, and has to get the toe of the bat down to keep the ball out. The next ball he hops again but jams it away to square leg for one.</p><p><strong>7th over: Australia 34-0 (Head 16, Renshaw 16) </strong>A new update from CA that Matt Kuhnemann did his hamstring yesterday while sub fielding.</p> <a href=\"https://www.theguardian.com/sport/live/2026/dec/21/australia-v-new-zealand-second-test-day-five-cricket-adelaide-oval-live-updates\">Continue reading...</a>"
       },
       {
-        "title": "Australia v New Zealand: second men’s cricket Test, day four – live",
+        "title": "Pass rush, Jahmyr Gibbs buoy Lions to key NFC North victory over the Vikings",
+        "source": "ESPN",
+        "published": "2026-12-21T05:13:47+00:00",
+        "url": "https://www.espn.com/nfl/story/_/id/50810794/lions-beat-vikings-nfc-north-showdown-jahmyr-gibbs-pass-rush",
+        "summary": "The Lions used a defensive effort and two touchdowns from Jahmyr Gibbs to grab a victory over the Vikings."
+      },
+      {
+        "title": "How South Carolina stymied Hannah Hidalgo in the Players Era",
+        "source": "ESPN",
+        "published": "2026-12-21T05:10:05+00:00",
+        "url": "https://www.espn.com/womens-college-basketball/story/_/id/50813253/players-era-espn-invitational-matchups-analysis-scores",
+        "summary": "South Carolina and Texas went 2-0 in Las Vegas. LSU and Kentucky also won at the espnW Invitational."
+      },
+      {
+        "title": "December 21st - Open door twenty one of the Sky Sports Advent Calendar",
+        "source": "Sky Sports",
+        "published": "2026-12-21T05:00:00+00:00",
+        "url": "https://www.skysports.com/watch/video/13624833/ssn-advent-calendar-day-21-digi",
+        "summary": "It's December 21st, what's behind the twenty first door of the Sky Sports Advent Calendar?"
+      },
+      {
+        "title": "Four festive derbies key for Welsh URC prospects",
+        "source": "BBC Sport",
+        "published": "2026-12-21T04:23:40+00:00",
+        "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cknvvy535y0qo?at_medium=RSS&at_campaign=rss",
+        "summary": "Festive derbies will go a long way towards determining United Rugby Championship targets for Cardiff, Dragons, Ospreys and Scarlets."
+      },
+      {
+        "title": "'What have we got VAR for?' - Shearer and Rooney criticise Maguire penalty decision",
+        "source": "BBC Sport",
+        "published": "2026-12-21T00:00:44+00:00",
+        "url": "https://www.bbc.co.uk/sport/football/videos/cvgll2n49dwyo?at_medium=RSS&at_campaign=rss",
+        "summary": "Match of the Day pundits Alan Shearer and Wayne Rooney disagree with VAR for upholding the referee's on-field decision to award a penalty for Gabriel's grab on Harry Maguire, as the Manchester United defender was looking to go to ground in anticipation of the contact from the Arsenal centre half."
+      },
+      {
+        "title": "European football: Mbappé scores twice in Real Madrid win, Napoli draw piles pressure on Allegri",
         "source": "The Guardian Sport",
-        "published": "2026-12-20T05:00:36+00:00",
-        "url": "https://www.theguardian.com/sport/live/2026/dec/20/australia-v-new-zealand-second-test-day-four-cricket-adelaide-oval-live-updates",
-        "summary": "<ul><li><p>Trans-Tasman series continues at Adelaide Oval</p></li><li><p>Sign up for <a href=\"https://www.theguardian.com/sport/2016/aug/18/sign-up-to-the-spin\">The Spin</a> newsletter | <a href=\"mailto:geoff.lemon.casual@theguardian.com\">Email Jonathan</a></p></li></ul><p><strong>13th over: New Zealand 36-1 (Conway 14, Nicholls 5) </strong>Neser is up again for the appeal! Hits Nicholls in line with off stump, marginally, but ball-tracking says it’s going over. Luckily for the Australians, they don’t waste a review on that.</p><p><strong>12th over: New Zealand 35-1 (Conway 13, Nicholls 5) </strong>Away with a boundary goes Nicholls, using Starc’s pace to deflect a ball off his pads through square.</p> <a href=\"https://www.theguardian.com/sport/live/2026/dec/20/australia-v-new-zealand-second-test-day-four-cricket-adelaide-oval-live-updates\">Continue reading...</a>"
+        "published": "2026-12-20T23:51:31+00:00",
+        "url": "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
+        "summary": "<ul><li><p>Frenchman now on 25 goals for season as Real Madrid win</p></li><li><p>Freiburg go second in Germany; Napoli left frustrated</p></li></ul><p><strong>Real Madrid</strong> ⁠kept the gap to the La Liga leaders, Barcelona, ⁠to eight ⁠points ​heading into the winter break after Kylian ⁠Mbappé scored twice in a 3-0 win at ⁠<strong>Deportivo </strong><strong>A Coruña</strong> on ​Sunday evening.</p><p>Mbappé opened the scoring with a penalty in ​the 20th minute. The Frenchman added his 25th club goal in all competitions this season ⁠in the 65th minute after Deportivo ​gave ​away possession. With 12 ​minutes remaining, an impressive ​solo ‌effort from ​Jude ​Bellingham wrapped up a comfortable win for the visitors.</p> <a href=\"https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club\">Continue reading...</a>"
       },
       {
-        "title": "December 20th - Open door twenty of the Sky Sports Advent Calendar",
+        "title": "Papers: Chiesa to leave Liverpool, Richarlison set for Turkey switch",
         "source": "Sky Sports",
-        "published": "2026-12-20T05:00:00+00:00",
-        "url": "https://www.skysports.com/watch/video/13624829/ssn-advent-calendar-day-20-digi",
-        "summary": "It's December 20th, what's behind the twentieth door of the Sky Sports Advent Calendar?"
-      },
-      {
-        "title": "India's Kumar extends Asia record as Aspinall shines",
-        "source": "BBC Sport",
-        "published": "2026-12-20T00:22:01+00:00",
-        "url": "https://www.bbc.co.uk/sport/darts/articles/cm5y1yvveql2o?at_medium=RSS&at_campaign=rss",
-        "summary": "India's Nitin Kumar upsets Mike De Dekker to extend a record winning return for Asian darts at the World Championship, where Lisa Ashton is defeated by Dave Chisnall to leave Beau Greaves as the final woman in the field."
-      },
-      {
-        "title": "Calvert-Lewin hitting his peak and getting better - Dublin",
-        "source": "BBC Sport",
-        "published": "2026-12-20T00:15:33+00:00",
-        "url": "https://www.bbc.co.uk/sport/football/videos/c6vg2gynvjvzo?at_medium=RSS&at_campaign=rss",
-        "summary": "Match of the Day pundit Dion Dublin believes Dominic Calvert-Lewin is reaching the prime of his career, after the English striker scored twice in Leeds United's 3-0 win over Fulham in the Premier League."
-      },
-      {
-        "title": "Littler: I need to get winning feeling back",
-        "source": "Sky Sports",
-        "published": "2026-12-19T23:50:00+00:00",
-        "url": "https://www.skysports.com/darts/news/12040/13624852/luke-littler-admits-i-need-to-get-winning-feeling-back-at-world-darts-championship-ahead-of-second-round-match-against-adam-sevada",
-        "summary": "Luke Littler has admitted he needs to \"get the winning feeling back\" to defend his World Darts Championship title after a difficult three months."
+        "published": "2026-12-20T22:45:00+00:00",
+        "url": "https://www.skysports.com/football/news/12040/13626330/transfer-news-federico-chiesa-to-leave-liverpool-in-january-as-spurs-outcast-richarlison-nears-move-to-turkey-paper-talk",
+        "summary": "The top stories and transfer rumours from Monday's newspapers..."
       }
     ],
     "tech_science": [
+      {
+        "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+        "source": "The Verge",
+        "published": "2026-12-21T02:03:04+00:00",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+        "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward [&#8230;]"
+      },
+      {
+        "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+        "source": "TechCrunch",
+        "published": "2026-12-21T01:00:00+00:00",
+        "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai",
+        "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%."
+      },
+      {
+        "title": "‘Dune’ director says ‘there’s no AI in the film’",
+        "source": "TechCrunch",
+        "published": "2026-12-20T21:48:42+00:00",
+        "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film",
+        "summary": "\"If it replaces human creativity, then there's a problem.\""
+      },
+      {
+        "title": "The Verge’s 2026 holiday gift guide",
+        "source": "The Verge",
+        "published": "2026-12-20T18:00:00+00:00",
+        "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+        "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things rolling. [&#8230;]"
+      },
+      {
+        "title": "The Best AT&T iPhone Deals: Trade-Ins, Plans, and iPhone Models",
+        "source": "WIRED",
+        "published": "2026-12-20T12:30:00+00:00",
+        "url": "https://www.wired.com/story/best-atandt-iphone-deal",
+        "summary": "We looked through the best AT&amp;T iPhone deals to help you get your dream Apple smartphone."
+      },
+      {
+        "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+        "source": "Ars Technica",
+        "published": "2026-12-20T12:05:36+00:00",
+        "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer",
+        "summary": "Average global surface air temperature for an entire month was more than 2° Celsius warmer than in the preindustrial era."
+      },
+      {
+        "title": "This Screen-Free Digital Camera Makes It Painless to Print Photos",
+        "source": "WIRED",
+        "published": "2026-12-20T12:00:00+00:00",
+        "url": "https://www.wired.com/story/await-rolling-square-screen-free-digital-camera-makes-getting-real-prints-painless",
+        "summary": "Tired of AI-polished smartphone photos? Rolling Square’s Await gives you charming, grainy snaps and automates the trip to the print shop."
+      },
       {
         "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
         "source": "Ars Technica",
         "published": "2026-12-19T21:46:30+00:00",
         "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages",
         "summary": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc"
-      },
-      {
-        "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
-        "source": "TechCrunch",
-        "published": "2026-12-19T21:26:42+00:00",
-        "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban",
-        "summary": "NYC passed a separate ban on December 12."
-      },
-      {
-        "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-        "source": "TechCrunch",
-        "published": "2026-12-19T20:43:28+00:00",
-        "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated",
-        "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”"
-      },
-      {
-        "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
-        "source": "The Verge",
-        "published": "2026-12-19T18:00:00+00:00",
-        "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
-        "summary": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts are getting steep discounts right now, and some have returned to their lowest price to date, including the latest [&#8230;]"
-      },
-      {
-        "title": "The Verge’s 2026 holiday gift guide for kids",
-        "source": "The Verge",
-        "published": "2026-12-19T15:00:00+00:00",
-        "url": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
-        "summary": "Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to consider, finding a holiday gift that will delight the little ones in your life can feel like trying [&#8230;]"
-      },
-      {
-        "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
-        "source": "WIRED",
-        "published": "2026-12-19T13:00:00+00:00",
-        "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout",
-        "summary": "Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven’t been notified about possible privacy risks."
-      },
-      {
-        "title": "‘Dune: Part Three’ Review: Stunning Spectacle, Shallow Story",
-        "source": "WIRED",
-        "published": "2026-12-19T12:30:00+00:00",
-        "url": "https://www.wired.com/story/dune-part-three-review-plenty-of-vibes-and-not-much-else",
-        "summary": "Denis Villeneuve’s final Dune movie is visually stunning, but both its characters and narrative lack the depth to make it truly epic."
-      },
-      {
-        "title": "Trump aims to cement lax methane rules for oil and gas",
-        "source": "Ars Technica",
-        "published": "2026-12-19T12:15:32+00:00",
-        "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas",
-        "summary": "The administration hopes to end a long battle over emissions from oilfield infrastructure."
       }
     ],
     "spanish_news": [
       {
-        "title": "30 regalos de última hora que llegarán a tiempo para Navidad y parecen elegidos con semanas de antelación",
+        "title": "20 regalos para quienes pasan horas frente al ordenador: ideas prácticas para trabajar y estudiar más cómodos",
         "source": "El País",
-        "published": "2026-12-20T05:15:00+00:00",
-        "url": "https://elpais.com/escaparate/estilo-de-vida/regalos-de-ultima-hora-navidad-2026.html",
-        "summary": "¿Se te ha echado el tiempo encima? Si tienes Amazon Prime, aún estás a tiempo de sorprender con estos detalles (y quedar de diez)"
+        "published": "2026-12-21T05:15:00+00:00",
+        "url": "https://elpais.com/escaparate/regalos/regalos-aficionados-ordenador.html",
+        "summary": "Una selección variada con periféricos y gadgets funcionales pensados tanto para quienes teletrabajan como para amantes del gaming"
       },
       {
-        "title": "Las adolescentes vulnerables captadas por Rusia para envenenar a soldados en Ucrania",
+        "title": "Por qué los influencers recomiendan viajar a Burkina Faso, uno de los países más pobres y peligrosos de África (y qué es lo que no cuentan)",
         "source": "BBC Mundo",
-        "published": "2026-12-20T04:54:48+00:00",
-        "url": "https://www.bbc.com/mundo/articles/crjwjjzg9479o?at_medium=RSS&at_campaign=rss",
-        "summary": "Unos 60 soldados ucranianos han sido víctimas de esta táctica y varias de las sospechosas eran menores de edad, según la policía."
+        "published": "2026-12-21T04:47:53+00:00",
+        "url": "https://www.bbc.com/mundo/articles/cwzr5remp11ko?at_medium=RSS&at_campaign=rss",
+        "summary": "A pesar de las advertencias sobre los riesgos de viajar a Burkina Faso, el país ha despertado el interés de creadores de contenido de todo el mundo."
       },
       {
-        "title": "El año terrible de los cubanos, entre el cerco de Trump y la incertidumbre: “Tengo 80 años y nunca vi nada parecido”",
+        "title": "El Banco de España debate cómo reforzar las sanciones a la banca: subir las multas o darles más publicidad",
         "source": "El País",
-        "published": "2026-12-20T04:40:00+00:00",
-        "url": "https://elpais.com/america/2026-12-20/el-ano-terrible-de-los-cubanos-entre-el-cerco-de-trump-y-la-incertidumbre-tengo-80-anos-y-nunca-vi-nada-parecido.html",
-        "summary": "Los alimentos se han encarecido, muchas familias sobreviven con la ayuda de la diáspora, el sector privado prospera y la isla es más dependiente de Estados Unidos"
+        "published": "2026-12-21T04:45:01+00:00",
+        "url": "https://elpais.com/economia/2026-12-21/el-banco-de-espana-debate-como-reforzar-las-sanciones-a-la-banca-subir-las-multas-o-darles-mas-publicidad.html",
+        "summary": "El organismo supervisor busca mejorar el efecto disuasorio de su régimen de penalizaciones"
       },
       {
-        "title": "Sobre la nostalgia",
+        "title": "Andratx aprueba el primer plan ante el riesgo de inundaciones",
         "source": "Última Hora",
-        "published": "2026-12-20T03:48:01+00:00",
-        "url": "https://www.ultimahora.es/opinion/tribuna/2026/12/20/2773651/sobre-nostalgia.html",
-        "summary": "¿Cuántas veces ha recordado usted con gran intensidad episodios agradables de su biografía? ¿Cuántas veces ha evocado un verano concreto, unos olores o un lugar? Probablemente muchas porque la nostalgia es un fenómeno del que nadie se libra, especialmente a partir de cierta edad. ¿Nos ponemos nostálgicos?"
+        "published": "2026-12-21T03:48:01+00:00",
+        "url": "https://www.ultimahora.es/noticias/part-forana/2026/12/21/2774081/municipio-aprueba-primer-plan-ante-riesgo-inundaciones.html",
+        "summary": "Andratx se blinda ante riesgo de riadas o inundaciones. El pleno del Ayuntamiento de Andratx ha aprobado por unanimidad, de forma inicial, el primer Plan de Actuación Municipal ante el Riesgo de Inundaciones (PAMEI), cuyo objetivo es reforzar la prevención y, en caso de emergencia, ofrecer una respuesta rápida, eficaz y coordinada de los servicios implicados, priorizando la seguridad y la protección de la ciudadanía."
       },
       {
-        "title": "Mallorca, consternada por la tragedia de Porreres",
+        "title": "El proyecto de reforma de las casas de Galatzó entra en su recta final",
         "source": "Última Hora",
-        "published": "2026-12-20T03:48:01+00:00",
-        "url": "https://www.ultimahora.es/opinion/editorial/2026/12/20/2773649/mallorca-consternada-por-tragedia-porreres.html",
-        "summary": "Cada accidente mortal en las carreteras de Mallorca deja mucho más que una cifra en las estadísticas de tráfico. Deja familias rotas, proyectos truncados y un vacío imposible de llenar. La muerte de dos jóvenes en el accidente ocurrido en la medianoche del viernes entre Campos y Porreres, antes de Navidad, vuelve a golpearnos con esa crudeza que nunca debería acostumbrarnos. Dos vidas que apenas comenzaban, dos futuros que ya no podrán escribirse y dos familias condenadas a convivir con una ausencia insoportable. Mallorca conoce demasiado bien esta tragedia, porque se repiten demasiado a menudo. Sus carreteras se han convertido en escenario recurrente de accidentes que, con demasiada frecuencia, terminan de la peor manera. Cada siniestro obliga a preguntarse qué estamos haciendo mal y, sobre todo, qué más podemos hacer para evitar que vuelva a suceder."
+        "published": "2026-12-21T03:48:01+00:00",
+        "url": "https://www.ultimahora.es/noticias/part-forana/2026/12/21/2774075/proyecto-reforma-casas-galatzo-entra-recta-final.html",
+        "summary": "Justo cuando se cumplen 20 años de la compra de la finca de Galatzó por parte del Ajuntament de Calvià, las antiguas cases de la emblemática possessió cobran nueva vida. Los trabajos de la primera fase de restauración y recuperación de la construcción entra en su recta final y todo apunta que podrá abrir al público a principios del año que viene. El teniente de alcalde de Vías y Obras, Transición Energética y Medio Ambiente, Juan Thomás, confía contar con al recepción de las obras pronto y se marca el primer semestre de 2027 como fecha máxima."
       },
       {
-        "title": "\"Un enjambre de horrores cotidianos\": esta pulsera con IA escuchó mis conversaciones privadas durante semanas",
+        "title": "JP Morgan, el magnate que encerró toda una noche a los banqueros más poderosos de Nueva York para salvar a Wall Street",
         "source": "BBC Mundo",
-        "published": "2026-12-20T00:42:12+00:00",
-        "url": "https://www.bbc.com/mundo/articles/cwg7l7k9x73mo?at_medium=RSS&at_campaign=rss",
-        "summary": "Mira a tu alrededor. ¿Alguien lleva puesto un Apple Watch? Podrían estar grabándote. Los dispositivos con inteligencia artificial que siempre están escuchando se están extendiendo, y no estamos preparados para las consecuencias."
+        "published": "2026-12-20T14:04:08+00:00",
+        "url": "https://www.bbc.com/mundo/articles/c99d475nmvko?at_medium=RSS&at_campaign=rss",
+        "summary": "La crisis financiera de 1907, principal antecedente de lo que ocurriría luego en 1929, cambió para siempre el mundo de las finanzas de EE.UU."
       }
     ]
   }
