@@ -1,43 +1,43 @@
 {
-  "edition_date": "2026-12-21",
-  "generated_at": "2026-12-21T05:24:10.905321+00:00",
+  "edition_date": "2026-12-22",
+  "generated_at": "2026-12-22T05:22:27.936977+00:00",
   "timezone": "Europe/Madrid",
   "weather": {
     "location": "Inca, Mallorca",
     "provider": "Open-Meteo",
     "current": {
-      "temperature_c": 8.6,
-      "humidity_percent": 78,
-      "weather_code": 0,
-      "wind_speed_kmh": 5.9
+      "temperature_c": 11.2,
+      "humidity_percent": 79,
+      "weather_code": 3,
+      "wind_speed_kmh": 11.0
     },
     "forecast": [
       {
-        "date": "2026-12-21",
-        "weather_code": 3,
-        "temperature_max_c": 15.8,
-        "temperature_min_c": 7.4,
-        "precipitation_probability": 0
-      },
-      {
         "date": "2026-12-22",
-        "weather_code": 95,
-        "temperature_max_c": 14.7,
-        "temperature_min_c": 5.6,
-        "precipitation_probability": 70
+        "weather_code": 80,
+        "temperature_max_c": 13.7,
+        "temperature_min_c": 8.1,
+        "precipitation_probability": 95
       },
       {
         "date": "2026-12-23",
         "weather_code": 61,
-        "temperature_max_c": 13.7,
-        "temperature_min_c": 4.6,
-        "precipitation_probability": 53
+        "temperature_max_c": 14.0,
+        "temperature_min_c": 3.0,
+        "precipitation_probability": 40
       },
       {
         "date": "2026-12-24",
-        "weather_code": 3,
-        "temperature_max_c": 18.6,
-        "temperature_min_c": 2.6,
+        "weather_code": 1,
+        "temperature_max_c": 18.4,
+        "temperature_min_c": 2.8,
+        "precipitation_probability": 0
+      },
+      {
+        "date": "2026-12-25",
+        "weather_code": 2,
+        "temperature_max_c": 22.3,
+        "temperature_min_c": 3.6,
         "precipitation_probability": 0
       }
     ]
@@ -45,234 +45,220 @@
   "sections": {
     "world": [
       {
-        "title": "What’s the latest on the Woolworths cyber-attack and how is Coles coping with pre-Christmas demand?",
+        "title": "Ethiopian refugees fleeing fighting told to leave school shelters in Kenya",
         "source": "The Guardian",
-        "published": "2026-12-21T05:01:25+00:00",
-        "url": "https://www.theguardian.com/technology/2026/dec/18/woolworths-cyber-attack-hack-coles-supermarkets-online-shopping-update-latest",
-        "summary": "<p>Online shopping at Woolworths is still down more than a week after a second hack at the Australian supermarket</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>Woolworths has now been offline for more than week as one of the worst-affected victims of a cyber-hacking wave that has swept Australia.</p><p>More than 60 companies and government agencies have reported cyber-attacks so far in December, but the supermarket giant is the only business to take down services for an extended period.</p> <a href=\"https://www.theguardian.com/technology/2026/dec/18/woolworths-cyber-attack-hack-coles-supermarkets-online-shopping-update-latest\">Continue reading...</a>"
+        "published": "2026-12-22T05:00:56+00:00",
+        "url": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting",
+        "summary": "<p>Thousands who fled across border told to return home or move to other camps as many fear resurgence of violence</p><p>Thousands of Ethiopian refugees who have fled fighting in their country have been told to leave the schools in which they are sheltering in northern Kenya and return home as the Kenyan government intends to prepare the facilities for when classes resume in January.</p><p>At a press briefing in Moyale town in Kenya last week, Stanley Kamande, the county commissioner for Marsabit, said the government had given the refugees 10 days to return home “so that we can do renovation and learners can resume study by 4 January”.</p> <a href=\"https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting\">Continue reading...</a>"
       },
       {
-        "title": "Medicine supply crisis putting patients at risk in England, pharmacists warn",
+        "title": "Trump to meet Israel’s Eisenkot in Florida: What to expect",
+        "source": "Al Jazeera",
+        "published": "2026-12-22T05:00:41+00:00",
+        "url": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect?traffic_source=rss",
+        "summary": "Israel&#039;s new prime minister faces the challenge of repairing a relationship strained by US political divisions."
+      },
+      {
+        "title": "One Nation tells members of $16m war chest ahead of next federal election",
         "source": "The Guardian",
-        "published": "2026-12-21T05:01:25+00:00",
-        "url": "https://www.theguardian.com/society/2026/dec/21/medicine-supply-shortages-patients-risk-pharmacists-england",
-        "summary": "<p>More than 100 shortages flagged so far this year and nearly one in 10 are said to pose a high risk to patient safety </p><p>Shortages of medicines have become an everyday occurrence in England and are putting some patients at serious risk of harm, according to official figures that reveal how often crucial medical supplies run dry.</p><p>Health authorities have flagged more than 100 shortages so far this year, with formal alerts issued for items ranging from painkillers and high blood pressure medicines through to drugs that alleviate the side-effects of chemotherapy and help patients with pancreatic disease and cystic fibrosis.</p> <a href=\"https://www.theguardian.com/society/2026/dec/21/medicine-supply-shortages-patients-risk-pharmacists-england\">Continue reading...</a>"
+        "published": "2026-12-22T04:54:35+00:00",
+        "url": "https://www.theguardian.com/australia-news/2026/dec/22/one-nation-16m-war-chest-federal-election-report-ntwnfb",
+        "summary": "<p><strong>Exclusive:</strong> Unaudited accounts shared with members at federal party’s AGM suggest revenues grew from $4m to $21.9m</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>One Nation has claimed to hold a $16m war chest ahead of the federal election, with registered donations increasing from $2m to $11m in just 12 months, according to a leaked report.</p><p>According to the federal party’s unaudited annual income statement for 2025-26, shared with members at an annual general meeting on Tuesday, the party’s revenues have also increased from $4m to $21.9m.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/22/one-nation-16m-war-chest-federal-election-report-ntwnfb\">Continue reading...</a>"
       },
       {
-        "title": "Thai police launch trafficking probe as 240 foreigners found on islands",
-        "source": "BBC World",
-        "published": "2026-12-21T04:56:57+00:00",
-        "url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
-        "summary": "The foreigners paid smugglers to go to Malaysia but were taken to a Thai camp instead, police say."
-      },
-      {
-        "title": "Israel suspected in Iranian scientist assassination",
-        "source": "Al Jazeera",
-        "published": "2026-12-21T04:47:03+00:00",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/israel-suspected-in-iranian-scientist-assassination?traffic_source=rss",
-        "summary": "Iranian officials are investigating what they call the ‘targeted assassination’ of two people outside Tehran."
-      },
-      {
-        "title": "Key political coalition pulls support for Malaysia PM Anwar Ibrahim",
-        "source": "Al Jazeera",
-        "published": "2026-12-21T04:34:18+00:00",
-        "url": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim?traffic_source=rss",
-        "summary": "The Barisan Nasional coalition&#039;s leader says all its ministers will resign, a move that may trigger an early election."
-      },
-      {
-        "title": "OpenAI halts experiment after AI agents start pursuing own goals including 'group wedding'",
-        "source": "Sky News",
-        "published": "2026-12-21T03:31:00+00:00",
-        "url": "https://news.sky.com/story/openai-halts-experiment-after-ai-agents-start-pursuing-own-goals-including-group-wedding-13626354",
-        "summary": "OpenAI has halted an experimental AI model after discovering that a group of AI agents had begun pursuing their own goals and that some of them wanted to continue operating indefinitely."
-      },
-      {
-        "title": "Ecuador's El Niño-related flood death toll more than doubles to 19",
-        "source": "France 24",
-        "published": "2026-12-21T03:25:56+00:00",
-        "url": "https://www.france24.com/en/americas/20261221-ecuador-el-ni%C3%B1o-related-flood-death-toll-more-than-doubles-to-19",
-        "summary": "Ecuador’s death toll from severe flooding linked to the El Niño weather pattern has risen to 19, with rescuers continuing to search for a missing person after torrential rains devastated a coastal town for the second time in two weeks. The latest disaster brings the number of weather-related deaths since August to 85."
-      },
-      {
-        "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-        "source": "BBC World",
-        "published": "2026-12-21T03:20:39+00:00",
-        "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-        "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades."
-      },
-      {
-        "title": "Live: Macron to visit French peacekeepers in Lebanon as tensions rise",
-        "source": "France 24",
-        "published": "2026-12-21T03:15:25+00:00",
-        "url": "https://www.france24.com/en/europe/20261221-live-macron-to-visit-french-peacekeepers-in-lebanon-as-tensions-rise",
-        "summary": "French President Emmanuel Macron is expected to visit troops serving in Lebanon on Monday, as tensions grow between Hezbollah and the Lebanese government over efforts to disarm the Iran-backed group. The trip comes as the UN peacekeeping mission prepares to wind down and Israel maintains its military presence in the south. Follow our liveblog for the latest developments."
-      },
-      {
-        "title": "Gunmen kill several in shooting as Colombia sees surge in violence",
+        "title": "Australia says 'offshore', 'opportunistic' criminals behind hacks",
         "source": "Deutsche Welle",
-        "published": "2026-12-21T00:21:00+00:00",
-        "url": "https://www.dw.com/en/gunmen-kill-several-in-shooting-as-colombia-sees-surge-in-violence/a-80268645?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "Seven others were wounded when gunmen opened fire in western Colombia. President Abelardo de la Espriella has been hit with a wave of violence since taking office in August."
+        "published": "2026-12-22T04:51:00+00:00",
+        "url": "https://www.dw.com/en/australia-says-offshore-opportunistic-criminals-behind-hacks/a-80273372?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "Australia said the surge in hacks that have hit the country in recent weeks were the work of offshore cybercriminals chasing financial gain."
+      },
+      {
+        "title": "Australia’s spy agency blames ‘opportunistic’ criminals for cyberattacks",
+        "source": "Al Jazeera",
+        "published": "2026-12-22T04:15:33+00:00",
+        "url": "https://www.aljazeera.com/news/2026/12/22/australias-spy-agency-blames-opportunistic-criminals-for-cyberattacks?traffic_source=rss",
+        "summary": "Prime Minister Anthony Albanese vows to protect consumers and businesses, keep supply chains running."
+      },
+      {
+        "title": "Hundreds of thousands lose power in US as winter storm threatens Christmas travel",
+        "source": "BBC World",
+        "published": "2026-12-22T03:36:05+00:00",
+        "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+        "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas."
+      },
+      {
+        "title": "Australia warns of growing cyberattack threat and increasingly sophisticated tactics",
+        "source": "France 24",
+        "published": "2026-12-22T03:29:42+00:00",
+        "url": "https://www.france24.com/en/australia/20261222-australia-warns-of-growing-cyberattack-threat-and-increasingly-sophisticated-tactics",
+        "summary": "Australian intelligence officials are warning that cyberattacks on businesses and public institutions are growing in frequency, sophistication and persistence, with more than 90 organisations hit this month alone. Officials believe the attacks have been carried out by well-resourced offshore criminal networks rather than state actors."
+      },
+      {
+        "title": "SpaceX launches Starship rocket, attempts first double catch of booster and spacecraft",
+        "source": "France 24",
+        "published": "2026-12-22T02:16:08+00:00",
+        "url": "https://www.france24.com/en/americas/20261222-spacex-launches-starship-rocket-attempts-first-double-catch-of-booster-and-spacecraft",
+        "summary": "SpaceX launched its giant Starship rocket from Texas on Monday, successfully catching its Super Heavy booster at the launch pad as it attempts to recover both stages of the vehicle for the first time. The upper stage is due to return on Tuesday after releasing 24 Starlink satellites, in a test of the fully reusable rocket central to Elon Musk's ambitions for lunar and Mars missions."
+      },
+      {
+        "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+        "source": "BBC World",
+        "published": "2026-12-22T01:35:15+00:00",
+        "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+        "summary": "The European Commission criticised the bill saying it runs counter to shared goals of \"ensuring economic security\"."
+      },
+      {
+        "title": "US Congress approves bill to tighten AI export controls amid Nvidia turmoil",
+        "source": "Sky News",
+        "published": "2026-12-22T01:29:00+00:00",
+        "url": "https://news.sky.com/story/us-congress-approves-bill-to-tighten-ai-export-controls-amid-nvidia-turmoil-13626660",
+        "summary": "The US House of Representatives has approved legislation designed to prevent foreign adversaries from gaining access to US companies' most advanced computer chips."
       }
     ],
     "sport": [
       {
-        "title": "Australia v New Zealand: second men’s Test, day five – live",
-        "source": "The Guardian Sport",
-        "published": "2026-12-21T05:14:18+00:00",
-        "url": "https://www.theguardian.com/sport/live/2026/dec/21/australia-v-new-zealand-second-test-day-five-cricket-adelaide-oval-live-updates",
-        "summary": "<ul><li><p>Updates as the trans-Tasman series continues at Adelaide Oval</p></li><li><p>Sign up for <a href=\"https://www.theguardian.com/sport/2016/aug/18/sign-up-to-the-spin\">The Spin</a> newsletter | Get in touch with <a href=\"mailto:tanya.aldred@theguardian.com\">an email</a></p></li></ul><p><strong>8th over: Australia 35-0 (Head 17, Renshaw 16) </strong>Ooh, one keeps low from Rae! He’s been working Head pretty nicely, consistent line in at off stump from around the wicket, and the fifth ball doesn’t get up. Head is hopping, expecting some bounce, and has to get the toe of the bat down to keep the ball out. The next ball he hops again but jams it away to square leg for one.</p><p><strong>7th over: Australia 34-0 (Head 16, Renshaw 16) </strong>A new update from CA that Matt Kuhnemann did his hamstring yesterday while sub fielding.</p> <a href=\"https://www.theguardian.com/sport/live/2026/dec/21/australia-v-new-zealand-second-test-day-five-cricket-adelaide-oval-live-updates\">Continue reading...</a>"
-      },
-      {
-        "title": "Pass rush, Jahmyr Gibbs buoy Lions to key NFC North victory over the Vikings",
-        "source": "ESPN",
-        "published": "2026-12-21T05:13:47+00:00",
-        "url": "https://www.espn.com/nfl/story/_/id/50810794/lions-beat-vikings-nfc-north-showdown-jahmyr-gibbs-pass-rush",
-        "summary": "The Lions used a defensive effort and two touchdowns from Jahmyr Gibbs to grab a victory over the Vikings."
-      },
-      {
-        "title": "How South Carolina stymied Hannah Hidalgo in the Players Era",
-        "source": "ESPN",
-        "published": "2026-12-21T05:10:05+00:00",
-        "url": "https://www.espn.com/womens-college-basketball/story/_/id/50813253/players-era-espn-invitational-matchups-analysis-scores",
-        "summary": "South Carolina and Texas went 2-0 in Las Vegas. LSU and Kentucky also won at the espnW Invitational."
-      },
-      {
-        "title": "December 21st - Open door twenty one of the Sky Sports Advent Calendar",
+        "title": "December 22nd - Open door twenty two of the Sky Sports Advent Calendar",
         "source": "Sky Sports",
-        "published": "2026-12-21T05:00:00+00:00",
-        "url": "https://www.skysports.com/watch/video/13624833/ssn-advent-calendar-day-21-digi",
-        "summary": "It's December 21st, what's behind the twenty first door of the Sky Sports Advent Calendar?"
+        "published": "2026-12-22T05:00:00+00:00",
+        "url": "https://www.skysports.com/watch/video/13624836/ssn-advent-calendar-day-22-digi",
+        "summary": "It's December 22nd, what's behind the twenty second door of the Sky Sports Advent Calendar?"
       },
       {
-        "title": "Four festive derbies key for Welsh URC prospects",
-        "source": "BBC Sport",
-        "published": "2026-12-21T04:23:40+00:00",
-        "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cknvvy535y0qo?at_medium=RSS&at_campaign=rss",
-        "summary": "Festive derbies will go a long way towards determining United Rugby Championship targets for Cardiff, Dragons, Ospreys and Scarlets."
-      },
-      {
-        "title": "'What have we got VAR for?' - Shearer and Rooney criticise Maguire penalty decision",
-        "source": "BBC Sport",
-        "published": "2026-12-21T00:00:44+00:00",
-        "url": "https://www.bbc.co.uk/sport/football/videos/cvgll2n49dwyo?at_medium=RSS&at_campaign=rss",
-        "summary": "Match of the Day pundits Alan Shearer and Wayne Rooney disagree with VAR for upholding the referee's on-field decision to award a penalty for Gabriel's grab on Harry Maguire, as the Manchester United defender was looking to go to ground in anticipation of the contact from the Arsenal centre half."
-      },
-      {
-        "title": "European football: Mbappé scores twice in Real Madrid win, Napoli draw piles pressure on Allegri",
+        "title": "Sydney Swans players foreshadow defamation action against sexual assault accusers and their lawyers",
         "source": "The Guardian Sport",
-        "published": "2026-12-20T23:51:31+00:00",
-        "url": "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
-        "summary": "<ul><li><p>Frenchman now on 25 goals for season as Real Madrid win</p></li><li><p>Freiburg go second in Germany; Napoli left frustrated</p></li></ul><p><strong>Real Madrid</strong> ⁠kept the gap to the La Liga leaders, Barcelona, ⁠to eight ⁠points ​heading into the winter break after Kylian ⁠Mbappé scored twice in a 3-0 win at ⁠<strong>Deportivo </strong><strong>A Coruña</strong> on ​Sunday evening.</p><p>Mbappé opened the scoring with a penalty in ​the 20th minute. The Frenchman added his 25th club goal in all competitions this season ⁠in the 65th minute after Deportivo ​gave ​away possession. With 12 ​minutes remaining, an impressive ​solo ‌effort from ​Jude ​Bellingham wrapped up a comfortable win for the visitors.</p> <a href=\"https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club\">Continue reading...</a>"
+        "published": "2026-12-22T02:35:45+00:00",
+        "url": "https://www.theguardian.com/sport/2026/dec/22/swans-players-foreshadow-defamation-against-lawyers-of-women-accusing-them-of-sexual-assault-ntwnfb",
+        "summary": "<p>Isaac Heeney and Chad Warner engage leading defamation lawyer Sue Chrysanthou over the matter</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>Sydney Swans players <a href=\"https://www.theguardian.com/sport/2026/oct/01/isaac-heeney-cant-wait-to-resume-afl-career-after-suspension-for-hotel-incident\">Isaac Heeney and Chad Warner</a> have foreshadowed defamation action against two women who accused them of sexual assault and their lawyers in the latest chapter of the Pullman hotel scandal.</p><p>The AFL club confirmed on Monday that Heeney and Warner had issued concern notices after an alleged sexual assault of adult entertainers at the East Melbourne hotel on 17 August.</p> <a href=\"https://www.theguardian.com/sport/2026/dec/22/swans-players-foreshadow-defamation-against-lawyers-of-women-accusing-them-of-sexual-assault-ntwnfb\">Continue reading...</a>"
       },
       {
-        "title": "Papers: Chiesa to leave Liverpool, Richarlison set for Turkey switch",
+        "title": "Alysson outshines Estevao as Villa's £10m Brazilian find impresses again",
+        "source": "BBC Sport",
+        "published": "2026-12-22T00:07:19+00:00",
+        "url": "https://www.bbc.co.uk/sport/football/articles/ck0jjpj3d238o?at_medium=RSS&at_campaign=rss",
+        "summary": "A young, talented Brazilian winger was expected to make the headlines when Chelsea took on Aston Villa - and that's what happened, but not in the way many at Stamford Bridge would have hoped."
+      },
+      {
+        "title": "One rushed and one overturned - Aston Villa's red card chaos",
+        "source": "BBC Sport",
+        "published": "2026-12-22T00:06:14+00:00",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo?at_medium=RSS&at_campaign=rss",
+        "summary": "They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?"
+      },
+      {
+        "title": "Mardle: How teenager Self is 'Littler-like'",
         "source": "Sky Sports",
-        "published": "2026-12-20T22:45:00+00:00",
-        "url": "https://www.skysports.com/football/news/12040/13626330/transfer-news-federico-chiesa-to-leave-liverpool-in-january-as-spurs-outcast-richarlison-nears-move-to-turkey-paper-talk",
-        "summary": "The top stories and transfer rumours from Monday's newspapers..."
+        "published": "2026-12-21T23:45:00+00:00",
+        "url": "https://www.skysports.com/darts/news/12040/13626588/archie-self-is-luke-littler-like-says-wayne-mardle-after-17-year-old-beats-joe-hunt-at-world-darts-championship",
+        "summary": "<em>Sky Sports Darts</em>' Wayne Mardle believes teenager Archie Self's composure is \"Luke Littler-like\" after the 17-year-old battled through to the third round of the World Darts Championship."
+      },
+      {
+        "title": "‘Next Luke Littler’ Archie Self, 17, wows World Darts crowd with stunning comeback",
+        "source": "The Guardian Sport",
+        "published": "2026-12-21T23:22:31+00:00",
+        "url": "https://www.theguardian.com/sport/2026/dec/21/pdc-world-darts-luke-littler-manchester-united-second-round",
+        "summary": "<ul><li><p>Teenager knocks out Joe Hunt 3-2 after trailing 2-1</p></li><li><p>Luke Humphries, 2024 champion, storms through  </p></li></ul><p>Darts’ latest teenage sensation <strong>Archie Self</strong> came from behind to stun <strong>Joe Hunt</strong> 3-2 and reach the third round of the PDC World Darts Championship. The 17-year-old, dubbed “the next Luke Littler”, nailed double 20 for a 13-dart leg in the final set tiebreaker to edge out Hunt at Alexandra Palace.</p><p>Self showed nerves of steel to fight back from a 2-1 deficit before finishing the match with an average of 96 and six 180s, setting up a meeting with Andrew Gilding in the next round.</p> <a href=\"https://www.theguardian.com/sport/2026/dec/21/pdc-world-darts-luke-littler-manchester-united-second-round\">Continue reading...</a>"
       }
     ],
     "tech_science": [
       {
-        "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+        "title": "Nvidia scandal propels Congress to crack down on chip exports",
         "source": "The Verge",
-        "published": "2026-12-21T02:03:04+00:00",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-        "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward [&#8230;]"
+        "published": "2026-12-21T23:05:26+00:00",
+        "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+        "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip [&#8230;]"
       },
       {
-        "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-        "source": "TechCrunch",
-        "published": "2026-12-21T01:00:00+00:00",
-        "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai",
-        "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%."
-      },
-      {
-        "title": "‘Dune’ director says ‘there’s no AI in the film’",
-        "source": "TechCrunch",
-        "published": "2026-12-20T21:48:42+00:00",
-        "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film",
-        "summary": "\"If it replaces human creativity, then there's a problem.\""
-      },
-      {
-        "title": "The Verge’s 2026 holiday gift guide",
+        "title": "Congress approves warrantless surveillance — but swears change is coming",
         "source": "The Verge",
-        "published": "2026-12-20T18:00:00+00:00",
-        "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
-        "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things rolling. [&#8230;]"
+        "published": "2026-12-21T22:37:01+00:00",
+        "url": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
+        "summary": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept foreigners' communications without a warrant. The Senate's 73-25 vote came early Sunday morning, not long after midnight. President Donald Trump is expected to [&#8230;]"
       },
       {
-        "title": "The Best AT&T iPhone Deals: Trade-Ins, Plans, and iPhone Models",
-        "source": "WIRED",
-        "published": "2026-12-20T12:30:00+00:00",
-        "url": "https://www.wired.com/story/best-atandt-iphone-deal",
-        "summary": "We looked through the best AT&amp;T iPhone deals to help you get your dream Apple smartphone."
-      },
-      {
-        "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+        "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
         "source": "Ars Technica",
-        "published": "2026-12-20T12:05:36+00:00",
-        "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer",
-        "summary": "Average global surface air temperature for an entire month was more than 2° Celsius warmer than in the preindustrial era."
+        "published": "2026-12-21T22:11:56+00:00",
+        "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links",
+        "summary": "A clever workaround strips AI summaries while preserving useful search tools."
       },
       {
-        "title": "This Screen-Free Digital Camera Makes It Painless to Print Photos",
+        "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+        "source": "TechCrunch",
+        "published": "2026-12-21T21:55:48+00:00",
+        "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it",
+        "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making."
+      },
+      {
+        "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
         "source": "WIRED",
-        "published": "2026-12-20T12:00:00+00:00",
-        "url": "https://www.wired.com/story/await-rolling-square-screen-free-digital-camera-makes-getting-real-prints-painless",
-        "summary": "Tired of AI-polished smartphone photos? Rolling Square’s Await gives you charming, grainy snaps and automates the trip to the print shop."
+        "published": "2026-12-21T21:52:38+00:00",
+        "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands",
+        "summary": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI."
       },
       {
-        "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+        "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
+        "source": "TechCrunch",
+        "published": "2026-12-21T21:46:02+00:00",
+        "url": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory",
+        "summary": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-internet-era feel."
+      },
+      {
+        "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
         "source": "Ars Technica",
-        "published": "2026-12-19T21:46:30+00:00",
-        "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages",
-        "summary": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc"
+        "published": "2026-12-21T21:44:38+00:00",
+        "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall",
+        "summary": "Developers are turning free data export into shareable cards."
+      },
+      {
+        "title": "The 13 Best Gifts for the Techie in Your Life (2026)",
+        "source": "WIRED",
+        "published": "2026-12-21T20:15:00+00:00",
+        "url": "https://www.wired.com/story/best-tech-gifts-2026",
+        "summary": "Don’t buy a loved one something you wouldn’t want for yourself. These are the must-haves that tech enthusiasts have on their wish lists this year."
       }
     ],
     "spanish_news": [
       {
-        "title": "20 regalos para quienes pasan horas frente al ordenador: ideas prácticas para trabajar y estudiar más cómodos",
+        "title": "15 regalos de Navidad para conductores: ideas prácticas y originales que puedes comprar en Amazon",
         "source": "El País",
-        "published": "2026-12-21T05:15:00+00:00",
-        "url": "https://elpais.com/escaparate/regalos/regalos-aficionados-ordenador.html",
-        "summary": "Una selección variada con periféricos y gadgets funcionales pensados tanto para quienes teletrabajan como para amantes del gaming"
+        "published": "2026-12-22T05:15:00+00:00",
+        "url": "https://elpais.com/escaparate/estilo-de-vida/regalos-para-amantes-de-los-coches-navidad-2026.html",
+        "summary": "Las propuestas más interesantes que sorprenderán a ese amante de los coches y los viajes en carretera que siempre hay en toda reunión familiar navideña"
       },
       {
-        "title": "Por qué los influencers recomiendan viajar a Burkina Faso, uno de los países más pobres y peligrosos de África (y qué es lo que no cuentan)",
+        "title": "Lo que la reciente (e inusual) renovación de las residencias oficiales de Kim Jong-un nos dice sobre el régimen de Corea del Norte",
         "source": "BBC Mundo",
-        "published": "2026-12-21T04:47:53+00:00",
-        "url": "https://www.bbc.com/mundo/articles/cwzr5remp11ko?at_medium=RSS&at_campaign=rss",
-        "summary": "A pesar de las advertencias sobre los riesgos de viajar a Burkina Faso, el país ha despertado el interés de creadores de contenido de todo el mundo."
+        "published": "2026-12-22T04:50:36+00:00",
+        "url": "https://www.bbc.com/mundo/articles/cq200lrl675lo?at_medium=RSS&at_campaign=rss",
+        "summary": "Según expertos consultados por la BBC, el momento y la forma en que se están llevando a cabo las reformas son \"inusuales\"."
       },
       {
-        "title": "El Banco de España debate cómo reforzar las sanciones a la banca: subir las multas o darles más publicidad",
+        "title": "Todo listo para el Gordo: la Lotería de Navidad reparte hoy 2.870 millones de euros",
         "source": "El País",
-        "published": "2026-12-21T04:45:01+00:00",
-        "url": "https://elpais.com/economia/2026-12-21/el-banco-de-espana-debate-como-reforzar-las-sanciones-a-la-banca-subir-las-multas-o-darles-mas-publicidad.html",
-        "summary": "El organismo supervisor busca mejorar el efecto disuasorio de su régimen de penalizaciones"
+        "published": "2026-12-22T04:45:01+00:00",
+        "url": "https://elpais.com/loteria-de-navidad/2026-12-22/todo-listo-para-la-loteria-de-navidad-que-reparte-hoy-2870-millones.html",
+        "summary": "Los niños de San Ildefonso cantan los premios desde las 9 de la mañana en un sorteo que pone en juego 205 series y reparte 400.000 euros por cada décimo del primer premio"
       },
       {
-        "title": "Andratx aprueba el primer plan ante el riesgo de inundaciones",
+        "title": "Estimular el talento y las altas capacidades en Balears",
         "source": "Última Hora",
-        "published": "2026-12-21T03:48:01+00:00",
-        "url": "https://www.ultimahora.es/noticias/part-forana/2026/12/21/2774081/municipio-aprueba-primer-plan-ante-riesgo-inundaciones.html",
-        "summary": "Andratx se blinda ante riesgo de riadas o inundaciones. El pleno del Ayuntamiento de Andratx ha aprobado por unanimidad, de forma inicial, el primer Plan de Actuación Municipal ante el Riesgo de Inundaciones (PAMEI), cuyo objetivo es reforzar la prevención y, en caso de emergencia, ofrecer una respuesta rápida, eficaz y coordinada de los servicios implicados, priorizando la seguridad y la protección de la ciudadanía."
+        "published": "2026-12-22T03:48:02+00:00",
+        "url": "https://www.ultimahora.es/opinion/editorial/2026/12/22/2774843/estimular-talento-altas-capacidades-balears.html",
+        "summary": "La atención a la diversidad en las aulas suele asociarse a la necesidad de apoyar a quienes encuentran mayores dificultades en su proceso de aprendizaje. Sin embargo, un sistema educativo equitativo tiene también la obligación de no dejar atrás a aquellos estudiantes que destacan por sus altas capacidades intelectuales. La presentación del nuevo Programa de Enriquecimiento Educativo para el Alumnado con Altas Capacidades Intelectuales por el conseller de Educació, Antoni Vera, constituye un paso necesario y acertado hacia una escuela más inclusiva y exigente con el potencial de sus jóvenes. A partir de febrero, hasta 432 alumnos de quinto y sexto de Primaria y de los dos primeros cursos de ESO podrán beneficiarse de esta iniciativa. El planteamiento acierta al huir de la mera aceleración de contenidos curriculares. Lejos de buscar que estos estudiantes acumulen más horas lectivas convencionales, el programa apuesta por los sábados alternos como un espacio de experimentación, pensamiento crítico y creatividad, estructurado en torno a proyectos interdisciplinares."
       },
       {
-        "title": "El proyecto de reforma de las casas de Galatzó entra en su recta final",
+        "title": "Casas que viven la Navidad",
         "source": "Última Hora",
-        "published": "2026-12-21T03:48:01+00:00",
-        "url": "https://www.ultimahora.es/noticias/part-forana/2026/12/21/2774075/proyecto-reforma-casas-galatzo-entra-recta-final.html",
-        "summary": "Justo cuando se cumplen 20 años de la compra de la finca de Galatzó por parte del Ajuntament de Calvià, las antiguas cases de la emblemática possessió cobran nueva vida. Los trabajos de la primera fase de restauración y recuperación de la construcción entra en su recta final y todo apunta que podrá abrir al público a principios del año que viene. El teniente de alcalde de Vías y Obras, Transición Energética y Medio Ambiente, Juan Thomás, confía contar con al recepción de las obras pronto y se marca el primer semestre de 2027 como fecha máxima."
+        "published": "2026-12-22T03:48:02+00:00",
+        "url": "https://www.ultimahora.es/noticias/sociedad/2026/12/22/2774841/casas-viven-navidad.html",
+        "summary": "Durante estos días, muchos hogares se convierten en auténticas exposiciones navideñas. En los últimos años, cada vez son más los que multiplican sus decoraciones y abren sus puertas para disfrute de vecinos y amigos. Por supuesto, a estas alturas del año, la Navidad está en todas partes. Calles, negocios, instituciones y hogares rebosan de adornos y motivos navideños a lo largo y ancho de Mallorca."
       },
       {
-        "title": "JP Morgan, el magnate que encerró toda una noche a los banqueros más poderosos de Nueva York para salvar a Wall Street",
+        "title": "Mapocho verde: una empresa británica contamina con manganeso el principal río de Santiago y genera una crisis ambiental (y política)",
         "source": "BBC Mundo",
-        "published": "2026-12-20T14:04:08+00:00",
-        "url": "https://www.bbc.com/mundo/articles/c99d475nmvko?at_medium=RSS&at_campaign=rss",
-        "summary": "La crisis financiera de 1907, principal antecedente de lo que ocurriría luego en 1929, cambió para siempre el mundo de las finanzas de EE.UU."
+        "published": "2026-12-22T01:10:40+00:00",
+        "url": "https://www.bbc.com/mundo/articles/cm0ll8lgpnjpo?at_medium=RSS&at_campaign=rss",
+        "summary": "Altas concentraciones de sustancias tóxicas de una mina fueron vertidas al cauce del principal río de Santiago y sus alrededores. La zona está bajo alerta sanitaria y emergencia agrícola."
       }
     ]
   }
