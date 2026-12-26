@@ -1,171 +1,213 @@
 {
-  "edition_date": "2026-12-25",
-  "generated_at": "2026-12-25T05:21:57.731151+00:00",
+  "edition_date": "2026-12-26",
+  "generated_at": "2026-12-26T05:21:36.182143+00:00",
   "timezone": "Europe/Madrid",
   "weather": {
     "location": "Inca, Mallorca",
     "provider": "Open-Meteo",
     "current": {
-      "temperature_c": 3.9,
-      "humidity_percent": 92,
-      "weather_code": 1,
-      "wind_speed_kmh": 5.5
+      "temperature_c": 7.4,
+      "humidity_percent": 58,
+      "weather_code": 0,
+      "wind_speed_kmh": 1.5
     },
     "forecast": [
       {
-        "date": "2026-12-25",
-        "weather_code": 45,
-        "temperature_max_c": 21.3,
-        "temperature_min_c": 3.4,
-        "precipitation_probability": 0
-      },
-      {
         "date": "2026-12-26",
         "weather_code": 45,
-        "temperature_max_c": 20.3,
-        "temperature_min_c": 4.6,
+        "temperature_max_c": 20.6,
+        "temperature_min_c": 4.2,
         "precipitation_probability": 0
       },
       {
         "date": "2026-12-27",
-        "weather_code": 61,
-        "temperature_max_c": 17.0,
-        "temperature_min_c": 3.8,
-        "precipitation_probability": 33
+        "weather_code": 45,
+        "temperature_max_c": 16.8,
+        "temperature_min_c": 6.6,
+        "precipitation_probability": 10
       },
       {
         "date": "2026-12-28",
-        "weather_code": 61,
-        "temperature_max_c": 12.0,
-        "temperature_min_c": 6.8,
-        "precipitation_probability": 23
+        "weather_code": 45,
+        "temperature_max_c": 17.6,
+        "temperature_min_c": 6.9,
+        "precipitation_probability": 0
+      },
+      {
+        "date": "2026-12-29",
+        "weather_code": 45,
+        "temperature_max_c": 16.0,
+        "temperature_min_c": 5.2,
+        "precipitation_probability": 0
       }
     ]
   },
   "sections": {
     "world": [
       {
-        "title": "California encourages Colorado River states to follow its lead",
+        "title": "Al Jazeera Exclusive: Palestinian woman speaks out over Israeli army abuse",
+        "source": "Al Jazeera",
+        "published": "2026-12-26T05:01:44+00:00",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-exclusive-palestinian-woman-speaks-out-over-israeli-army-abuse?traffic_source=rss",
+        "summary": "Siham Tantash recounts how Israeli soldiers assaulted her during a raid on her home before posing for a selfie."
+      },
+      {
+        "title": "Labour MPs fear ministers running out of time to ban trail hunting",
+        "source": "The Guardian",
+        "published": "2026-12-26T05:00:13+00:00",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/26/labour-mps-fear-ministers-running-out-of-time-to-ban-trail-hunting",
+        "summary": "<p>Backbenchers voice concerns Andy Burnham does not see issue as priority and will not pass laws on it before election</p><p>Labour backbenchers have raised concerns that the government will fail to fulfil its manifesto promise to ban trail hunting, as groups prepare to gather for the traditional Boxing Day hunt.</p><p>Animal rights groups have claimed that trail hunting is often used as cover for traditional foxhunting with dogs, which was banned by the Labour government in 2005.</p> <a href=\"https://www.theguardian.com/uk-news/2026/dec/26/labour-mps-fear-ministers-running-out-of-time-to-ban-trail-hunting\">Continue reading...</a>"
+      },
+      {
+        "title": "Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor",
+        "source": "BBC World",
+        "published": "2026-12-26T04:59:12+00:00",
+        "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+        "summary": "At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital."
+      },
+      {
+        "title": "India News: 8 killed in explosion at illegal Meghalaya coal mine",
+        "source": "Deutsche Welle",
+        "published": "2026-12-26T04:56:00+00:00",
+        "url": "https://www.dw.com/en/india-news-8-killed-in-explosion-at-illegal-meghalaya-coal-mine/live-80296675?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "An explosion at a rat-hole coal mine in Meghalaya has killed at least eight workers, putting India's illegal coal mining practices under scrutiny again. DW has the latest."
+      },
+      {
+        "title": "Eisenkot to restore regular briefings for opposition head Netanyahu",
+        "source": "Al Jazeera",
+        "published": "2026-12-26T04:53:51+00:00",
+        "url": "https://www.aljazeera.com/news/2026/12/26/eisenkot-to-restore-regular-briefings-for-opposition-head-netanyahu?traffic_source=rss",
+        "summary": "The Israeli PM says he will revive a practice that lapsed under Netanyahu, who calls for more anti-government protests."
+      },
+      {
+        "title": "More wild weather on way for Australia’s south-east as Queensland braces for cyclone",
+        "source": "The Guardian",
+        "published": "2026-12-26T04:12:09+00:00",
+        "url": "https://www.theguardian.com/australia-news/2026/dec/26/more-wild-weather-on-way-for-australias-south-east-as-queensland-braces-for-cyclone",
+        "summary": "<p>Forecast comes as Sydney breaks record for coldest Christmas Day in more than 60 years and NSW SES attends 1,700 emergency callouts </p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>Millions of Australians are bracing for more severe weather this weekend, with meteorologists warning a tropical low in far north Queensland is likely to become the first cyclone of the summer season.</p><p>A cyclone watch is in place from Cape Melville to Port Douglas, including Cooktown and Wujal Wujal, the Bureau of Meteorology says. The developing tropical low is expected to make landfall on Sunday or Monday.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/26/more-wild-weather-on-way-for-australias-south-east-as-queensland-braces-for-cyclone\">Continue reading...</a>"
+      },
+      {
+        "title": "Rescuers search for survivors after deadly Ecuador landslides",
+        "source": "BBC World",
+        "published": "2026-12-26T03:50:18+00:00",
+        "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
+        "summary": "At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says."
+      },
+      {
+        "title": "Ecuador floods and landslides kill at least 17",
+        "source": "Deutsche Welle",
+        "published": "2026-12-26T03:09:00+00:00",
+        "url": "https://www.dw.com/en/ecuador-floods-and-landslides-kill-at-least-17/a-80296630?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "Torrential rains have triggered floods and landslides in the Latin American country, destroying homes, blocking roads and burying people."
+      },
+      {
+        "title": "Faith leaders warn AI personhood would harm society",
         "source": "NPR",
-        "published": "2026-12-25T05:01:00+00:00",
-        "url": "https://www.npr.org/2026/12/25/nx-s1-6081527/california-says-it-can-help-colorado-river-crisis",
-        "summary": "California says it can cover a huge water deficit for the seven states squabbling over the Colorado River – at least for a couple of years. Can its long-term strategy work upstream?<br /><br />"
+        "published": "2026-12-25T22:23:20+00:00",
+        "url": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
+        "summary": "Leaders across faiths and the political spectrum warn that giving artificial intelligence legal rights would harm society. \"Human identity and human destiny are at stake,\" they write in an open letter."
       },
       {
-        "title": "Rare all-white panda in China makes ‘amazing’ survival into adulthood",
-        "source": "The Guardian",
-        "published": "2026-12-25T05:00:46+00:00",
-        "url": "https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood",
-        "summary": "<p>Giant panda lacking usual black and white camouflage is estimated to be nine years old after first sighting in 2019</p><p>In one picture, the dusky-white giant panda trudges through a snow-filled forest. In another, he can be seen appearing to scratch his snout with a twig. This is the first ever all-white panda known to science; usually, pandas have large black and white patches on their fur.</p><p>It was <a href=\"https://www.theguardian.com/world/2019/may/28/albino-panda-caught-on-camera-in-china-in-world-first\">first sighted in 2019</a> in what is now Giant Panda national park, in China’s Sichuan province. But this month researchers shared images revealing that this mysterious creature has unexpectedly managed to survive well into adulthood. They estimate that he is about nine years old. “We are so happy,” said Tingting Dou of China West Normal University, who led the work.</p> <a href=\"https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood\">Continue reading...</a>"
-      },
-      {
-        "title": "Former head of civil service says he is ‘big into’ power of AI to transform state",
-        "source": "The Guardian",
-        "published": "2026-12-25T05:00:45+00:00",
-        "url": "https://www.theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai",
-        "summary": "<p>Technology can help deal with outdated IT systems and raise productivity, says crossbench peer Gus O’Donnell</p><p>Whitehall needs to embrace the power of AI to transform its outdated computer systems at a time of increasing worry about resilience against cyber-attacks, a former head of the civil service has said.</p><p>Gus O’Donnell, now a crossbench peer, told the Guardian that there must be a “sustained focus” on using AI to deal with outdated IT systems “in the light of growing cyber threats”.</p> <a href=\"https://www.theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai\">Continue reading...</a>"
-      },
-      {
-        "title": "Trump doesn't rule out US military action against Cuba",
-        "source": "Deutsche Welle",
-        "published": "2026-12-25T04:29:00+00:00",
-        "url": "https://www.dw.com/en/trump-doesn-t-rule-out-us-military-action-against-cuba/a-80293716?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "Cuban President Miguel Diaz-Canel warns of a fierce response to any attack, while Trump says he considers that Cuba cannot possess weapons that threaten US security."
-      },
-      {
-        "title": "Christmas Eve flooding hits California’s Bay Area",
-        "source": "Al Jazeera",
-        "published": "2026-12-25T04:23:51+00:00",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-eve-flooding-hits-californias-bay-area?traffic_source=rss",
-        "summary": "Exceptionally high tides flooded streets across California’s Bay Area on Christmas Eve, prompting coastal flood warnings"
-      },
-      {
-        "title": "Trinidad and Tobago downgrades ties with Cuba as US tensions mount",
-        "source": "Al Jazeera",
-        "published": "2026-12-25T04:16:29+00:00",
-        "url": "https://www.aljazeera.com/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount?traffic_source=rss",
-        "summary": "Cuba denounces Trinidad&#039;s decision to downgrade ties, calling it &#039;total submission&#039; to US policy."
-      },
-      {
-        "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-        "source": "BBC World",
-        "published": "2026-12-25T03:16:22+00:00",
-        "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-        "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding."
-      },
-      {
-        "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
-        "source": "BBC World",
-        "published": "2026-12-25T01:21:15+00:00",
-        "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-        "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut."
-      },
-      {
-        "title": "Libya reopens Tripoli airport after 12-year closure due to conflict",
-        "source": "Deutsche Welle",
-        "published": "2026-12-25T00:37:00+00:00",
-        "url": "https://www.dw.com/en/libya-reopens-tripoli-airport-after-12-year-closure-due-to-conflict/a-80293705?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "The airport, once Libya's main aviation hub, had been closed since 2014 after it was destroyed during the armed conflict that followed the fall of longtime ruler Muammar Gaddafi."
-      },
-      {
-        "title": "Trump says weighing whether Cuba military action necessary",
+        "title": "Al Jazeera slams Pakistan's 'serious escalation' against press freedom after operations ban",
         "source": "France 24",
-        "published": "2026-12-24T21:29:40+00:00",
-        "url": "https://www.france24.com/en/americas/20261224-trump-says-weighing-whether-cuba-military-action-necessary",
-        "summary": "US President Donald Trump said Thursday he would decide in the \"next couple of weeks\" whether launching military operations against Cuba was necessary, dampening expectations of a year-end intervention."
+        "published": "2026-12-25T22:07:57+00:00",
+        "url": "https://www.france24.com/en/asia-pacific/20261225-al-jazeera-slams-pakistan-serious-escalation-against-press-freedom-after-operations-ban",
+        "summary": "Qatari broadcaster Al Jazeera \"strongly condemned\" Islamabad's decision to stop its operations in the country on Friday, describing the ban as undermining \"the independence of journalism\". Pakistan's information ministry, for its part, said the network had failed to submit necessary documentation and meet the requirements to continue operating in the country and pointed to Al Jazeera's coverage of a deadly attack on a mining project earlier this month."
       }
     ],
     "sport": [
       {
-        "title": "Paul knocked out before farcical KSI confrontation",
-        "source": "BBC Sport",
-        "published": "2026-12-24T23:52:31+00:00",
-        "url": "https://www.bbc.co.uk/sport/boxing/articles/cq4gg74kz9eyo?at_medium=RSS&at_campaign=rss",
-        "summary": "Jake Paul is knocked out by former kickboxing world champion Cedric Doumbe before squaring up to fellow YouTuber KSI on a farcical night in Dubai."
-      },
-      {
-        "title": "Jake Paul’s boxing career at a crossroads after brutal knockout by Cédric Doumbé",
+        "title": "Australia v New Zealand: third men’s cricket Test, day one – live",
         "source": "The Guardian Sport",
-        "published": "2026-12-24T23:25:20+00:00",
-        "url": "https://www.theguardian.com/sport/2026/dec/24/jake-paul-cedric-doumbe-knockout-boxing-dubai-retirement",
-        "summary": "<ul><li><p>Frenchman flattens Paul with one second left in sixth</p></li><li><p>Anthony Joshua watches from ringside in Dubai</p></li><li><p>Cameron beats Mayer again to retain unified title</p></li><li><p><a href=\"https://www.theguardian.com/sport/gallery/2026/dec/24/jake-paul-cedric-doumbe-christmas-day-knockout-dubai-boxing-in-pictures\">In pictures: Jake Paul’s Christmas knockout nightmare</a></p></li></ul><p>Jake Paul’s second career as a prizefighter was left at a crossroads after the YouTuber-turned-boxer was brutally knocked out by former kickboxing world champion Cédric Doumbé in the small hours of Christmas Day in Dubai.</p><p>With one second left in the sixth round of their scheduled eight-round cruiserweight bout at Coca-Cola Arena, Doumbé sparked out an exhausted Paul with a left hand the American never saw coming. The main event began well past 2am on Friday in the United Arab Emirates to accommodate US television audiences.</p> <a href=\"https://www.theguardian.com/sport/2026/dec/24/jake-paul-cedric-doumbe-knockout-boxing-dubai-retirement\">Continue reading...</a>"
+        "published": "2026-12-26T05:06:25+00:00",
+        "url": "https://www.theguardian.com/sport/live/2026/dec/26/australia-v-new-zealand-third-test-boxing-day-one-cricket-mcg-live-updates",
+        "summary": "<ul><li><p>Updates from the Boxing Day Test at the MCG</p></li><li><p>Get our newsletter <a href=\"https://www.theguardian.com/sport/2016/aug/18/sign-up-to-the-spin\">The Spin</a> | Get in touch <a href=\"mailto:jonathan.howcroft.casual@theguardian.com\">on email</a></p></li></ul><p>New Zealand confirm their moves: Rae keeps his spot, though it might have been Fisher if not for a slight injury, so they’ve gone with the durable man. Duffy gone as well. Henry and Jamieson return.</p><p><strong>Australia</strong>\n <br />\n Travis Head\n <br />\n Jake Weatherald\n <br />\n Jack Clayton\n <br />\n Steve Smith\n <br />\n Cameron Green\n <br />\n Josh Inglis\n <br />\n Alex Carey +\n <br />\n Pat Cummins *\n <br />\n Todd Murphy\n <br />\n Scott Boland\n <br />\n Josh Hazlewood</p> <a href=\"https://www.theguardian.com/sport/live/2026/dec/26/australia-v-new-zealand-third-test-boxing-day-one-cricket-mcg-live-updates\">Continue reading...</a>"
       },
       {
-        "title": "Who will be football's winners and losers in 2027? BBC Sport predictions",
-        "source": "BBC Sport",
-        "published": "2026-12-24T23:02:45+00:00",
-        "url": "https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo?at_medium=RSS&at_campaign=rss",
-        "summary": "BBC Sport predict who will be the big winners and losers this season in the Premier League, WSL, Europe and Women's World Cup."
-      },
-      {
-        "title": "Jack Draper to miss Australian Open as he continues recovery from arm injury",
+        "title": "Tribeca Loyal leads Sydney to Hobart yacht race out of heads as wild weather passes",
         "source": "The Guardian Sport",
-        "published": "2026-12-24T20:45:53+00:00",
-        "url": "https://www.theguardian.com/sport/2026/dec/24/tennis-jack-draper-misses-australian-open-arm-injury",
-        "summary": "<ul><li><p>Briton has not played since August due to bone bruising</p></li><li><p>Draper plans to ‘build up gradually’ rather than play slam</p></li></ul><p>Jack Draper will miss the upcoming Australian Open as he works his way ⁠back from longstanding injury issues, the Briton announced via social media on Thursday.</p><p>Draper has not competed since August, when he lost his opening ⁠match in Cincinnati. He pulled out of the US Open in September due to a long-term issue with bone bruising in his left arm.</p> <a href=\"https://www.theguardian.com/sport/2026/dec/24/tennis-jack-draper-misses-australian-open-arm-injury\">Continue reading...</a>"
+        "published": "2026-12-26T03:25:14+00:00",
+        "url": "https://www.theguardian.com/sport/2026/dec/26/sydney-to-hobart-yacht-race-tribeca-loyal-wild-thing-infotrack",
+        "summary": "<ul><li><p>Supermaxis Wild Thing 100 and InfoTrack next out in 91-strong fleet</p></li><li><p>Severe conditions force Melbourne to Hobart to be re-routed to east coast</p></li></ul><p>Tribeca Loyal has led the way out of the heads as the 2026 Sydney to Hobart got under way on Boxing Day.</p><p>Skipper Anthony Bell’s team was more than prepared for their return to the bluewater classic a decade on from their last victorious run.</p> <a href=\"https://www.theguardian.com/sport/2026/dec/26/sydney-to-hobart-yacht-race-tribeca-loyal-wild-thing-infotrack\">Continue reading...</a>"
       },
       {
-        "title": "Draper to skip Australian Open as comeback delayed",
+        "title": "NFL: Allen heroics help Bills end Broncos record on Christmas Day",
         "source": "Sky Sports",
-        "published": "2026-12-24T18:38:00+00:00",
-        "url": "https://www.skysports.com/tennis/news/12040/13627322/jack-draper-british-tennis-player-to-miss-australian-open-as-comeback-from-arm-injury-delayed",
-        "summary": "Jack Draper has decided to skip the Australian Open in January as he continues his recovery from a left arm injury that forced him to miss all four Grand Slams in 2026."
+        "published": "2026-12-26T01:14:00+00:00",
+        "url": "https://www.skysports.com/nfl/news/12040/13627425/nfl-buffalo-bills-end-denver-broncos-record-to-take-control-of-no-1-seed-after-josh-allens-late-touchdown-pass-to-dj-moore",
+        "summary": "Josh Allen threw a 46-yard touchdown pass to DJ Moore with 1:10 remaining to send the Buffalo Bills to a 24-20 Christmas Day victory over the Broncos and end Denver's NFL record run of 18 consecutive wins in one-score games."
       },
       {
-        "title": "Sinckler eligible for England at 2027 World Cup after joining Saracens",
+        "title": "Bears beat Packers to clinch NFL playoff spot on Christmas Day",
         "source": "Sky Sports",
-        "published": "2026-12-24T17:25:00+00:00",
-        "url": "https://www.skysports.com/rugby-union/news/12040/13627319/england-rugby-union-kyle-sinckler-eligible-for-2027-world-cup-after-joining-saracens-from-french-club-toulon",
-        "summary": "Kyle Sinckler has become eligible for England's Rugby World Cup campaign next year after signing for Saracens for the 2027/28 season."
+        "published": "2026-12-25T23:00:00+00:00",
+        "url": "https://www.skysports.com/nfl/news/12040/13627423/nfl-chicago-bears-beat-green-bay-packers-on-christmas-day-to-clinch-playoff-spot-after-dandre-swift-double",
+        "summary": "D'Andre Swift rushed for two touchdowns in the second half as Chicago held off Jordan Love and the Green Bay Packers for a 21-19 victory that clinched a playoff spot for the Bears for the second straight season on Christmas Day."
+      },
+      {
+        "title": "When England's players held a Christmas panto",
+        "source": "BBC Sport",
+        "published": "2026-12-25T12:04:29+00:00",
+        "url": "https://www.bbc.co.uk/sport/cricket/articles/cq622m64gd85o?at_medium=RSS&at_campaign=rss",
+        "summary": "How Elton John, Geoffrey Boycott dressed as a baby and Mike Gatting's alarm clock were all part of an England tour at Christmas."
+      },
+      {
+        "title": "66 goals in 10 games - the most remarkable day in English football history?",
+        "source": "BBC Sport",
+        "published": "2026-12-25T12:02:24+00:00",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo?at_medium=RSS&at_campaign=rss",
+        "summary": "If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963."
       }
     ],
     "tech_science": [
       {
-        "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+        "title": "A look back at the European unicorns of 2026",
         "source": "TechCrunch",
-        "published": "2026-12-24T22:32:42+00:00",
-        "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents",
-        "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital."
+        "published": "2026-12-25T23:45:00+00:00",
+        "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026",
+        "summary": "57 new unicorns were born out of Europe in 2026 — more than one a week."
+      },
+      {
+        "title": "2026 was the year AI pace-quitting became a thing",
+        "source": "TechCrunch",
+        "published": "2026-12-25T23:25:29+00:00",
+        "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
+        "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond."
+      },
+      {
+        "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+        "source": "The Verge",
+        "published": "2026-12-25T13:00:00+00:00",
+        "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+        "summary": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For the uninitiated, a Negroni is a famously simple cocktail. [&#8230;]"
+      },
+      {
+        "title": "Jensen Huang and the dark side of the founder myth",
+        "source": "The Verge",
+        "published": "2026-12-25T12:00:00+00:00",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+        "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got [&#8230;]"
+      },
+      {
+        "title": "4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro",
+        "source": "WIRED",
+        "published": "2026-12-25T12:00:00+00:00",
+        "url": "https://www.wired.com/story/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro",
+        "summary": "Apple’s first touchscreen laptop can be customized to work the way you want it. You can even change the glow of the Apple logo on the MacBook Pro’s lid."
+      },
+      {
+        "title": "Element Roku TV Smart Projector Review: Simply Budget",
+        "source": "WIRED",
+        "published": "2026-12-25T11:15:00+00:00",
+        "url": "https://www.wired.com/review/element-roku-tv-smart-projector",
+        "summary": "The Element Roku TV Smart Projector is entry-level, with minimal features and just-OK performance, but Roku’s operating system makes it easy to use."
+      },
+      {
+        "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+        "source": "Ars Technica",
+        "published": "2026-12-25T11:00:28+00:00",
+        "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to",
+        "summary": "This holiday season, give the gift of repairability."
       },
       {
         "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
@@ -173,92 +215,50 @@
         "published": "2026-12-24T18:44:38+00:00",
         "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs",
         "summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's <em>Underdogs</em>"
-      },
-      {
-        "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-        "source": "The Verge",
-        "published": "2026-12-24T18:00:00+00:00",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-        "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the [&#8230;]"
-      },
-      {
-        "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
-        "source": "TechCrunch",
-        "published": "2026-12-24T16:38:02+00:00",
-        "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai",
-        "summary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot."
-      },
-      {
-        "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
-        "source": "The Verge",
-        "published": "2026-12-24T15:30:00+00:00",
-        "url": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
-        "summary": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particularly feature-packed option, and now through the end of today, December 24th, it’s matching its all-time low of $119.99 ($40 off) at Amazon. Aqara’s [&#8230;]"
-      },
-      {
-        "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
-        "source": "Ars Technica",
-        "published": "2026-12-24T15:00:23+00:00",
-        "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets",
-        "summary": "Watching Earth from spacecraft to understand what living planets look like."
-      },
-      {
-        "title": "6 Best Prepaid Phone Plans (2026): Tello, Boost, Google Fi, More",
-        "source": "WIRED",
-        "published": "2026-12-24T11:30:00+00:00",
-        "url": "https://www.wired.com/gallery/best-prepaid-phone-plans",
-        "summary": "Forget the pricey, postpaid cell plans and two-year contracts. Save money with one of these WIRED-tested options from US Mobile, Boost, Google Fi, and more."
-      },
-      {
-        "title": "EcoFlow Titan 5000 Plus Review: Worthwhile Outage Insurance?",
-        "source": "WIRED",
-        "published": "2026-12-24T11:02:00+00:00",
-        "url": "https://www.wired.com/review/ecoflow-titan-5000-plus",
-        "summary": "EcoFlow’s Titan 5000 Plus is quiet, expandable, and smart about when it recharges. But how much does it matter to you to keep a few circuits running during an outage?"
       }
     ],
     "spanish_news": [
       {
-        "title": "Los mejores chollos de Amazon en plena Navidad: descuentos de hasta el 70% en tecnología, hogar, belleza y más",
+        "title": "Seca, alisa, riza y da volumen: el cepillo moldeador 14 en 1 de Cecotec está rebajado un 23%",
         "source": "El País",
-        "published": "2026-12-25T05:15:00+00:00",
-        "url": "https://elpais.com/escaparate/ofertas-y-descuentos/chollos-semana-amazon-25-diciembre-2026.html",
-        "summary": "Aún quedan fechas especiales que merecen la pena celebrar eligiendo cualquiera de estos superventas que tanto tiempo llevas queriendo tachar de tu lista de deseos"
+        "published": "2026-12-26T05:15:00+00:00",
+        "url": "https://elpais.com/escaparate/belleza/cepillo-moldeador-cecotec.html",
+        "summary": "Viene equipado con diferentes cabezales intercambiables para conseguir el peinado deseado con una sola herramienta térmica"
       },
       {
-        "title": "Taybeh, el último pueblo enteramente cristiano de Cisjordania que vive bajo los ataques de colonos judíos",
+        "title": "6 factores que explican el sorpresivo y espectacular colapso de la Unión Soviética hace 35 años (y su impacto hasta nuestros días)",
         "source": "BBC Mundo",
-        "published": "2026-12-25T04:58:43+00:00",
-        "url": "https://www.bbc.com/mundo/articles/c6jeqjzv0k2no?at_medium=RSS&at_campaign=rss",
-        "summary": "\"Queremos permanecer en nuestra tierra y practicar nuestra fe sin miedo\", dice a BBC Mundo el sacerdote Bashar Fawadleh desde Taybeh, el pueblo en el que, según expertos bíblicos, se refugió Jesús con sus discípulos."
+        "published": "2026-12-26T04:59:27+00:00",
+        "url": "https://www.bbc.com/mundo/articles/c65y178j7zx5o?at_medium=RSS&at_campaign=rss",
+        "summary": "La Unión de Repúblicas Socialistas Soviéticas (URSS) era un enorme y poderoso Estado integrado por 15 repúblicas, que llegó a tener una enorme influencia política, económica y tecnológica. ¿Cómo se explica su disolución tan rápida e inesperada, que se oficializó en la Navidad de 1991?"
       },
       {
-        "title": "Las comunidades que aplican los topes al alquiler buscan vías para blindar la medida",
+        "title": "La Audiencia Nacional avala las cartas de perdón de los presos de ETA como prueba de reinserción",
         "source": "El País",
-        "published": "2026-12-25T04:45:01+00:00",
-        "url": "https://elpais.com/economia/vivienda/2026-12-25/las-comunidades-que-aplican-los-topes-al-alquiler-buscan-vias-para-blindar-la-medida.html",
-        "summary": "Navarra confía en su autogobierno para preservar los límites, mientras Cataluña y el País Vasco estudian alternativas ante la posible derogación por PP y Vox"
+        "published": "2026-12-26T04:30:01+00:00",
+        "url": "https://elpais.com/espana/2026-12-26/la-audiencia-nacional-avala-las-cartas-de-perdon-de-los-presos-de-eta-como-prueba-de-reinsercion.html",
+        "summary": "Un tribunal confirma la libertad condicional de la etarra Ana Belén Egues tras descartar que sus misivas buscaran solo beneficios penitenciarios"
       },
       {
-        "title": "Chocolate con churros por Navidad en Mallorca: seis locales para disfrutar de esta sabrosa y tradicional merienda",
+        "title": "Un niño de 11 años pondrá voz a la Sibil·la en uno de los conciertos más esperados de la Navidad en Mallorca",
         "source": "Última Hora",
-        "published": "2026-12-25T03:48:01+00:00",
-        "url": "https://www.ultimahora.es/xaloc/gastronomia/2026/12/25/2776425/chocolate-churros-por-navidad-mallorca-seis-locales-para-disfrutar-esta-sabrosa-tradicional-merienda.html",
-        "summary": "El chocolate con churros en Mallorca es una de las meriendas que muchos residentes y visitantes eligen en las fechas navideñas. En esta noticia se proponen seis establecimientos repartidos entre Palma, Calvià y Alcudia, una oferta de churrerías y chocolaterías de la isla que incluye locales con décadas de historia y negocios de barrio que mantienen la elaboración artesanal. Durante las fiestas, muchas familias combinan el paseo por las calles decoradas con una parada para tomar chocolate caliente, una costumbre que se repite cada año y que las temperaturas más frescas del invierno mediterráneo favorecen."
+        "published": "2026-12-26T03:48:01+00:00",
+        "url": "https://www.ultimahora.es/noticias/cultura/2026/12/26/2777047/nino-anos-pondra-voz-sibil-uno-conciertos-mas-esperados-navidad-mallorca.html",
+        "summary": "Cada 26 de diciembre a las 19.30 horas, la iglesia de Santa Eulàlia de Palma se llena a rebosar por un público fiel para presenciar la Festa de la Sibil·la, un concierto muy especial, de los más queridos y multitudinarios de toda la Isla."
       },
       {
-        "title": "Un joven de Alcúdia crea con inteligencia artificial una aplicación gratuita para comunicarse con personas sordas",
+        "title": "La dramaturgia sube al ring en Palma: cuatro autores y un público que decide el ganador",
         "source": "Última Hora",
-        "published": "2026-12-25T03:48:01+00:00",
-        "url": "https://www.ultimahora.es/noticias/part-forana/2026/12/25/2776375/joven-alcudia-crea-inteligencia-artificial-aplicacion-gratuita-para-comunicarse-personas-sordas.html",
-        "summary": "Acudir al médico, realizar una gestión en el banco o resolver un trámite en una ventanilla son situaciones cotidianas que pueden convertirse en un obstáculo para las personas sordas cuando no cuentan con alguien que les ayude a comunicarse. Cambiar esta realidad es el objetivo de Nicolás Rodríguez, un joven de 21 años de Alcúdia que ha desarrollado Manos que hablan, una aplicación gratuita que utiliza la inteligencia artificial para facilitar la comunicación entre personas sordas y oyentes."
+        "published": "2026-12-26T03:48:01+00:00",
+        "url": "https://www.ultimahora.es/noticias/cultura/2026/12/26/2777045/dramaturgia-sube-ring-palma-cuatro-autores-publico-decide-ganador.html",
+        "summary": "Un año más, la palabra sube al ring y es el público quien tiene la última palabra. Los días 8, 9 y 15 de enero llegará una nueva edición, la decimotercera, del Torneig de Dramatúrgia de les Illes Balears. Organizado por Produccions de Ferro, el torneo es una iniciativa que tiene como objetivo principal promocionar, dar visibilidad y crear oportunidades para los dramaturgos y dramaturgas de las Illes Balears, situando la escritura teatral contemporánea en el centro de la actividad escénica. Este año, los cuatro autores y autoras participantes son Héctor Seoane, Mélanie Werder, Rosa Marsillí y Sebastián Moreno. Ellos serán quienes luchen con sus textos para hacerse con el título de campeón o campeona del certamen."
       },
       {
-        "title": "Los bancos canadienses intentan aliviar la preocupación por la escasez de efectivo tras advertencia de un ciberataque",
+        "title": "China advierte de un caos económico mundial por la ley estadounidense sobre chips",
         "source": "BBC Mundo",
-        "published": "2026-12-24T23:59:07+00:00",
-        "url": "https://www.bbc.com/mundo/articles/cmkggd4x4n57o?at_medium=RSS&at_campaign=rss",
-        "summary": "Algunos canadienses han reportado problemas para retirar efectivo después de que Ottawa aconsejara a los residentes que tuvieran efectivo a mano en caso de que un ciberataque afectara la banca en línea"
+        "published": "2026-12-26T02:22:33+00:00",
+        "url": "https://www.bbc.com/mundo/articles/cqd00edzlkgdo?at_medium=RSS&at_campaign=rss",
+        "summary": "Trump ha reconocido que la legislación \"probablemente provocaría una guerra comercial a gran escala, y algo peor\"."
       }
     ]
   }
