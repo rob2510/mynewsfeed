@@ -1,264 +1,264 @@
 {
-  "edition_date": "2026-12-29",
-  "generated_at": "2026-12-29T05:29:22.614645+00:00",
+  "edition_date": "2026-12-30",
+  "generated_at": "2026-12-30T05:21:41.609820+00:00",
   "timezone": "Europe/Madrid",
   "weather": {
     "location": "Inca, Mallorca",
     "provider": "Open-Meteo",
     "current": {
-      "temperature_c": 5.1,
+      "temperature_c": 5.0,
       "humidity_percent": 100,
       "weather_code": 45,
-      "wind_speed_kmh": 2.8
+      "wind_speed_kmh": 4.4
     },
     "forecast": [
       {
-        "date": "2026-12-29",
-        "weather_code": 45,
-        "temperature_max_c": 17.0,
-        "temperature_min_c": 4.9,
-        "precipitation_probability": 20
-      },
-      {
         "date": "2026-12-30",
         "weather_code": 45,
-        "temperature_max_c": 15.7,
-        "temperature_min_c": 4.0,
-        "precipitation_probability": 3
+        "temperature_max_c": 15.9,
+        "temperature_min_c": 4.1,
+        "precipitation_probability": 0
       },
       {
         "date": "2026-12-31",
         "weather_code": 3,
-        "temperature_max_c": 16.5,
-        "temperature_min_c": 6.8,
+        "temperature_max_c": 16.0,
+        "temperature_min_c": 8.6,
         "precipitation_probability": 0
       },
       {
         "date": "2027-01-01",
-        "weather_code": 45,
-        "temperature_max_c": 15.5,
-        "temperature_min_c": 1.8,
+        "weather_code": 3,
+        "temperature_max_c": 15.1,
+        "temperature_min_c": 2.5,
         "precipitation_probability": 0
+      },
+      {
+        "date": "2027-01-02",
+        "weather_code": 3,
+        "temperature_max_c": 18.8,
+        "temperature_min_c": 11.1,
+        "precipitation_probability": 11
       }
     ]
   },
   "sections": {
     "world": [
       {
-        "title": "Why has the US struck Cuba and what do we know so far?",
+        "title": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
         "source": "BBC World",
-        "published": "2026-12-29T05:18:53+00:00",
-        "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-        "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched."
+        "published": "2026-12-30T05:08:30+00:00",
+        "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+        "summary": "The US president has sought to justify Monday's strike on Cuba, which the UN chief says violated international law."
       },
       {
-        "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+        "title": "Adoption rights campaigner Philomena Lee dies",
         "source": "BBC World",
-        "published": "2026-12-29T05:11:42+00:00",
-        "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
-        "summary": "UN Humanitarian Chief raises concerns over casualties and thousands of people fleeing fighting near Ethiopia border."
+        "published": "2026-12-30T05:07:00+00:00",
+        "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+        "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change."
       },
       {
-        "title": "Burnham should ensure 99% of people live within a mile of free community space, says thinktank",
+        "title": "Lebanon’s video game developers on a quest to remake their country",
         "source": "The Guardian",
-        "published": "2026-12-29T05:00:42+00:00",
-        "url": "https://www.theguardian.com/society/2026/dec/29/andy-burnham-10-year-plan-free-community-space",
-        "summary": "<p>People in England hit by ‘double whammy’ of ‘shrinking social worlds’, particularly in deprived areas, say experts</p><p>Andy Burnham’s pledge to reverse the “social vandalism” of austerity should ensure that 99% of people live within a mile of a library, youth club or green space, a leading thinktank has said.</p><p>The prime minister <a href=\"https://www.theguardian.com/politics/2026/dec/12/burnham-pledges-youth-clubs-libraries-and-green-spaces-for-deprived-english-towns\">promised</a> as part of his 10-year plan that England’s most deprived areas would have access to all three facilities by 2030, with every community getting them by 2036.</p> <a href=\"https://www.theguardian.com/society/2026/dec/29/andy-burnham-10-year-plan-free-community-space\">Continue reading...</a>"
+        "published": "2026-12-30T05:00:11+00:00",
+        "url": "https://www.theguardian.com/world/2026/dec/30/lebanon-video-game-developers-quest-remake-happily-never-after-al-zaim",
+        "summary": "<p>A new generation hopes to kickstart a Lebanese indie games industry – and help the world discover more about their beleaguered nation</p><p>A fog rolls over Beirut. The city’s downtown, usually thronged with traffic and joggers, is empty. A streetlight flickers, a monster moans – something is rotten in the heart of Beirut.</p><p>In another scene, a pixelated version of the Lebanese prime minister, Nawaf Salam, laughs while roadblocks, burning tyres and careening delivery drivers clog the streets. The sun is shining as crowds of protesters face off with the police.</p> <a href=\"https://www.theguardian.com/world/2026/dec/30/lebanon-video-game-developers-quest-remake-happily-never-after-al-zaim\">Continue reading...</a>"
       },
       {
-        "title": "Millions of UK televisions may stop working in 2038 owing to Y2K-style bug",
+        "title": "North Korea stole record $7bn in crypto in 2026, Seoul spy agency says",
+        "source": "Al Jazeera",
+        "published": "2026-12-30T04:59:25+00:00",
+        "url": "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says?traffic_source=rss",
+        "summary": "The record haul includes October’s Binance heist, as South Korea&#039;s spy agency warns of AI-driven attacks next year."
+      },
+      {
+        "title": "Sydney swelters ahead of cool change as BoM forecasts chilly ‘jacket’ weather for many on New Year’s Eve",
         "source": "The Guardian",
-        "published": "2026-12-29T05:00:40+00:00",
-        "url": "https://www.theguardian.com/technology/2026/dec/29/millions-of-uk-televisions-may-stop-working-in-2038-owing-to-y2k-style-bug",
-        "summary": "<p>Issue will affect devices that rely on DTT services such as Freeview, still popular in areas with slow broadband</p><p>Millions of televisions could stop working in 2038 because of two <a href=\"https://www.theguardian.com/technology/y2k\">Y2K-style bugs</a> in them.</p><p>The devices that may be affected are those used to watch digital terrestrial television (DTT) services such as Freeview, rather than streaming over the internet through broadband.</p> <a href=\"https://www.theguardian.com/technology/2026/dec/29/millions-of-uk-televisions-may-stop-working-in-2038-owing-to-y2k-style-bug\">Continue reading...</a>"
+        "published": "2026-12-30T04:36:50+00:00",
+        "url": "https://www.theguardian.com/australia-news/2026/dec/30/sydney-swelters-ahead-of-cool-change-as-bom-forecasts-chilly-jacket-weather-for-many-on-new-years-eve",
+        "summary": "<p>Bureau of Meteorology records 36.4C at Sydney’s Observatory Hill weather station at about 11am on Wednesday</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>Residents along Australia’s east coast are bracing for severe storms, driven by hot and humid air, that is providing “ample energy needed for thunderstorms”.</p><p>A cool change arrived in Sydney’s CBD about midday on Wednesday after temperatures had soared into the 30s. In far northern New South Wales, temperatures topped 40C, while they reached the mid-40s across much of Queensland.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/30/sydney-swelters-ahead-of-cool-change-as-bom-forecasts-chilly-jacket-weather-for-many-on-new-years-eve\">Continue reading...</a>"
       },
       {
-        "title": "Storm kills at least three on US East Coast, strands drivers in heavy snow",
+        "title": "At least 41 killed in truck crash in central Nigeria",
         "source": "Al Jazeera",
-        "published": "2026-12-29T04:38:17+00:00",
-        "url": "https://www.aljazeera.com/news/2026/12/29/storm-kills-at-least-three-on-us-east-coast-strands-drivers-in-heavy-snow?traffic_source=rss",
-        "summary": "A storm knocked down trees and power lines, with falling trees killing two people in Virginia and one in New York."
+        "published": "2026-12-30T04:05:12+00:00",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/at-least-41-killed-in-truck-crash-in-central-nigeria?traffic_source=rss",
+        "summary": "At least 41 people have been killed after a truck carrying livestock, goods and more than 100 people crashed."
       },
       {
-        "title": "UK watchdog warns consumers against sharing bank logins with AI agents",
-        "source": "Al Jazeera",
-        "published": "2026-12-29T03:57:13+00:00",
-        "url": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents?traffic_source=rss",
-        "summary": "The Financial Conduct Authority also warned tech firms they could face action if AI agents provide financial services."
-      },
-      {
-        "title": "US: Powerful storm kills several people on East Coast",
+        "title": "Russia attacks Kyiv ahead of New Year ceasefire",
         "source": "Deutsche Welle",
-        "published": "2026-12-29T03:53:00+00:00",
-        "url": "https://www.dw.com/en/us-powerful-storm-kills-several-people-on-east-coast/a-80311250?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "More than 1,750 flights were canceled and nearly 700,000 homes and businesses were left without power as a powerful storm engulfed the US East Coast."
+        "published": "2026-12-30T03:36:00+00:00",
+        "url": "https://www.dw.com/en/russia-attacks-kyiv-ahead-of-new-year-ceasefire/a-80318087?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "Russia struck the Ukrainian capital of Kyiv shortly after midnight. Three people were hurt, hours before a US-brokered two-day truce is set to start. One person was killed in the neighboring city of Boryspil."
       },
       {
-        "title": "Live: UN Security Council to hold emergency meeting on US strikes on Cuba",
+        "title": "Homes evacuated on Hawaii as fast-moving fire threatens neighbourhoods",
+        "source": "Sky News",
+        "published": "2026-12-30T03:35:00+00:00",
+        "url": "https://news.sky.com/story/homes-evacuated-on-hawaiis-big-island-as-fast-moving-brush-fire-threatens-neighbourhoods-13628563",
+        "summary": "Evacuation orders were given on Hawaii after a fast-moving brush fire burned more than 1,000 acres."
+      },
+      {
+        "title": "Opponents of Congo President released from 20 year prison sentence",
         "source": "France 24",
-        "published": "2026-12-29T02:48:54+00:00",
-        "url": "https://www.france24.com/en/americas/20261229-live-un-security-council-to-hold-emergency-meeting-on-us-strikes-on-cuba",
-        "summary": "An emergency UN Security Council meeting over the US strikes on Cuba ordered by President Donald Trump will take place on Tuesday morning, the Russian Mission to the United Nations said. World leaders have urged Trump to avoid future strikes on the island nation, with protests taking place in cities across the globe. Follow our liveblog for the latest updates."
+        "published": "2026-12-30T02:12:03+00:00",
+        "url": "https://www.france24.com/en/africa/20261230-opponents-of-congo-president-released-from-20-year-prison-sentence",
+        "summary": "Two leading opponents of Republic of Congo President Denis Sassou Nguesso were released from prison on Tuesday after serving years behind bars, their lawyer said. Former general Jean-Marie Michel Mokoko and opposition figure André Okombi Salissa were each sentenced to 20 years in prison."
       },
       {
-        "title": "Brazil, Canada and Mexico urge US to halt further strikes on Cuba",
-        "source": "France 24",
-        "published": "2026-12-29T02:25:03+00:00",
-        "url": "https://www.france24.com/en/americas/20261229-brazil-canada-and-mexico-urge-us-to-halt-further-strikes-on-cuba",
-        "summary": "Brazil, Canada and Mexico called on the United States on Monday to avoid further military action against Cuba, urging Washington to respect the island's sovereignty and pursue diplomacy after President Donald Trump announced a strike on a Havana naval shipyard."
-      },
-      {
-        "title": "Cubans in Florida rejoice, see glimmer of hope in US strike",
-        "source": "NPR",
-        "published": "2026-12-28T23:12:47+00:00",
-        "url": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
-        "summary": "Hundreds of Cubans gathered in the streets of Little Havana in Miami to celebrate the U.S. attack on a military installation in Cuba. Many in the diaspora have long despaired that the U.S. has not taken more steps to bring down the Communist-led government."
+        "title": "US: F-16 fighter jets collide on tarmac of Arizona airport",
+        "source": "Deutsche Welle",
+        "published": "2026-12-30T01:00:00+00:00",
+        "url": "https://www.dw.com/en/us-f-16-fighter-jets-collide-on-tarmac-of-arizona-airport/a-80317757?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "The F-16 jets, which belong to the Taiwanese Air Force, were in Arizona for training exercises. Both pilots escaped without apparent injuries."
       }
     ],
     "sport": [
       {
-        "title": "Australia v New Zealand: third men’s Test, day four – live",
+        "title": "Australia v New Zealand: third men’s Test, day five – live",
         "source": "The Guardian Sport",
-        "published": "2026-12-29T05:24:52+00:00",
-        "url": "https://www.theguardian.com/sport/live/2026/dec/29/australia-v-new-zealand-third-test-boxing-day-four-cricket-mcg-live-updates",
-        "summary": "<ul><li><p>Updates from the Boxing Day Test at the MCG</p></li><li><p>Get our cricket newsletter <a href=\"https://www.theguardian.com/sport/2016/aug/18/sign-up-to-the-spin\">The Spin</a> | Get in touch with <a href=\"mailto:martin.pegan@theguardian.com\">an email</a></p></li></ul><p><strong>141st over: New Zealand 359-8 (Smith 35, Jamieson 9) </strong>Green is having a decent morning with the ball. Bowls a good yorker that almost sneaks through, then takes an outside edge that bounces to slip. Needs another slice of luck from somewhere. Four singles from this over.</p><p><strong>140th over: New Zealand 355-8 (Smith 33, Jamieson 7) </strong>A couple of short ones, Jamieson stepping across and swishing past the ball from Cummins, then ducking the next. But when Cummins pitches up, Jamieson just stands tall and whomps a drive over long on for six. The only scoring shot from the over.</p> <a href=\"https://www.theguardian.com/sport/live/2026/dec/29/australia-v-new-zealand-third-test-boxing-day-four-cricket-mcg-live-updates\">Continue reading...</a>"
+        "published": "2026-12-30T05:05:48+00:00",
+        "url": "https://www.theguardian.com/sport/live/2026/dec/30/australia-v-new-zealand-third-test-boxing-day-five-cricket-mcg-live-updates",
+        "summary": "<ul><li><p>Updates from the Boxing Day Test at the MCG</p></li><li><p>Get our cricket newsletter <a href=\"https://www.theguardian.com/sport/2016/aug/18/sign-up-to-the-spin\">The Spin</a> | Get in touch with <a href=\"mailto:martin.pegan@theguardian.com\">an email</a></p></li></ul><p><strong>82nd over: Australia 242-5 (Smith 69, Carey 1) </strong>Kyle Jamieson from the southern end, and he hits Smith! Such nasty bounce he can get with his height. First of the over is short and Smith rides that bounce well, but the second cuts off the seam and smashes the batter’s glove. Smith waves his hand in pain, but is soon back over his bat. He often has problems with this sort of bounce – it’s reminiscent of him playing Morne Morkel. And his decision-making often gets scrambled after being hit. Here, he leans away and pummels the next ball through midwicket. That short one doesn’t get up, but Smith picks it. This is the pattern, players bounce him and he can’t help playing big attacking shots, and not long afterwards he gets out. Needs to find some way to stay in the zone, there’s a series riding on it.</p><p>The lead is 96.</p> <a href=\"https://www.theguardian.com/sport/live/2026/dec/30/australia-v-new-zealand-third-test-boxing-day-five-cricket-mcg-live-updates\">Continue reading...</a>"
       },
       {
-        "title": "The Welshman trying to improve world's second-worst team",
+        "title": "'Be careful what you wish for' - Moyes warns fans",
         "source": "BBC Sport",
-        "published": "2026-12-29T04:45:25+00:00",
-        "url": "https://www.bbc.co.uk/sport/football/articles/ck240vvmr5dpo?at_medium=RSS&at_campaign=rss",
-        "summary": "After working at numerous academies in the UK, 30-year-old Ewan Gunter is trying to develop football on the Caribbean island of Anguilla."
+        "published": "2026-12-29T23:54:57+00:00",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cx2441d42r52o?at_medium=RSS&at_campaign=rss",
+        "summary": "Everton boss David Moyes warns fans to be \"careful what you wish for\" after they voiced their frustration at the club's recent poor run of form."
       },
       {
-        "title": "Body found in search for missing Hawthorn AFL player Jarman Impey after boat capsizes",
+        "title": "'A big struggle' - MVG drops out of world's top 16 after shock early exit",
+        "source": "Sky Sports",
+        "published": "2026-12-29T23:54:00+00:00",
+        "url": "https://www.skysports.com/darts/live-blog/12040/13627295/world-darts-championship-live-latest-scores-highlights-with-michael-van-gerwen-beau-greaves-and-luke-littler-in-action-at-alexandra-palace",
+        "summary": ""
+      },
+      {
+        "title": "Championship roundup: 10-man Burnley end 437-day wait for home league win",
         "source": "The Guardian Sport",
-        "published": "2026-12-29T01:35:27+00:00",
-        "url": "https://www.theguardian.com/australia-news/2026/dec/29/missing-man-boat-capsize-murray-river-torrumbarry-victoria-nsw-border-ntwnfb",
-        "summary": "<ul><li><p>NSW police locate body of man believed to be 31-year-old player</p></li><li><p>AFL working with club and relevant authorities to support family</p></li><li><p><strong>Warning: </strong><em>This article contains references to an Indigenous Australian believed to have died</em></p></li></ul><p>A man’s body has been found in the search for AFL player Jarman Impey, who had been missing following a boating accident on the Murray River.</p><p>Emergency services were called to the river at Torrumbarry, in Victoria’s far north, at about 6.15pm on Monday after reports four men had fallen into the water after a boating incident, with one failing to resurface.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/29/missing-man-boat-capsize-murray-river-torrumbarry-victoria-nsw-border-ntwnfb\">Continue reading...</a>"
+        "published": "2026-12-29T23:53:50+00:00",
+        "url": "https://www.theguardian.com/football/2026/dec/29/championship-roundup-10-man-burnley-end-437-day-wait-for-home-league-win",
+        "summary": "<ul><li><p>Clarets win at home in 2026 at final time of asking</p></li><li><p>Preston still bottom despite thrashing West Brom 6-0</p></li></ul><p>Max Alleyne ended <strong>Burnley</strong>’s 437-day wait for a home league victory as they overcame the sending-off of their captain, Josh Cullen, to beat <strong>Lincoln</strong> 1-0.</p><p>The on-loan Manchester City defender, 21, scored his first career league goal in the 66th minute, driving in from the edge of the penalty area after Adam Reach had failed to clear Oliver Sonne’s left-wing cross with any conviction.</p> <a href=\"https://www.theguardian.com/football/2026/dec/29/championship-roundup-10-man-burnley-end-437-day-wait-for-home-league-win\">Continue reading...</a>"
       },
       {
-        "title": "Highlights: Gurney produces epic comeback to stun World No 2 Van Veen!",
+        "title": "'My own fault' - Greaves takes positives from 'massive' Worlds run",
         "source": "Sky Sports",
-        "published": "2026-12-28T23:42:00+00:00",
-        "url": "https://www.skysports.com/watch/video/13628227/highlights-daryl-gurney-stuns-gian-van-veen-with-epic-comeback-at-world-championships",
-        "summary": "Highlights of Daryl Gurney's epic comeback against Gian van Veen in the third round of the World Darts Championship at Alexandra Palace."
+        "published": "2026-12-29T23:51:00+00:00",
+        "url": "https://www.skysports.com/darts/news/12040/13628356/beau-greaves-takes-positives-from-massive-world-darts-championship-run-it-was-my-own-fault",
+        "summary": "While Beau Greaves could not build on her history-making run to the last 16 of the World Darts Championship, she remains proud of her \"massive\" achievement."
       },
       {
-        "title": "O'Sullivan beaten in thrilling British Seniors Open final",
-        "source": "Sky Sports",
-        "published": "2026-12-28T23:20:00+00:00",
-        "url": "https://www.skysports.com/snooker/news/12040/13628201/ronnie-osullivan-beaten-by-joe-perry-in-thrilling-british-seniors-open-snooker-final",
-        "summary": "Ronnie O'Sullivan suffered a nail-biting 7-5 defeat to Joe Perry in the final of the British Seniors Open on Monday."
-      },
-      {
-        "title": "Second seed Van Veen out after superb Gurney comeback",
+        "title": "Cross ends Greaves' dream run as Littler marches on",
         "source": "BBC Sport",
-        "published": "2026-12-28T23:10:35+00:00",
-        "url": "https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o?at_medium=RSS&at_campaign=rss",
-        "summary": "Second seed Gian van Veen is out of the PDC World Championship after a stunning comeback by 31st seed Daryl Gurney."
+        "published": "2026-12-29T23:45:50+00:00",
+        "url": "https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo?at_medium=RSS&at_campaign=rss",
+        "summary": "Rob Cross produces stunning display to end Beau Greaves' World Darts Championship run as Luke Littler makes the quarter-finals and Michael van Gerwen suffers a shock early exit."
       }
     ],
     "tech_science": [
       {
-        "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+        "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
         "source": "TechCrunch",
-        "published": "2026-12-28T22:30:28+00:00",
-        "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch",
-        "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats."
+        "published": "2026-12-30T00:02:26+00:00",
+        "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture",
+        "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going."
       },
       {
-        "title": "Can a word-guessing game keep AI under control?",
+        "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+        "source": "The Verge",
+        "published": "2026-12-29T23:24:45+00:00",
+        "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+        "summary": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (LNG) used for electricity and heating, and nearly all of it leaves from the Gulf Coast and passes near Cuba. The [&#8230;]"
+      },
+      {
+        "title": "We dug, we pestered, we published: our favorite scoops of 2026",
         "source": "TechCrunch",
-        "published": "2026-12-28T21:27:00+00:00",
-        "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
-        "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds."
+        "published": "2026-12-29T23:23:56+00:00",
+        "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026",
+        "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech."
       },
       {
-        "title": "Trump's attempts to prop up coal aren't working",
-        "source": "Ars Technica",
-        "published": "2026-12-28T21:06:04+00:00",
-        "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working",
-        "summary": "Coal is down over 6% from a year ago, with wind and solar still expanding."
-      },
-      {
-        "title": "The Truth About Cuba’s ‘Dangerous’ Drone Program",
-        "source": "WIRED",
-        "published": "2026-12-28T20:11:43+00:00",
-        "url": "https://www.wired.com/story/the-truth-about-cubas-dangerous-drone-program",
-        "summary": "Experts say images shared by the Trump administration show UAVs with limited capabilities and ranges—including what appears to be a $200 hobbyist drone from China."
-      },
-      {
-        "title": "Scientists turned fish cells into lasers",
-        "source": "Ars Technica",
-        "published": "2026-12-28T19:35:02+00:00",
-        "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers",
-        "summary": "No word on whether the fish were ill-tempered, before or after the lasers."
-      },
-      {
-        "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+        "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
         "source": "The Verge",
-        "published": "2026-12-28T17:16:06+00:00",
-        "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
-        "summary": "If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are once again selling the 42mm, GPS-enabled Apple Watch Series 12 for $299 ($100 off), which is its best price [&#8230;]"
+        "published": "2026-12-29T22:44:41+00:00",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+        "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards. Humans are so [&#8230;]"
       },
       {
-        "title": "Everything We Know About the US Attack on Cuba",
+        "title": "Politics overrules personal experience: partisanship and antidepressants",
+        "source": "Ars Technica",
+        "published": "2026-12-29T20:41:40+00:00",
+        "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants",
+        "summary": "Reading people info on RFK Jr.'s statements makes an existing polarization worse."
+      },
+      {
+        "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
+        "source": "Ars Technica",
+        "published": "2026-12-29T18:10:01+00:00",
+        "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel",
+        "summary": "Five out of six times, the egg (including the yolk) was still intact after impact."
+      },
+      {
+        "title": "Dell XPS 13 vs. Surface Laptop: Two Excellent Laptops, Compared",
         "source": "WIRED",
-        "published": "2026-12-28T16:53:15+00:00",
-        "url": "https://www.wired.com/story/everything-we-know-about-the-us-attack-on-cuba",
-        "summary": "Washington says it destroyed an arsenal of drones that threatened its territory; Cuba denies having weapons capable of attacking the United States and has severed diplomatic relations."
+        "published": "2026-12-29T12:00:00+00:00",
+        "url": "https://www.wired.com/story/dell-xps-13-vs-surface-laptop",
+        "summary": "I've reviewed multiple versions of the XPS 13 and Surface Laptop, and they repeatedly are at the top of my list for recommendations. Here’s how these two excellent laptops compare."
       },
       {
-        "title": "Springer Nature’s websites have been offline for days after a cyberattack",
-        "source": "The Verge",
-        "published": "2026-12-28T15:46:39+00:00",
-        "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
-        "summary": "Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports. Springer Nature said in a LinkedIn post on Friday that it had \"proactively suspended some systems\" while it investigated the cybersecurity incident, noting that \"there is currently no [&#8230;]"
+        "title": "iFixit’s Workbench Is a Repair Shop on Your Phone",
+        "source": "WIRED",
+        "published": "2026-12-29T12:00:00+00:00",
+        "url": "https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone",
+        "summary": "The repair-focused organization offers a new way to track everything you might one day need to fix—and keep it all maintained."
       }
     ],
     "spanish_news": [
       {
-        "title": "Ataque de EE UU a Cuba, en vivo | El embajador estadounidense ante la ONU defiende la acción y dice que La Habana fue advertida",
+        "title": "20 regalos de One Piece para sorprender en Reyes a cualquier seguidor de Luffy y su tripulación",
         "source": "El País",
-        "published": "2026-12-29T05:25:17+00:00",
-        "url": "https://elpais.com/america/2026-12-29/ataque-de-ee-uu-a-cuba-en-vivo.html",
-        "summary": "Díaz-Canel avisa de que no renunciarán a su derecho a defenderse"
+        "published": "2026-12-30T05:15:00+00:00",
+        "url": "https://elpais.com/escaparate/estilo-de-vida/regalos-one-piece-para-reyes.html",
+        "summary": "Una amplia selección de artículos e ideas prácticas inspiradas en el universo de Eiichiro Oda tanto para lectores veteranos del manga como para seguidores de la serie"
       },
       {
-        "title": "Los mejores regalos para hombre de última hora que puedes recibir antes del 6 de enero",
+        "title": "Cómo Marco Rubio, hijo de migrantes cubanos, influye en la dura política de Trump hacia América Latina",
+        "source": "BBC Mundo",
+        "published": "2026-12-30T04:58:22+00:00",
+        "url": "https://www.bbc.com/mundo/articles/cwlyyr1grdg5o?at_medium=RSS&at_campaign=rss",
+        "summary": "Marco Rubio fue en su momento uno de los principales críticos del presidente Trump. Ahora, como secretario de Estado, tiene la tarea de intentar negociar con Cuba."
+      },
+      {
+        "title": "El mundo no empeora, mejora: 42 buenas noticias para empezar 2027 con optimismo",
         "source": "El País",
-        "published": "2026-12-29T05:15:00+00:00",
-        "url": "https://elpais.com/escaparate/estilo-de-vida/regalos-navidad-hombre-antes-de-reyes.html",
-        "summary": "Seis ideas disponibles en Amazon para acertar sin complicaciones cuando queda poco margen antes de que lleguen los Reyes Magos"
+        "published": "2026-12-30T04:30:01+00:00",
+        "url": "https://elpais.com/actualidad/newsletter-kiko-llaneras/2026-12-30/el-mundo-no-empeora-mejora-42-buenas-noticias-para-empezar-2027-con-optimismo.html",
+        "summary": "Una lista con datos positivos para el año nuevo, en la ‘newsletter’ de Kiko Llaneras"
       },
       {
-        "title": "El ataque a Cuba dispara la tensión internacional",
+        "title": "Vivienda: priorizar el derecho residencial en Balears",
         "source": "Última Hora",
-        "published": "2026-12-29T03:48:01+00:00",
-        "url": "https://www.ultimahora.es/opinion/editorial/2026/12/29/2778481/ataque-cuba-dispara-tension-internacional-1.html",
-        "summary": "Cuba vuelve a situarse en el centro de una crisis internacional de consecuencias imprevisibles. El ataque de Estados Unidos abre un escenario de enorme incertidumbre para un país que lleva décadas atrapado en una profunda crisis económica, política y social. La tensión entre Washington y La Habana amenaza con añadir un nuevo capítulo de inestabilidad a una historia que ya acumula demasiados enfrentamientos. La prudencia debería imponerse a la tentación de convertir este episodio en una demostración de fuerza. Nadie puede ignorar los problemas de un régimen que lleva demasiado tiempo instalado en el poder, ni las dificultades y la falta de libertades que soporta la población cubana. Pero tampoco cabe confundir el rechazo a un sistema político con la justificación de una intervención militar. Los ciudadanos, que llevan años pagando las consecuencias de una situación asfixiante, serían también quienes más sufrirían una escalada del conflicto."
+        "published": "2026-12-30T03:48:01+00:00",
+        "url": "https://www.ultimahora.es/opinion/editorial/2026/12/30/2779169/vivienda-priorizar-derecho-residencial-balears.html",
+        "summary": "Los datos del Observatori de l’Habitatge de Balears no son una estadística más; son el retrato crudo de una expulsión silenciosa. En los últimos quince años, más de la mitad de las viviendas compradas en el archipiélago –un 51,5 por cien, exactamente 81.304 operaciones– han acabado en manos de extranjeros y sociedades mercantiles. Frente a ellos, los ciudadanos españoles que adquieren una casa a título particular quedan relegados a una minoría. El último balance anual confirma un mercado residencial a dos velocidades donde el salario local ya no compite. El desglose territorial evidencia una brecha acusada. Mientras Eivissa (57,6 por cien) y Formentera (55,2 por cien) lideran la presión foránea y societaria, Menorca resiste como la excepción relativa con un 29,5 por cien, aunque la tendencia también allí avanza. Al bajar al detalle municipal salta la alarma: en Santanyí, casi nueve de cada diez compras (el 86,8 por cien) escapan ya al particular nacional, y en plazas clave como Andratx, Calvià o Capdepera tres de cada cuatro operaciones siguen idéntico camino."
       },
       {
-        "title": "Invierno al estilo chino",
+        "title": "El Ico, a los policías nacionales: «Me vais a tener que partir los dedos para reseñarme»",
         "source": "Última Hora",
-        "published": "2026-12-29T03:48:01+00:00",
-        "url": "https://www.ultimahora.es/noticias/sociedad/2026/12/29/2778459/invierno-estilo-chino.html",
-        "summary": "Como es sabido, nuestra Navidad no es ni más ni menos que una adaptación sincrética del cristianismo a la antiquísima celebración pagana del solsticio de invierno. Antes que Jesucristo, fueron Mitra, Helios, Ra, Sol Invictus o Surya los dioses que representaron, en el hemisferio norte, al astro solar que renace el 25 de diciembre tras la noche más larga del año, recomenzando el ciclo anual."
+        "published": "2026-12-30T03:48:01+00:00",
+        "url": "https://www.ultimahora.es/sucesos/ultimas/2026/12/30/2779103/ico-policias-nacionales-vais-tener-partir-dedos-para-resenarme.html",
+        "summary": "El Ico se negó a ser reseñado este lunes después de ser detenido por la Policía Nacional por apuñalar con un destornillador al dueño de un bar de Pere Garau tras intentar robarle. El hijo de La Paca rechazó que le tomaran las huellas tanto en el turno de la mañana como en el primero de la tarde, a las 15.00 horas."
       },
       {
-        "title": "\"Trump está haciendo lo que ningún presidente hizo\": el exilio cubano en Miami celebra el ataque de EE.UU. a Cuba pese a las dudas sobre lo que viene",
+        "title": "La ansiedad y los temores de los cubanos ante lo que podría suceder tras los ataques de EE.UU. en La Habana",
         "source": "BBC Mundo",
-        "published": "2026-12-29T01:47:01+00:00",
-        "url": "https://www.bbc.com/mundo/articles/cmj667eg620wo?at_medium=RSS&at_campaign=rss",
-        "summary": "La Pequeña Habana de Miami se llenó este lunes de personas que celebraron el ataque que EE.UU. lanzó contra Cuba esta madrugada. Sin embargo, también se oyeron que expresaron su rechazo a una guerra en la isla."
-      },
-      {
-        "title": "Qué dicen los expertos sobre la supuesta amenaza de los drones de Cuba a EE.UU. (y cuál es la capacidad militar de la isla)",
-        "source": "BBC Mundo",
-        "published": "2026-12-28T22:58:02+00:00",
-        "url": "https://www.bbc.com/mundo/articles/c65yyv12n15no?at_medium=RSS&at_campaign=rss",
-        "summary": "Estados Unidos asegura haber destruido un programa de armamento ofensivo cubano, pero los expertos cuestionan el alcance de la amenaza y destacan el deterioro de las Fuerzas Armadas de la isla."
+        "published": "2026-12-30T03:14:55+00:00",
+        "url": "https://www.bbc.com/mundo/articles/cmwyyd25ljdro?at_medium=RSS&at_campaign=rss",
+        "summary": "El ataque estadounidense a un astillero en La Habana ha generado incertidumbre entre los cubanos sobre lo que sucederá a continuación."
       }
     ]
   }
