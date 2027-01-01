@@ -1,264 +1,264 @@
 {
-  "edition_date": "2026-12-31",
-  "generated_at": "2026-12-31T05:21:41.349733+00:00",
+  "edition_date": "2027-01-01",
+  "generated_at": "2027-01-01T05:23:20.860657+00:00",
   "timezone": "Europe/Madrid",
   "weather": {
     "location": "Inca, Mallorca",
     "provider": "Open-Meteo",
     "current": {
-      "temperature_c": 9.1,
-      "humidity_percent": 94,
+      "temperature_c": 3.3,
+      "humidity_percent": 95,
       "weather_code": 3,
-      "wind_speed_kmh": 6.3
+      "wind_speed_kmh": 3.7
     },
     "forecast": [
       {
-        "date": "2026-12-31",
-        "weather_code": 3,
-        "temperature_max_c": 16.4,
-        "temperature_min_c": 8.1,
-        "precipitation_probability": 0
-      },
-      {
         "date": "2027-01-01",
-        "weather_code": 45,
-        "temperature_max_c": 14.7,
-        "temperature_min_c": 0.3,
-        "precipitation_probability": 0
+        "weather_code": 3,
+        "temperature_max_c": 15.5,
+        "temperature_min_c": 2.9,
+        "precipitation_probability": 3
       },
       {
         "date": "2027-01-02",
-        "weather_code": 3,
-        "temperature_max_c": 17.1,
-        "temperature_min_c": 10.8,
-        "precipitation_probability": 18
+        "weather_code": 61,
+        "temperature_max_c": 17.7,
+        "temperature_min_c": 11.7,
+        "precipitation_probability": 40
       },
       {
         "date": "2027-01-03",
-        "weather_code": 80,
-        "temperature_max_c": 11.4,
+        "weather_code": 3,
+        "temperature_max_c": 13.0,
+        "temperature_min_c": 7.8,
+        "precipitation_probability": 28
+      },
+      {
+        "date": "2027-01-04",
+        "weather_code": 61,
+        "temperature_max_c": 12.7,
         "temperature_min_c": 4.1,
-        "precipitation_probability": 48
+        "precipitation_probability": 10
       }
     ]
   },
   "sections": {
     "world": [
       {
-        "title": "Chinese engines are powering new wave of Russian drones, experts say",
+        "title": "UK bans sale of cigarettes and other tobacco products to anyone born after 2008",
         "source": "The Guardian",
-        "published": "2026-12-31T05:00:43+00:00",
-        "url": "https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine",
-        "summary": "<p>Many of latest jet-powered drones wreaking havoc in Ukraine appear to include Chinese dual-use technologies</p><p>A new generation of jet-powered drones wreaking havoc on Ukraine are powered by engines that mostly come from China, according to experts.</p><p>Russia’s latest model of <a href=\"https://www.theguardian.com/world/2026/sep/24/ukraine-russia-war-long-range-air-war-arms-race\">attack drone</a> can reach speeds of up to 370mph (600km/h), making it <a href=\"https://www.theguardian.com/world/2026/sep/11/russia-kyiv-petrol-stations-jet-powered-drones-ukraine\">extremely difficult</a> for <a href=\"https://www.theguardian.com/world/2026/oct/11/volunteers-protecting-kyiv-new-jet-powered-drones\">Ukraine’s air defences</a> to intercept.</p> <a href=\"https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine\">Continue reading...</a>"
+        "published": "2027-01-01T05:00:10+00:00",
+        "url": "https://www.theguardian.com/society/2027/jan/01/uk-new-smoking-tobacco-ban-sales-anyone-born-after-2008",
+        "summary": "<p>Health leaders and politicians hail landmark law designed to create country’s first smoke-free generation</p><p>The UK has permanently banned the sale or supply of cigarettes to anyone born after 2008 in a landmark moment for public health, becoming only the second country in the world to launch a generational ban on tobacco sales.</p><p>On Friday, it became illegal to sell cigarettes and other tobacco products, herbal smoking products and cigarette papers to anyone born on or after 1 January 2009. The move, <a href=\"https://www.theguardian.com/society/2026/apr/21/bill-banning-people-born-after-2008-from-buying-tobacco-clears-uk-parliament\">approved by parliament last April</a>, aims to create the nation’s first “smoke-free generation”.</p> <a href=\"https://www.theguardian.com/society/2027/jan/01/uk-new-smoking-tobacco-ban-sales-anyone-born-after-2008\">Continue reading...</a>"
       },
       {
-        "title": "Tens of thousands of minority Arabs flee Niger ahead of mass expulsion order",
+        "title": "Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027",
         "source": "The Guardian",
-        "published": "2026-12-31T05:00:42+00:00",
-        "url": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order",
-        "summary": "<p>Ruling junta’s ‘unlawful’ order could leave Mahamid nomads stateless, say rights groups</p><p>Tens of thousands of Arab nomads have fled Niger ahead of a 31 December deadline for them to leave the country over alleged support for jihadists.</p><p>The interior minister, Gen Mohamed Toumba, announced the expulsion of the Mahamid Arabs in April, alleging that some of them were supporting armed groups operating in the Lake Chad basin.</p> <a href=\"https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order\">Continue reading...</a>"
+        "published": "2027-01-01T05:00:10+00:00",
+        "url": "https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy",
+        "summary": "<p>The consensus is optimistic, but some believe a belligerent White House and uncertainty over AI could mean a painful crash for the global economy</p><p>The coming year will bring steady global growth, disinflation and a soft landing for the AI boom in the US. As the global economy remains relatively resilient, central banks will raise interest rates further and stock markets will climb as corporate profits rise.</p><p>This is the consensus view from financial experts. But it may not be that simple. After all, as Charles-Henry Monchau, the chief investment officer of Syz Group, points out: “A year ago, few forecasters had the strait of Hormuz closing in their scenarios.”</p> <a href=\"https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy\">Continue reading...</a>"
       },
       {
-        "title": "Iran media broadcasts video that depicts Trump's assassination",
-        "source": "Sky News",
-        "published": "2026-12-31T04:41:00+00:00",
-        "url": "https://news.sky.com/story/iran-media-broadcasts-video-that-depicts-trumps-assassination-13628818",
-        "summary": "Iranian state media has broadcast a video that depicts Donald Trump being assassinated."
+        "title": "The year ahead: What the world can expect in 2027",
+        "source": "NPR",
+        "published": "2027-01-01T05:00:00+00:00",
+        "url": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027",
+        "summary": "2026 began with a dramatic U.S. military operation in Venezuela, ending Nicolás Maduro's presidency. It closed with another U.S. military intervention in Latin America, this time targeting Cuba. As a new year begins, what's next for the world?"
       },
       {
-        "title": "Trump signs legislation to ban Chinese cars from US market",
-        "source": "BBC World",
-        "published": "2026-12-31T04:30:42+00:00",
-        "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-        "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs."
-      },
-      {
-        "title": "Starting from nothing: How displaced Yemenis are rebuilding their lives",
+        "title": "California Supreme Court blocks Newsom’s bid to commute all death sentences",
         "source": "Al Jazeera",
-        "published": "2026-12-31T04:28:35+00:00",
-        "url": "https://www.aljazeera.com/news/2026/12/31/starting-from-nothing-how-displaced-yemenis-are-rebuilding-their-lives?traffic_source=rss",
-        "summary": "Displacement crisis worsens as host communities lack resources to support families fleeing Yemen&#039;s escalating conflict."
+        "published": "2027-01-01T04:47:57+00:00",
+        "url": "https://www.aljazeera.com/news/2027/1/1/california-supreme-court-blocks-newsoms-bid-to-commute-all-death-sentences?traffic_source=rss",
+        "summary": "Outgoing governor sought to commute the sentences of all 548 prisoners."
       },
       {
-        "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+        "title": "Trump raises US auto tariffs on Canada in trade war escalation",
         "source": "BBC World",
-        "published": "2026-12-31T04:03:45+00:00",
-        "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-        "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city."
+        "published": "2027-01-01T04:10:27+00:00",
+        "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+        "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China."
       },
       {
-        "title": "'Wallace & Gromit' creator Nick Park knighted by King Charles",
-        "source": "Deutsche Welle",
-        "published": "2026-12-31T03:40:00+00:00",
-        "url": "https://www.dw.com/en/wallace-gromit-creator-nick-park-knighted-by-king-charles/a-80323555?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "Oscar-winning animator Nick Park is famous for the stop-motion shorts and feature films about cheese-obsessed inventor Wallace and his loyal dog Gromit."
+        "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+        "source": "BBC World",
+        "published": "2027-01-01T02:52:11+00:00",
+        "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+        "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding."
       },
       {
-        "title": "Microsoft boss reveals his 15 AI predictions for next year",
-        "source": "Sky News",
-        "published": "2026-12-31T03:14:00+00:00",
-        "url": "https://news.sky.com/story/critical-infrastructure-will-be-attacked-in-2027-microsoft-ai-exec-warns-13628808",
-        "summary": "Artificial intelligence will cause a \"major loss of control incident\" next year, Microsoft's AI chief has warned - and has described the rapid development in the technology as \"the greatest challenge our species has ever faced\"."
-      },
-      {
-        "title": "Israeli president condemns racist attacks against Arab minority",
+        "title": "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes",
         "source": "Al Jazeera",
-        "published": "2026-12-31T03:05:58+00:00",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/israeli-president-condemns-racist-attacks-against-arab-minority?traffic_source=rss",
-        "summary": "Israeli President, Isaac Herzog, condemned racist attacks against  Palestinian citizens of Israel."
+        "published": "2027-01-01T02:47:11+00:00",
+        "url": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss",
+        "summary": "North Korean leader backs Havana after US attack and praises advances in Pyongyang’s missile defence capabilities."
       },
       {
-        "title": "France under 'unprecedented' wave of AI-powered cyberattacks — PM",
-        "source": "Deutsche Welle",
-        "published": "2026-12-31T01:31:00+00:00",
-        "url": "https://www.dw.com/en/france-under-unprecedented-wave-of-ai-powered-cyberattacks-pm/a-80323519?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "AI was enabling cyberattacks on an \"industrial scale,\" according to French Prime Minister Sebastien Lecornu. The latest targets were the websites of the French National Assembly and a page on parliamentary elections."
+        "title": "Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain",
+        "source": "NPR",
+        "published": "2026-12-31T23:16:36+00:00",
+        "url": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval",
+        "summary": "A Trump-friendly planning commission approved his D.C. golf course plans in a 7 to 4 New Year's Eve vote. But the controversial project is still blocked by a federal judge."
+      },
+      {
+        "title": "Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
+        "source": "France 24",
+        "published": "2026-12-31T21:51:20+00:00",
+        "url": "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire",
+        "summary": "Russia and Ukraine swapped 350 prisoners of war each on Thursday, completing the latest stage of the largest exchange since the start of the war, even as they accused each other of violating a 48-hour New Year ceasefire that appeared to be largely holding despite reports of a deadly drone strike in Ukraine's Kharkiv."
+      },
+      {
+        "title": "Trump 'briefed that Cuban drones could target his Florida estate'",
+        "source": "Sky News",
+        "published": "2026-12-31T21:22:00+00:00",
+        "url": "https://news.sky.com/story/trump-claims-he-was-briefed-that-cuban-drones-could-target-his-florida-estate-13628984",
+        "summary": "Donald Trump said he was briefed, ahead of the US strike on Cuba, that its drones could target his Mar-a-Lago estate in Florida - the site of December's G20 summit of world leaders."
       }
     ],
     "sport": [
       {
-        "title": "A sliding doors moment - so will the real Liverpool now stand up?",
-        "source": "BBC Sport",
-        "published": "2026-12-31T00:58:09+00:00",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo?at_medium=RSS&at_campaign=rss",
-        "summary": "Tyrone Mings' red card helps Liverpool to an improbable 5-2 comeback win at Aston Villa - but concerns remain over their persistent flaws."
-      },
-      {
-        "title": "Kilmarnock 2-1 Falkirk",
-        "source": "Sky Sports",
-        "published": "2026-12-31T00:21:00+00:00",
-        "url": "https://www.skysports.com/watch/video/13628809/kilmarnock-2-1-falkirk-scottish-premiership-highlights",
-        "summary": "Watch Premiership highlights from Scottish Premiership match between Kilmarnock and Falkirk"
-      },
-      {
-        "title": "Aberdeen 1-1 Motherwell",
-        "source": "Sky Sports",
-        "published": "2026-12-31T00:10:00+00:00",
-        "url": "https://www.skysports.com/watch/video/13628804/aberdeen-1-1-motherwell-scottish-premiership-highlights",
-        "summary": "Watch the highlights from the Scottish Premiership match between Aberdeen and Motherwell."
-      },
-      {
-        "title": "Who has made Troy's Premier League team of the week?",
-        "source": "BBC Sport",
-        "published": "2026-12-31T00:09:06+00:00",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cmq55wzx0vgyo?at_medium=RSS&at_campaign=rss",
-        "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?"
-      },
-      {
-        "title": "Gary Anderson’s vintage display sets up blockbuster clash with Ross Smith",
+        "title": "Niche sports are what the Olympics is all about – so please don’t cut them from the 2032 Games | Joe Hinchliffe",
         "source": "The Guardian Sport",
-        "published": "2026-12-30T23:58:07+00:00",
-        "url": "https://www.theguardian.com/sport/2026/dec/30/darts-world-championship-anderson-gurney-gilding-schindler-smith-bunting-humphries-wattimena",
-        "summary": "<ul><li><p>Anderson routs Gurney; Smith’s 170 finish sinks Bunting</p></li><li><p>Humphries, Gilding, Joyce and Soutar reach last eight</p></li></ul><p>Gary Anderson kept alive his bid to become the oldest ever PDC world champion, breezing past Daryl Gurney 4-0 to set up a blockbuster quarter-final against Ross Smith.</p><p>The 56-year-old Anderson, victorious here in 2015 and 2016, lost only three legs in another dominant display at Alexandra Palace. Gurney had stunned the No 2 seed, Gian van Veen, in the previous round but had no answer to Anderson, who hit eight 180s and averaged 100.82 to his opponent’s 93.98.</p> <a href=\"https://www.theguardian.com/sport/2026/dec/30/darts-world-championship-anderson-gurney-gilding-schindler-smith-bunting-humphries-wattimena\">Continue reading...</a>"
+        "published": "2027-01-01T00:07:01+00:00",
+        "url": "https://www.theguardian.com/commentisfree/2027/jan/01/please-dont-cut-niche-sports-from-the-olympics-2032-brisbane-games",
+        "summary": "<p>When else are you going to develop a sudden interest in modern pentathlon, rhythmic gymnastics or slalom paddle?</p><p>To begin, a confession: I had no idea what modern pentathlon was until I looked it up just now. This, however, will not stem the flow of my outrage at the fact that <a href=\"https://www.theguardian.com/sport/2026/dec/16/brisbane-olympics-2032-sports-list-australia\">the International Olympic Committee is considering</a> stripping my right to see this multisport in action when the Games come to Brisbane in 2032.</p><p>It is not so much that the combination of fencing, obstacle racing, swimming, shooting and running makes all that much sense to me. What is at stake here is the very raison d’être of the Olympics themselves.</p> <a href=\"https://www.theguardian.com/commentisfree/2027/jan/01/please-dont-cut-niche-sports-from-the-olympics-2032-brisbane-games\">Continue reading...</a>"
       },
       {
-        "title": "Nick Park, Sarah Storey and Lando Norris recognised in new year honours",
+        "title": "27 for 2027: unmissable sporting events over the next 12 months",
         "source": "The Guardian Sport",
-        "published": "2026-12-30T22:30:32+00:00",
-        "url": "https://www.theguardian.com/uk-news/2026/dec/30/new-year-honours-nick-park-sarah-storey-lando-norris",
-        "summary": "<p>Wallace and Gromit creator knighted, with awards also going to Strictly’s Shirley Ballas and musician Goldie</p><p>The Paralympian Sarah Storey, the Formula One driver Lando Norris and the Oscar-winning animator Nick Park have been recognised in the new year honours, which champion changemakers and campaigners among the 1,171 recipients.</p><p>Park, the creator of Wallace and Gromit, said his knighthood was “totally unexpected” and a bonus to “having that amazing privilege in life to make films and fulfil your creative vision”.</p> <a href=\"https://www.theguardian.com/uk-news/2026/dec/30/new-year-honours-nick-park-sarah-storey-lando-norris\">Continue reading...</a>"
+        "published": "2027-01-01T00:01:03+00:00",
+        "url": "https://www.theguardian.com/sport/2027/jan/01/27-for-2027-unmissable-sporting-events-over-the-next-12-months",
+        "summary": "<p>Coming soon: a home men’s and women’s Ashes, a European Ryder Cup, a Women’s World Cup in Brazil and a men’s Rugby World Cup in Australia</p><p>The first grand slam of the year will, to some extent, be defined by absence, with Jannik Sinner not expected to compete in Melbourne due to a persistent knee injury. That certainly makes life easier for Carlos Alcaraz as he attempts to retain the title he won <a href=\"https://www.theguardian.com/sport/2026/feb/01/tennis-australian-open-final-carlos-alcaraz-novak-djokovic\">via a four-set victory over Novak Djokovic</a>, who in the year he turns 40 is also set to take part. In the women’s draw, the world No 1, Elena Rybakina, will be seeking to hold on to the crown she earned by beating Aryna Sabalenka.</p> <a href=\"https://www.theguardian.com/sport/2027/jan/01/27-for-2027-unmissable-sporting-events-over-the-next-12-months\">Continue reading...</a>"
+      },
+      {
+        "title": "'Ronnie O'Sullivan of racing' Loughnane caps record year with five-timer",
+        "source": "BBC Sport",
+        "published": "2026-12-31T21:02:04+00:00",
+        "url": "https://www.bbc.co.uk/sport/horse-racing/articles/c52eewygdg4wo?at_medium=RSS&at_campaign=rss",
+        "summary": "Jockey Billy Loughnane caps off a remarkable 2026 with a stunning five-timer at Lingfield, extending his tally to 312 winners for the calendar year."
+      },
+      {
+        "title": "Arsenal to rival Chelsea for Scott - Friday's gossip",
+        "source": "BBC Sport",
+        "published": "2026-12-31T20:39:11+00:00",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c65yygw78387o?at_medium=RSS&at_campaign=rss",
+        "summary": "Arsenal to rival Chelsea for Alex Scott, RB Leipzig up asking price for Antonio Nusa and Bayern Munich officially inform Liverpool of Rio Ngumoha interest, plus more."
+      },
+      {
+        "title": "Everton latest: Offer made for Espanyol striker",
+        "source": "Sky Sports",
+        "published": "2026-12-31T17:00:00+00:00",
+        "url": "https://www.skysports.com/football/live-blog/12040/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+        "summary": ""
+      },
+      {
+        "title": "Parkinson on setting standards that help Wrexham's Premier League bid",
+        "source": "Sky Sports",
+        "published": "2026-12-31T17:00:00+00:00",
+        "url": "https://www.skysports.com/football/news/12040/13628381/phil-parkinson-discusses-wrexhams-progression-as-welsh-club-try-again-to-pull-off-the-premier-league-dream",
+        "summary": "\"We're in a good groove at the moment,\" replied Phil Parkinson when questioned about Wrexham's recent upturn. \"It's like any manager in this division, you're looking for consistency.\""
       }
     ],
     "tech_science": [
       {
-        "title": "The EPA won’t pull the plug on its online archive just yet",
-        "source": "The Verge",
-        "published": "2026-12-30T22:59:07+00:00",
-        "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
-        "summary": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records alive for now. Dozens of health and environmental groups opposed plans to retire the archive, which scientists and advocates rely on [&#8230;]"
-      },
-      {
-        "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
-        "source": "Ars Technica",
-        "published": "2026-12-30T21:07:58+00:00",
-        "url": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse",
-        "summary": "\"Dozens of people spontaneously combust each year; it's just not widely reported.\""
-      },
-      {
-        "title": "The Trump Administration doesn't have a science policy; it has four",
-        "source": "Ars Technica",
-        "published": "2026-12-30T20:12:33+00:00",
-        "url": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four",
-        "summary": "The administration's approach to science is even more confused than it needs to be."
-      },
-      {
-        "title": "Is Kalshi stacked against the little guy?",
+        "title": "The government squeezes in one more startup stake before 2027",
         "source": "TechCrunch",
-        "published": "2026-12-30T18:49:46+00:00",
-        "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy",
-        "summary": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge."
+        "published": "2027-01-01T00:27:13+00:00",
+        "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027",
+        "summary": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too."
       },
       {
-        "title": "Trump signs ban on prediction market gambling involving war and death",
-        "source": "The Verge",
-        "published": "2026-12-30T18:25:25+00:00",
-        "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
-        "summary": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer. The CFTC had the power to block wagers on activities determined to be against the public interest, but backers have said the [&#8230;]"
-      },
-      {
-        "title": "The worst hacks, breaches, and cyberattacks of 2026",
+        "title": "AI is coming up with math that even experts find strange",
         "source": "TechCrunch",
-        "published": "2026-12-30T17:05:00+00:00",
-        "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026",
-        "summary": "From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of 2026."
+        "published": "2026-12-31T19:27:58+00:00",
+        "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange",
+        "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math."
       },
       {
-        "title": "Trump Promised to Release the Alien Files. The Results Have Been ‘Pretty Crappy’",
-        "source": "WIRED",
-        "published": "2026-12-30T11:30:00+00:00",
-        "url": "https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy",
-        "summary": "Nine tranches of government reports and videos of unidentified anomalous phenomena have yielded some interesting data points but nothing close to a smoking gun."
+        "title": "What made California storms bad enough to postpone the Rose Parade",
+        "source": "The Verge",
+        "published": "2026-12-31T19:24:54+00:00",
+        "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
+        "summary": "California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting \"extreme rainfall amounts potentially bring[ing] life-threathening flash flooding for coastal southern California,\" officials have postponed the annual Rose Parade, which has taken place nearly every January 1st in Pasadena since [&#8230;]"
       },
       {
-        "title": "Best Vacuum for Pet Hair (2026): Cordless, Handheld, Robot",
+        "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
+        "source": "Ars Technica",
+        "published": "2026-12-31T13:00:55+00:00",
+        "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread",
+        "summary": "Misidentified as fungus, humans apparently prepared them and stored them in the soil."
+      },
+      {
+        "title": "2026: a year in art on The Verge",
+        "source": "The Verge",
+        "published": "2026-12-31T13:00:00+00:00",
+        "url": "https://www.theverge.com/tech/1063368/art-2026-best",
+        "summary": "2026 has been the year of the great data center backlash, the 50th anniversary of Apple, pervert glasses, Mayor Mamdani, and seemingly new AI shake-ups and nonsense every day. We collaborated across The Verge to create a 3D-printed Gadsden snake for a story about 3D-printed guns, and we ate and enjoyed a delicious Trump phone [&#8230;]"
+      },
+      {
+        "title": "The best cars Ars Technica drove in 2026",
+        "source": "Ars Technica",
+        "published": "2026-12-31T12:00:03+00:00",
+        "url": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026",
+        "summary": "Here are the vehicles that pushed our buttons this year—in a good way."
+      },
+      {
+        "title": "6 App Settings I Changed for a Better New Year",
         "source": "WIRED",
-        "published": "2026-12-30T11:30:00+00:00",
-        "url": "https://www.wired.com/story/best-pet-hair-vacuums",
-        "summary": "Cordless, handheld, robot, and traditional—we tested them all to find the best vacuum for fur."
+        "published": "2026-12-31T12:00:00+00:00",
+        "url": "https://www.wired.com/story/6-app-settings-i-changed-for-a-better-new-year",
+        "summary": "You don’t have to ditch your phone to fix your relationship with it. Start by resetting your feeds and muting the noise."
+      },
+      {
+        "title": "Best Air Purifier of 2027: Tested Picks for Every Room",
+        "source": "WIRED",
+        "published": "2026-12-31T11:30:00+00:00",
+        "url": "https://www.wired.com/story/best-air-purifiers",
+        "summary": "Protect your home against allergens and more with the best air purifiers, tested firsthand."
       }
     ],
     "spanish_news": [
       {
-        "title": "20 regalos de Reyes para amantes del pádel que triunfarán dentro y fuera de la pista",
+        "title": "Ya tienes plan de Año Nuevo: ‘La bola negra’ se estrena en exclusiva en Movistar Plus+",
         "source": "El País",
-        "published": "2026-12-31T05:15:00+00:00",
-        "url": "https://elpais.com/escaparate/estilo-de-vida/regalos-reyes-para-amantes-del-padel.html",
-        "summary": "Ideas prácticas para equiparse de pies a cabeza en cada partido y detalles originales para quienes viven este deporte los siete días de la semana"
+        "published": "2027-01-01T05:15:00+00:00",
+        "url": "https://elpais.com/escaparate/estilo-de-vida/la-bola-negra-estreno-movistar-plus.html",
+        "summary": "La gran cita del cine español de la temporada llega a la plataforma de ‘streaming’ (y puedes disfrutarla por 9,99 euros al mes y sin permanencia)"
       },
       {
-        "title": "Por qué Corea del Sur pasó de ser un país \"exportador de bebés\" a cerrar el año sin autorizar ninguna adopción internacional",
-        "source": "BBC Mundo",
-        "published": "2026-12-31T04:58:00+00:00",
-        "url": "https://www.bbc.com/mundo/articles/cx4gg2l635zvo?at_medium=RSS&at_campaign=rss",
-        "summary": "La revelación de una serie de irregularidades ocurridas en los últimos años ha llevado a las autoridades del país asiático a cerrar las puertas a la adopción de niños por parte de familias extranjeras."
-      },
-      {
-        "title": "¿Por qué creemos que el mundo va a peor? Los datos dicen lo contrario",
+        "title": "1 de enero, la primera de las 365 causas del año: ¿Para qué sirve un Día Mundial?",
         "source": "El País",
-        "published": "2026-12-31T04:45:01+00:00",
-        "url": "https://elpais.com/podcasts/2026-12-31/por-que-creemos-que-el-mundo-va-a-peor-los-datos-dicen-lo-contrario.html",
-        "summary": "Nuevo episodio del pódcast ‘Entre datos, con Kiko Llaneras’, que repasa con cifras por qué el mundo no empeora, sino que mejora, y qué sigue yendo mal"
+        "published": "2027-01-01T05:07:00+00:00",
+        "url": "https://elpais.com/videos/2027-01-01/1-de-enero-la-primera-de-las-365-causas-del-ano-para-que-sirve-un-dia-mundial.html",
+        "summary": "Salud, derechos humanos, croquetas y ‘Star Wars’ se mezclan en el auge de las fechas conmemorativas y en su transformación en herramientas de concienciación o de consumo"
       },
       {
-        "title": "El comercio balear necesita remontar en 2027",
-        "source": "Última Hora",
-        "published": "2026-12-31T03:48:01+00:00",
-        "url": "https://www.ultimahora.es/opinion/editorial/2026/12/31/2779847/comercio-balear-necesita-remontar-2027-1.html",
-        "summary": "El comercio balear atraviesa una situación que merece algo más que una lectura superficial de las estadísticas. Las ventas cayeron un 6,5 % en noviembre, el mayor retroceso de toda España, frente al descenso del 0,9 % de la media nacional. Es, además, el undécimo mes consecutivo en negativo. Una persistencia que convierte un mal dato en una tendencia preocupante y que obliga a preguntarse qué está ocurriendo en uno de los pilares de la economía de las Islas. En cualquier caso, conviene no confundir esta situación con una crisis generalizada. El retroceso llega después de un año de máximos, pero eso no resta importancia a unas cifras que hablan por sí solas. Afedeco ya advirtió el pasado verano de caídas de entre el 10 y el 15 % en plena temporada alta, pese al récord de visitantes. El turismo sigue gastando, pero cada vez más en transporte y alojamiento, sin que ese desembolso se traduzca en actividad para las tiendas. La paradoja resulta difícil de ignorar: llegan más visitantes, pero no siempre compran más."
-      },
-      {
-        "title": "Felanitx activa el plan para restaurar la casa de la Bella Vista del Calvari",
-        "source": "Última Hora",
-        "published": "2026-12-31T03:48:01+00:00",
-        "url": "https://www.ultimahora.es/noticias/part-forana/2026/12/31/2779795/felanitx-activa-plan-para-restaurar-casa-bella-vista-del-calvari.html",
-        "summary": "La futura restauración de la casa de la Bella Vista, situada en la cima del Puig des Call, al lado del Oratorio del Calvari de Felanitx empieza su andadura. De momento sobre los papeles. El Ajuntament ha presentado el esbozo de lo que será la rehabilitación. Próximamente se aprobará el proyecto definitivo y se pondrá en marcha la licitación de las obras que, si todo va bien, está previsto que puedan empezar dentro de un año."
-      },
-      {
-        "title": "Muere a los 25 años Diógenes, arquero del Santos de Brasil, en un accidente de lancha junto a su madre y su hijo de 11 meses",
+        "title": "Los expertos que se rebelan ante el pesimismo y creen que la humanidad puede evitar el fin del mundo",
         "source": "BBC Mundo",
-        "published": "2026-12-31T00:12:17+00:00",
-        "url": "https://www.bbc.com/mundo/articles/cv0ll0w960wno?at_medium=RSS&at_campaign=rss",
-        "summary": "Además del futbolista, en el accidente también murieron su hijo, Miguel, de 11 meses; su madre, Vilma Maria Silva, y la niñera del bebé, Kátia Regina Nunes."
+        "published": "2027-01-01T04:58:15+00:00",
+        "url": "https://www.bbc.com/mundo/articles/cvx229xz670go?at_medium=RSS&at_campaign=rss",
+        "summary": "En 2026 surgieron predicciones apocalípticas sobre el fin del mundo. ¿Cuáles son las amenazas reales y dónde es que los expertos encuentran la esperanza?"
+      },
+      {
+        "title": "El tiempo en Mallorca para el primer fin de semana de 2027: se esperan cambios",
+        "source": "Última Hora",
+        "published": "2027-01-01T03:48:01+00:00",
+        "url": "https://www.ultimahora.es/noticias/local/2027/01/01/2780057/tiempo-mallorca-para-primer-fin-semana-2027-esperan-cambios.html",
+        "summary": "El tiempo en Mallorca para el primer fin de semana de 2027 estará marcado por los cambios, especialmente por el viento. De hecho, la Agencia Estatal de Meteorología (Aemet) en Baleares ha activado algunas alertas por fuertes rachas. Además, podría nevar en las cimas de la Serra de Tramuntana."
+      },
+      {
+        "title": "Omar Ouhdadi, ¿el primero de Pedro Marques?",
+        "source": "Última Hora",
+        "published": "2027-01-01T03:48:01+00:00",
+        "url": "https://www.ultimahora.es/deportes/real-mallorca/2027/01/01/2780037/omar-ouhdadi-primero-pedro-marques.html",
+        "summary": "Después del pago de la cláusula de rescisión, Omar Ouhdadi se ha convertido en el primer fichaje de la era Pedro Marques. El extremo marroquí, que el próximo mes de marzo cumplirá 27 años, muy conocido en el fútbol de barro catalán por su paso por el Rapitenca y el Manresa hasta dar el salto al norte con el Ourense y Bergatiños y más tarde llegar al Alcorcón en Primera RFEF, llega al Mallorca, sobre el papel, como el primer fichaje del nuevo director deportivo de conjunto bermellón."
+      },
+      {
+        "title": "BBC Mundo en Cuba: \"Cómo encontré mi país luego del ataque de EE.UU.\"",
+        "source": "BBC Mundo",
+        "published": "2026-12-31T23:32:27+00:00",
+        "url": "https://www.bbc.com/mundo/watch/crz66dz1d4g9o?at_medium=RSS&at_campaign=rss",
+        "summary": "José Carlos Cueto, corresponsal de BBC Mundo, llegó a Cuba poco después del ataque de EE.UU. Cuenta sus impresiones y las reacciones de cubanos en un cambio de año atípico."
       }
     ]
   }
