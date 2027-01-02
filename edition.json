@@ -1,264 +1,264 @@
 {
-  "edition_date": "2027-01-01",
-  "generated_at": "2027-01-01T05:23:20.860657+00:00",
+  "edition_date": "2027-01-02",
+  "generated_at": "2027-01-02T05:21:36.985092+00:00",
   "timezone": "Europe/Madrid",
   "weather": {
     "location": "Inca, Mallorca",
     "provider": "Open-Meteo",
     "current": {
-      "temperature_c": 3.3,
-      "humidity_percent": 95,
+      "temperature_c": 11.6,
+      "humidity_percent": 77,
       "weather_code": 3,
-      "wind_speed_kmh": 3.7
+      "wind_speed_kmh": 20.9
     },
     "forecast": [
       {
-        "date": "2027-01-01",
-        "weather_code": 3,
-        "temperature_max_c": 15.5,
-        "temperature_min_c": 2.9,
-        "precipitation_probability": 3
-      },
-      {
         "date": "2027-01-02",
         "weather_code": 61,
-        "temperature_max_c": 17.7,
-        "temperature_min_c": 11.7,
-        "precipitation_probability": 40
+        "temperature_max_c": 17.4,
+        "temperature_min_c": 11.6,
+        "precipitation_probability": 60
       },
       {
         "date": "2027-01-03",
         "weather_code": 3,
-        "temperature_max_c": 13.0,
-        "temperature_min_c": 7.8,
-        "precipitation_probability": 28
+        "temperature_max_c": 13.3,
+        "temperature_min_c": 5.3,
+        "precipitation_probability": 18
       },
       {
         "date": "2027-01-04",
         "weather_code": 61,
-        "temperature_max_c": 12.7,
-        "temperature_min_c": 4.1,
-        "precipitation_probability": 10
+        "temperature_max_c": 13.1,
+        "temperature_min_c": 7.8,
+        "precipitation_probability": 69
+      },
+      {
+        "date": "2027-01-05",
+        "weather_code": 2,
+        "temperature_max_c": 13.9,
+        "temperature_min_c": 0.9,
+        "precipitation_probability": 3
       }
     ]
   },
   "sections": {
     "world": [
       {
-        "title": "UK bans sale of cigarettes and other tobacco products to anyone born after 2008",
+        "title": "Middle East crisis live: Iran’s supreme leader Mojtaba Khamenei reportedly targeted; US deploys ‘mother of all bombs’ in attacks",
         "source": "The Guardian",
-        "published": "2027-01-01T05:00:10+00:00",
-        "url": "https://www.theguardian.com/society/2027/jan/01/uk-new-smoking-tobacco-ban-sales-anyone-born-after-2008",
-        "summary": "<p>Health leaders and politicians hail landmark law designed to create country’s first smoke-free generation</p><p>The UK has permanently banned the sale or supply of cigarettes to anyone born after 2008 in a landmark moment for public health, becoming only the second country in the world to launch a generational ban on tobacco sales.</p><p>On Friday, it became illegal to sell cigarettes and other tobacco products, herbal smoking products and cigarette papers to anyone born on or after 1 January 2009. The move, <a href=\"https://www.theguardian.com/society/2026/apr/21/bill-banning-people-born-after-2008-from-buying-tobacco-clears-uk-parliament\">approved by parliament last April</a>, aims to create the nation’s first “smoke-free generation”.</p> <a href=\"https://www.theguardian.com/society/2027/jan/01/uk-new-smoking-tobacco-ban-sales-anyone-born-after-2008\">Continue reading...</a>"
+        "published": "2027-01-02T05:02:28+00:00",
+        "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+        "summary": "<p>The US said it dropped the GBU-43 Massive Ordnance Air Blast munition - considered to be the military’s most powerful non-nuclear bomb - on an island in the strait of Hormuz</p><ul><li><p><a href=\"https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump\">US and Israel launch airstrikes against Iran as Trump issues new threat</a></p></li><li><p><a href=\"https://www.theguardian.com/world/2027/jan/02/us-and-israel-launch-joint-attack-on-iran-what-we-know-so-far-about-latest-strikes\">What we know so far about the latest strikes</a></p></li></ul><p>Incoming US Senate majority leader <strong>Chuck Schumer</strong> has posted on social media saying he has spoken to US secretary of state <strong>Marco Rubio</strong> tonight, saying that he told Rubio that the military campaign in Iran “must end immediately”.</p><p>“Trump has spent ten months digging America deeper into this disastrous war. The new Senate Democratic majority will use every constitutional tool at our disposal to rein him in.”</p> <a href=\"https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations\">Continue reading...</a>"
       },
       {
-        "title": "Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027",
+        "title": "Perth hits 43C as extreme heatwave grips WA and northern Australia",
         "source": "The Guardian",
-        "published": "2027-01-01T05:00:10+00:00",
-        "url": "https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy",
-        "summary": "<p>The consensus is optimistic, but some believe a belligerent White House and uncertainty over AI could mean a painful crash for the global economy</p><p>The coming year will bring steady global growth, disinflation and a soft landing for the AI boom in the US. As the global economy remains relatively resilient, central banks will raise interest rates further and stock markets will climb as corporate profits rise.</p><p>This is the consensus view from financial experts. But it may not be that simple. After all, as Charles-Henry Monchau, the chief investment officer of Syz Group, points out: “A year ago, few forecasters had the strait of Hormuz closing in their scenarios.”</p> <a href=\"https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy\">Continue reading...</a>"
+        "published": "2027-01-02T04:42:53+00:00",
+        "url": "https://www.theguardian.com/australia-news/2027/jan/02/perth-in-line-for-hottest-day-of-summer-as-extreme-heatwave-grips-wa-and-northern-australia",
+        "summary": "<p>Weather bureau warns of possible flash flooding as tropical lows develop off Queensland coast</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>Perth is sweltering through its hottest day of the summer so far, with temperatures exceeding 43C and heatwave warnings in place across western and northern Australia, while tropical lows develop off Queensland.</p><p>The Bureau of Meteorology (BoM) has issued an extreme heatwave warning extending into Monday for the Kimberley in northern WA, and a severe warning for the Pilbara, where temperatures were forecast to reach the high 40s inland.</p> <a href=\"https://www.theguardian.com/australia-news/2027/jan/02/perth-in-line-for-hottest-day-of-summer-as-extreme-heatwave-grips-wa-and-northern-australia\">Continue reading...</a>"
       },
       {
-        "title": "The year ahead: What the world can expect in 2027",
-        "source": "NPR",
-        "published": "2027-01-01T05:00:00+00:00",
-        "url": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027",
-        "summary": "2026 began with a dramatic U.S. military operation in Venezuela, ending Nicolás Maduro's presidency. It closed with another U.S. military intervention in Latin America, this time targeting Cuba. As a new year begins, what's next for the world?"
-      },
-      {
-        "title": "California Supreme Court blocks Newsom’s bid to commute all death sentences",
-        "source": "Al Jazeera",
-        "published": "2027-01-01T04:47:57+00:00",
-        "url": "https://www.aljazeera.com/news/2027/1/1/california-supreme-court-blocks-newsoms-bid-to-commute-all-death-sentences?traffic_source=rss",
-        "summary": "Outgoing governor sought to commute the sentences of all 548 prisoners."
-      },
-      {
-        "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-        "source": "BBC World",
-        "published": "2027-01-01T04:10:27+00:00",
-        "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-        "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China."
-      },
-      {
-        "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
-        "source": "BBC World",
-        "published": "2027-01-01T02:52:11+00:00",
-        "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-        "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding."
-      },
-      {
-        "title": "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes",
-        "source": "Al Jazeera",
-        "published": "2027-01-01T02:47:11+00:00",
-        "url": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss",
-        "summary": "North Korean leader backs Havana after US attack and praises advances in Pyongyang’s missile defence capabilities."
-      },
-      {
-        "title": "Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain",
-        "source": "NPR",
-        "published": "2026-12-31T23:16:36+00:00",
-        "url": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval",
-        "summary": "A Trump-friendly planning commission approved his D.C. golf course plans in a 7 to 4 New Year's Eve vote. But the controversial project is still blocked by a federal judge."
-      },
-      {
-        "title": "Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
+        "title": "Live: The US and Israel strike Iran with 'mother of all bombs', Tehran responds",
         "source": "France 24",
-        "published": "2026-12-31T21:51:20+00:00",
-        "url": "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire",
-        "summary": "Russia and Ukraine swapped 350 prisoners of war each on Thursday, completing the latest stage of the largest exchange since the start of the war, even as they accused each other of violating a 48-hour New Year ceasefire that appeared to be largely holding despite reports of a deadly drone strike in Ukraine's Kharkiv."
+        "published": "2027-01-02T04:41:36+00:00",
+        "url": "https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds",
+        "summary": "The United States and Israel launched a series of bombings against Iran early Saturday, an attack \"the likes of which has rarely been seen in the Modern Day Military Era\", according to President Donald Trump. He also said that the United States had targeted Iranian Supreme Leader Mojtaba Khamenei and the leader of Iran's Revolutionary Guard. Follow our liveblog for the latest updates."
       },
       {
-        "title": "Trump 'briefed that Cuban drones could target his Florida estate'",
-        "source": "Sky News",
-        "published": "2026-12-31T21:22:00+00:00",
-        "url": "https://news.sky.com/story/trump-claims-he-was-briefed-that-cuban-drones-could-target-his-florida-estate-13628984",
-        "summary": "Donald Trump said he was briefed, ahead of the US strike on Cuba, that its drones could target his Mar-a-Lago estate in Florida - the site of December's G20 summit of world leaders."
+        "title": "US and Israel attack Iran again: What we know so far",
+        "source": "Al Jazeera",
+        "published": "2027-01-02T04:35:53+00:00",
+        "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss",
+        "summary": "Israel reportedly tried to kill Iran&#039;s supreme leader as Tehran fires missiles and Gulf states brace for attacks."
+      },
+      {
+        "title": "Eyewitness captures moment US-Israel strike hits Iran",
+        "source": "Al Jazeera",
+        "published": "2027-01-02T04:03:12+00:00",
+        "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/eyewitness-captures-moment-us-israel-strike-hits-iran?traffic_source=rss",
+        "summary": "Eyewitness footage from Iran’s northeastern city of Mashhad captures the moment US-Israeli strike hits Iran."
+      },
+      {
+        "title": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
+        "source": "NPR",
+        "published": "2027-01-02T03:38:24+00:00",
+        "url": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana",
+        "summary": "As Havana shows journalists damage from U.S. strikes, U.S. intelligence says Cuba could rapidly expand its drone capabilities if threatened, while acknowledging limited insight into the program."
+      },
+      {
+        "title": "US and Israel launch strikes on Iran",
+        "source": "France 24",
+        "published": "2027-01-02T02:29:23+00:00",
+        "url": "https://www.france24.com/en/video/20270102-us-and-israel-launch-strikes-on-iran",
+        "summary": "The United States and Israel have launched major new strikes against Iran, and Tehran says it has responded."
+      },
+      {
+        "title": "Rose Bowl Game postponed as severe weather pummels Southern California",
+        "source": "NPR",
+        "published": "2027-01-02T01:13:46+00:00",
+        "url": "https://www.npr.org/2027/01/01/nx-s1-6099053/rose-bowl-postponed-storm-california",
+        "summary": "With more storms headed to the area, organizers decided to push the game to Saturday just hours before it was scheduled to kick off."
+      },
+      {
+        "title": "US, Israel launch new strikes on Iran",
+        "source": "Deutsche Welle",
+        "published": "2027-01-01T23:52:00+00:00",
+        "url": "https://www.dw.com/en/us-israel-launch-new-strikes-on-iran/live-80333504?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "Iranian state media reported explosions across the country, including in Tehran, amid rising tensions with the US. Iran has fired missiles at Israel and countries across the Gulf in retaliation. DW has more."
+      },
+      {
+        "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+        "source": "BBC World",
+        "published": "2027-01-01T23:42:46+00:00",
+        "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+        "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening."
       }
     ],
     "sport": [
       {
-        "title": "Niche sports are what the Olympics is all about – so please don’t cut them from the 2032 Games | Joe Hinchliffe",
+        "title": "Travis Head makes Australia captaincy call, Starc remains on track for Sydney Test",
         "source": "The Guardian Sport",
-        "published": "2027-01-01T00:07:01+00:00",
-        "url": "https://www.theguardian.com/commentisfree/2027/jan/01/please-dont-cut-niche-sports-from-the-olympics-2032-brisbane-games",
-        "summary": "<p>When else are you going to develop a sudden interest in modern pentathlon, rhythmic gymnastics or slalom paddle?</p><p>To begin, a confession: I had no idea what modern pentathlon was until I looked it up just now. This, however, will not stem the flow of my outrage at the fact that <a href=\"https://www.theguardian.com/sport/2026/dec/16/brisbane-olympics-2032-sports-list-australia\">the International Olympic Committee is considering</a> stripping my right to see this multisport in action when the Games come to Brisbane in 2032.</p><p>It is not so much that the combination of fencing, obstacle racing, swimming, shooting and running makes all that much sense to me. What is at stake here is the very raison d’être of the Olympics themselves.</p> <a href=\"https://www.theguardian.com/commentisfree/2027/jan/01/please-dont-cut-niche-sports-from-the-olympics-2032-brisbane-games\">Continue reading...</a>"
+        "published": "2027-01-02T04:21:53+00:00",
+        "url": "https://www.theguardian.com/sport/2027/jan/02/travis-head-makes-australia-test-captaincy-call",
+        "summary": "<ul><li><p>Opening batter suggests he does not want full-time job </p></li><li><p>Starc gets through nearly eight overs in nets on Saturday</p></li></ul><p>Travis Head has given the strongest indication yet he does not want to be Australia’s next full-time Test captain, concerned about the extra workload of the role.</p><p>The topic of Pat Cummins’ eventual successor has become a talking point again this summer, with Head and Steve Smith his current deputies.</p> <a href=\"https://www.theguardian.com/sport/2027/jan/02/travis-head-makes-australia-test-captaincy-call\">Continue reading...</a>"
       },
       {
-        "title": "27 for 2027: unmissable sporting events over the next 12 months",
+        "title": "Emma Raducanu passes fitness test on return from injury in United Cup victory",
         "source": "The Guardian Sport",
-        "published": "2027-01-01T00:01:03+00:00",
-        "url": "https://www.theguardian.com/sport/2027/jan/01/27-for-2027-unmissable-sporting-events-over-the-next-12-months",
-        "summary": "<p>Coming soon: a home men’s and women’s Ashes, a European Ryder Cup, a Women’s World Cup in Brazil and a men’s Rugby World Cup in Australia</p><p>The first grand slam of the year will, to some extent, be defined by absence, with Jannik Sinner not expected to compete in Melbourne due to a persistent knee injury. That certainly makes life easier for Carlos Alcaraz as he attempts to retain the title he won <a href=\"https://www.theguardian.com/sport/2026/feb/01/tennis-australian-open-final-carlos-alcaraz-novak-djokovic\">via a four-set victory over Novak Djokovic</a>, who in the year he turns 40 is also set to take part. In the women’s draw, the world No 1, Elena Rybakina, will be seeking to hold on to the crown she earned by beating Aryna Sabalenka.</p> <a href=\"https://www.theguardian.com/sport/2027/jan/01/27-for-2027-unmissable-sporting-events-over-the-next-12-months\">Continue reading...</a>"
+        "published": "2027-01-02T03:59:28+00:00",
+        "url": "https://www.theguardian.com/sport/2027/jan/02/emma-raducanu-diane-parry-great-britain-v-france-united-cup-return-from-injury",
+        "summary": "<ul><li><p>Raducanu beats Diane Parry in her first match for six months</p></li><li><p>Great Britain get off to winning start against France in Sydney</p></li></ul><p>Deep into her first set of competitive tennis match in six months, Emma Raducanu found herself flitting from side-to-side in desperate pursuit of the ball. A wicked angled backhand from Diane Parry forced her deep into her backhand corner, then she had to instantly change directions to chase down a forehand drop volley directed to the opposite side of the court. After months of rehab to heal the painful stress fracture in her right foot, this was an early test of Raducanu’s movement.</p><p>She passed it with ease, responding to Parry’s volley with an angled forehand sliced passing shot winner. Raducanu then quickly closed out the first set before holding off a spirited fightback from Parry to finish her comeback match with an excellent 7-5, 6-4 victory, earning Great Britain the first rubber against France.</p> <a href=\"https://www.theguardian.com/sport/2027/jan/02/emma-raducanu-diane-parry-great-britain-v-france-united-cup-return-from-injury\">Continue reading...</a>"
       },
       {
-        "title": "'Ronnie O'Sullivan of racing' Loughnane caps record year with five-timer",
+        "title": "Littler to face Humphries in huge semi-final clash",
         "source": "BBC Sport",
-        "published": "2026-12-31T21:02:04+00:00",
-        "url": "https://www.bbc.co.uk/sport/horse-racing/articles/c52eewygdg4wo?at_medium=RSS&at_campaign=rss",
-        "summary": "Jockey Billy Loughnane caps off a remarkable 2026 with a stunning five-timer at Lingfield, extending his tally to 312 winners for the calendar year."
+        "published": "2027-01-02T00:03:42+00:00",
+        "url": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o?at_medium=RSS&at_campaign=rss",
+        "summary": "Luke Littler beats Rob Cross to set-up huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie."
       },
       {
-        "title": "Arsenal to rival Chelsea for Scott - Friday's gossip",
+        "title": "Moyes 'knows Everton DNA' - but can he stop their slump?",
         "source": "BBC Sport",
-        "published": "2026-12-31T20:39:11+00:00",
-        "url": "https://www.bbc.co.uk/sport/football/articles/c65yygw78387o?at_medium=RSS&at_campaign=rss",
-        "summary": "Arsenal to rival Chelsea for Alex Scott, RB Leipzig up asking price for Antonio Nusa and Bayern Munich officially inform Liverpool of Rio Ngumoha interest, plus more."
+        "published": "2027-01-01T23:51:39+00:00",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o?at_medium=RSS&at_campaign=rss",
+        "summary": "Defeat to Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?"
       },
       {
-        "title": "Everton latest: Offer made for Espanyol striker",
+        "title": "Littler reveals doubts over Premier League Darts participation",
         "source": "Sky Sports",
-        "published": "2026-12-31T17:00:00+00:00",
-        "url": "https://www.skysports.com/football/live-blog/12040/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+        "published": "2027-01-01T23:11:00+00:00",
+        "url": "https://www.skysports.com/darts/news/12040/13629252/luke-littler-reveals-doubts-over-premier-league-darts-2027-participation-after-reaching-world-championship-semi-finals",
+        "summary": "Luke Littler has admitted he is considering joining Gerwyn Price in pulling out of competing in the Premier League next season."
+      },
+      {
+        "title": "Why Littler vs Humphries semi-final will be 'absolute belter'",
+        "source": "Sky Sports",
+        "published": "2027-01-01T23:01:00+00:00",
+        "url": "https://www.skysports.com/darts/live-blog/12040/13628868/world-darts-championship-live-luke-littler-luke-humphries-gary-anderson-in-quarter-final-action-at-alexandra-palace",
         "summary": ""
-      },
-      {
-        "title": "Parkinson on setting standards that help Wrexham's Premier League bid",
-        "source": "Sky Sports",
-        "published": "2026-12-31T17:00:00+00:00",
-        "url": "https://www.skysports.com/football/news/12040/13628381/phil-parkinson-discusses-wrexhams-progression-as-welsh-club-try-again-to-pull-off-the-premier-league-dream",
-        "summary": "\"We're in a good groove at the moment,\" replied Phil Parkinson when questioned about Wrexham's recent upturn. \"It's like any manager in this division, you're looking for consistency.\""
       }
     ],
     "tech_science": [
       {
-        "title": "The government squeezes in one more startup stake before 2027",
-        "source": "TechCrunch",
-        "published": "2027-01-01T00:27:13+00:00",
-        "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027",
-        "summary": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too."
-      },
-      {
-        "title": "AI is coming up with math that even experts find strange",
-        "source": "TechCrunch",
-        "published": "2026-12-31T19:27:58+00:00",
-        "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange",
-        "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math."
-      },
-      {
-        "title": "What made California storms bad enough to postpone the Rose Parade",
+        "title": "Plaud says a hacker may have accessed your private recordings and conversations",
         "source": "The Verge",
-        "published": "2026-12-31T19:24:54+00:00",
-        "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
-        "summary": "California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting \"extreme rainfall amounts potentially bring[ing] life-threathening flash flooding for coastal southern California,\" officials have postponed the annual Rose Parade, which has taken place nearly every January 1st in Pasadena since [&#8230;]"
+        "published": "2027-01-01T21:08:31+00:00",
+        "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+        "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone [&#8230;]"
       },
       {
-        "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
+        "title": "Exotic quantum vortexes can be modeled with soap bubbles",
         "source": "Ars Technica",
-        "published": "2026-12-31T13:00:55+00:00",
-        "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread",
-        "summary": "Misidentified as fungus, humans apparently prepared them and stored them in the soil."
+        "published": "2027-01-01T19:01:50+00:00",
+        "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles",
+        "summary": "Math describing a soap solution flowing past an obstacle matches quantum behavior."
       },
       {
-        "title": "2026: a year in art on The Verge",
+        "title": "Google raises Pixel 11 prices by up to $350",
         "source": "The Verge",
-        "published": "2026-12-31T13:00:00+00:00",
-        "url": "https://www.theverge.com/tech/1063368/art-2026-best",
-        "summary": "2026 has been the year of the great data center backlash, the 50th anniversary of Apple, pervert glasses, Mayor Mamdani, and seemingly new AI shake-ups and nonsense every day. We collaborated across The Verge to create a 3D-printed Gadsden snake for a story about 3D-printed guns, and we ate and enjoyed a delicious Trump phone [&#8230;]"
+        "published": "2027-01-01T18:03:32+00:00",
+        "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+        "summary": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro models the most, as the price of the base Pixel 11 Pro with 256GB of storage has jumped from $1,099 [&#8230;]"
       },
       {
-        "title": "The best cars Ars Technica drove in 2026",
+        "title": "How to regain control of your feed if you’re sticking with social media",
+        "source": "TechCrunch",
+        "published": "2027-01-01T18:00:00+00:00",
+        "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms",
+        "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again."
+      },
+      {
+        "title": "Bacterial debris can reset cells' internal clocks",
         "source": "Ars Technica",
-        "published": "2026-12-31T12:00:03+00:00",
-        "url": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026",
-        "summary": "Here are the vehicles that pushed our buttons this year—in a good way."
+        "published": "2027-01-01T17:01:02+00:00",
+        "url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks",
+        "summary": "Different cells respond differently, and we don't know what mediates the effect."
       },
       {
-        "title": "6 App Settings I Changed for a Better New Year",
-        "source": "WIRED",
-        "published": "2026-12-31T12:00:00+00:00",
-        "url": "https://www.wired.com/story/6-app-settings-i-changed-for-a-better-new-year",
-        "summary": "You don’t have to ditch your phone to fix your relationship with it. Start by resetting your feeds and muting the noise."
+        "title": "SPACs are back, and robot makers are lining up to use them",
+        "source": "TechCrunch",
+        "published": "2027-01-01T17:00:00+00:00",
+        "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them",
+        "summary": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026."
       },
       {
-        "title": "Best Air Purifier of 2027: Tested Picks for Every Room",
+        "title": "Hyte Y50 Review: A PC Case With Endless Aura",
         "source": "WIRED",
-        "published": "2026-12-31T11:30:00+00:00",
-        "url": "https://www.wired.com/story/best-air-purifiers",
-        "summary": "Protect your home against allergens and more with the best air purifiers, tested firsthand."
+        "published": "2027-01-01T12:00:00+00:00",
+        "url": "https://www.wired.com/review/hyte-y50",
+        "summary": "Hyte brings its iconic fishbowl design under $100 with many of the top features in tow."
+      },
+      {
+        "title": "Best Humidifier for Home, Travel & More (2026)",
+        "source": "WIRED",
+        "published": "2027-01-01T11:34:00+00:00",
+        "url": "https://www.wired.com/story/best-humidifiers",
+        "summary": "From a quiet-looking bedroom pick to a warm-mist model for cold nights, these are the humidifiers I’d use again."
       }
     ],
     "spanish_news": [
       {
-        "title": "Ya tienes plan de Año Nuevo: ‘La bola negra’ se estrena en exclusiva en Movistar Plus+",
+        "title": "¿Aún te faltan regalos de Reyes? Ideas de última hora que llegan a tiempo para el 6 de enero",
         "source": "El País",
-        "published": "2027-01-01T05:15:00+00:00",
-        "url": "https://elpais.com/escaparate/estilo-de-vida/la-bola-negra-estreno-movistar-plus.html",
-        "summary": "La gran cita del cine español de la temporada llega a la plataforma de ‘streaming’ (y puedes disfrutarla por 9,99 euros al mes y sin permanencia)"
+        "published": "2027-01-02T05:15:00+00:00",
+        "url": "https://elpais.com/escaparate/regalos/regalos-de-reyes-ultima-hora.html",
+        "summary": "Evita las interminables colas en las tiendas y el estrés propio de estos últimos días con nuestra selección de regalos disponibles en Amazon"
       },
       {
-        "title": "1 de enero, la primera de las 365 causas del año: ¿Para qué sirve un Día Mundial?",
+        "title": "Un Trump desatado reaviva el conflicto de Irán en vísperas de perder poder político en Washington",
         "source": "El País",
-        "published": "2027-01-01T05:07:00+00:00",
-        "url": "https://elpais.com/videos/2027-01-01/1-de-enero-la-primera-de-las-365-causas-del-ano-para-que-sirve-un-dia-mundial.html",
-        "summary": "Salud, derechos humanos, croquetas y ‘Star Wars’ se mezclan en el auge de las fechas conmemorativas y en su transformación en herramientas de concienciación o de consumo"
+        "published": "2027-01-02T05:09:45+00:00",
+        "url": "https://elpais.com/us/2027-01-02/un-trump-desatado-reaviva-el-conflicto-de-iran-en-visperas-de-perder-poder-politico-en-washington.html",
+        "summary": "El presidente estadounidense desafía al nuevo Congreso entrante, de mayoría demócrata, y lanza ataques contra Cuba y Teherán"
       },
       {
-        "title": "Los expertos que se rebelan ante el pesimismo y creen que la humanidad puede evitar el fin del mundo",
-        "source": "BBC Mundo",
-        "published": "2027-01-01T04:58:15+00:00",
-        "url": "https://www.bbc.com/mundo/articles/cvx229xz670go?at_medium=RSS&at_campaign=rss",
-        "summary": "En 2026 surgieron predicciones apocalípticas sobre el fin del mundo. ¿Cuáles son las amenazas reales y dónde es que los expertos encuentran la esperanza?"
-      },
-      {
-        "title": "El tiempo en Mallorca para el primer fin de semana de 2027: se esperan cambios",
+        "title": "La pista de los Holzer en la posible venta del Atlético Baleares",
         "source": "Última Hora",
-        "published": "2027-01-01T03:48:01+00:00",
-        "url": "https://www.ultimahora.es/noticias/local/2027/01/01/2780057/tiempo-mallorca-para-primer-fin-semana-2027-esperan-cambios.html",
-        "summary": "El tiempo en Mallorca para el primer fin de semana de 2027 estará marcado por los cambios, especialmente por el viento. De hecho, la Agencia Estatal de Meteorología (Aemet) en Baleares ha activado algunas alertas por fuertes rachas. Además, podría nevar en las cimas de la Serra de Tramuntana."
+        "published": "2027-01-02T03:48:01+00:00",
+        "url": "https://www.ultimahora.es/deportes/futbol/2027/01/02/2780615/pista-holzer-posible-venta-del-atletico-baleares.html",
+        "summary": "La constitución en Palma de una sociedad mercantil denominada ATB Fundadors SL, cuyo administrador único mantiene estrechos vínculos empresariales con la familia alemana Holzer, responsable de uno de los proyectos deportivos más singulares del fútbol germano, el SV Elversberg, abre una nueva vía para esclarecer la identidad de los inversores interesados en hacerse con el control accionarial del Atlético Baleares. El movimiento empresarial se produce en plena negociación para la posible venta del club blanquiazul, actualmente en manos del también empresario alemán Ingo Volckmann, tal y como adelantó Última Hora el pasado 17 de diciembre."
       },
       {
-        "title": "Omar Ouhdadi, ¿el primero de Pedro Marques?",
+        "title": "Una segunda vida para los residuos",
         "source": "Última Hora",
-        "published": "2027-01-01T03:48:01+00:00",
-        "url": "https://www.ultimahora.es/deportes/real-mallorca/2027/01/01/2780037/omar-ouhdadi-primero-pedro-marques.html",
-        "summary": "Después del pago de la cláusula de rescisión, Omar Ouhdadi se ha convertido en el primer fichaje de la era Pedro Marques. El extremo marroquí, que el próximo mes de marzo cumplirá 27 años, muy conocido en el fútbol de barro catalán por su paso por el Rapitenca y el Manresa hasta dar el salto al norte con el Ourense y Bergatiños y más tarde llegar al Alcorcón en Primera RFEF, llega al Mallorca, sobre el papel, como el primer fichaje del nuevo director deportivo de conjunto bermellón."
+        "published": "2027-01-02T03:48:01+00:00",
+        "url": "https://www.ultimahora.es/opinion/editorial/2027/01/02/2780613/segunda-vida-para-residuos.html",
+        "summary": "La iniciativa del Govern de regular el aprovechamiento de los residuos sólidos generados por la incineradora de Son Reus como materiales de construcción constituye un paso en la buena dirección hacia una economía más circular. En una Isla con un territorio limitado, una elevada presión sobre sus recursos naturales y serias dificultades para gestionar los residuos que genera, resulta imprescindible explorar todas aquellas alternativas que permitan reducir el impacto ambiental de nuestra actividad económica. Las más de 114.000 toneladas de escorias generadas en 2024 dan una idea de la dimensión del problema, pero también de las posibilidades que ofrece su aprovechamiento."
       },
       {
-        "title": "BBC Mundo en Cuba: \"Cómo encontré mi país luego del ataque de EE.UU.\"",
+        "title": "EE.UU. e Israel lanzan nuevos ataques contra Irán y Trump dice que la operación está \"lejos\" de haber terminado",
         "source": "BBC Mundo",
-        "published": "2026-12-31T23:32:27+00:00",
-        "url": "https://www.bbc.com/mundo/watch/crz66dz1d4g9o?at_medium=RSS&at_campaign=rss",
-        "summary": "José Carlos Cueto, corresponsal de BBC Mundo, llegó a Cuba poco después del ataque de EE.UU. Cuenta sus impresiones y las reacciones de cubanos en un cambio de año atípico."
+        "published": "2027-01-01T23:31:14+00:00",
+        "url": "https://www.bbc.com/mundo/articles/cwrkk2zzvnyzo?at_medium=RSS&at_campaign=rss",
+        "summary": "Una de las explosiones se registró en Isfahan, donde Irán mantiene instalaciones nucleares."
+      },
+      {
+        "title": "De la Espriella redobla su ofensiva contra los grupos armados en Colombia con un operativo que deja al menos 31 muertos",
+        "source": "BBC Mundo",
+        "published": "2027-01-01T22:19:27+00:00",
+        "url": "https://www.bbc.com/mundo/articles/c6z770l11yexo?at_medium=RSS&at_campaign=rss",
+        "summary": "El primer operativo militar contra los grupos criminales en Colombia en 2027 se dio en el departamento de La Guajira."
       }
     ]
   }
